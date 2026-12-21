@@ -1,0 +1,79 @@
+{
+  "title": "Codex Resonare",
+  "description": "An attempt to grapple with the existence of competent passionate evil.",
+  "version": "0.1.0",
+  "status": "concept-proposal",
+  "date": "2026-12-21",
+  "standalone": true,
+  "relationship_to_previous_codices": "formal-dialogue",
+  "central_question": "When a competent and passionate actor does harm effectively, what does the act awaken in other people, and who answers for the responses it recruits?",
+  "narrative_anchor": "The Bell That Worked",
+  "policies": {
+    "manuscript_first": true,
+    "real_people_as_fictional_speakers": false,
+    "thiel_as_single_thesis": false,
+    "hidden_authoritative_ending": false,
+    "append_only_objections": true,
+    "model_agreement_as_independent_corroboration": false
+  },
+  "parts": [
+    {
+      "id": "prologus",
+      "order": 0,
+      "title": "The Bell That Worked",
+      "status": "planned",
+      "question": "What changes when a warning that saves lives becomes an instrument of coordination and command?"
+    },
+    {
+      "id": "de-efficacia",
+      "order": 1,
+      "title": "Of Effectiveness",
+      "status": "planned",
+      "question": "Can functional success alter the moral status of an act without changing what the act does to others?"
+    },
+    {
+      "id": "de-passione",
+      "order": 2,
+      "title": "Of Passion",
+      "status": "planned",
+      "question": "When does devotion sustain attention, and when does it become an alibi?"
+    },
+    {
+      "id": "de-consensu",
+      "order": 3,
+      "title": "Of Resonance and Consent",
+      "status": "planned",
+      "question": "How do admiration, habit, benefit, and fear recruit participation without establishing agreement?"
+    },
+    {
+      "id": "de-dissonantia",
+      "order": 4,
+      "title": "Of Dissonance",
+      "status": "planned",
+      "question": "Who is called noisy, and what forms of warning or refusal does that label suppress?"
+    },
+    {
+      "id": "de-responsione",
+      "order": 5,
+      "title": "Of Response and Responsibility",
+      "status": "planned",
+      "question": "Who must answer for design, use, amplification, benefit, and repair?"
+    },
+    {
+      "id": "responsorium",
+      "order": 6,
+      "title": "Responsory",
+      "status": "planned",
+      "question": "What can a reader answer without being granted innocence by the answer?"
+    }
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ]
+}
