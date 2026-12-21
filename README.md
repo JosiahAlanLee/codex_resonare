@@ -2,7 +2,7 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Anchor selected, objection dispositions in progress, version 0.2.3  
+**Status:** Anchor selected, objection dispositions in progress, version 0.2.4  
 **Phase:** Bridge revision preparation before Book I and generated apparatus
 
 *Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
@@ -17,7 +17,7 @@ The working suspicion is that competence can make harm admirable and passion can
 
 The author selected [**The Bridge That Held**](books/00_prologus/alternatives/bridge.md) on 2026-12-21. An evacuation bridge becomes the only permitted route, then closes for a safety test while downstream pumps still need attention. The complete short draft is the selected anchor, not a revised canonical prologue.
 
-[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision, O-002 is accepted with passion treated as one axis, and O-003 is accepted with a non-canonical author self-objection added to the bridge draft.** O-004 through O-009 remain open and require reasoned dispositions before Book I. The later Arendt primary inspection and independent affected-reader review remain required.
+[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision, O-002 is accepted with passion treated as one axis, O-003 is accepted with a non-canonical author self-objection added to the bridge draft, and O-004 is accepted with open conflict preserved as a requirement for the sequence and plain reading.** O-005 through O-009 remain open and require reasoned dispositions before Book I. The later Arendt primary inspection and independent affected-reader review remain required.
 
 ## Governing distinctions
 
@@ -27,6 +27,7 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - A response is not automatically a responsibility freely chosen.
 - Damping a sound is not necessarily repairing an arrangement.
 - No conductor stands outside the score.
+- A local disagreement is not yet proof of open conflict.
 
 ## Proposal documents
 

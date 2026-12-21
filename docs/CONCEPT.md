@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.3 author decision addenda  
+**Version:** 0.2.4 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-003 accepted; O-004 through O-009 pending
+**Status:** Bridge selected; O-001 through O-004 accepted; O-005 through O-009 pending
 
 ## Question
 
@@ -22,9 +22,9 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer.
 
-4. **Passion is a separate axis, not a necessary condition for harm.** The author accepted O-002 on that basis. The inspected reports document Thiel's competence argument, not a claim about his inner emotional life. Passion belongs to the fictional founder and to questions about craft and devotion. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Selected Faust passages have been inspected, while translation collation, wider context, and later Arendt primary reading remain open.
+4. **Passion is a separate axis, not a necessary condition for harm.** The author accepted O-002 on that basis. The inspected reports document Thiel's competence argument, not a claim about his inner emotional life. Passion belongs to the fictional bridge engineer and to questions about craft and devotion. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Selected Faust passages have been inspected, while translation collation, wider context, and later Arendt primary reading remain open.
 
-5. **The form must preserve disagreement.** Real people appear only through cited testimony. Fictional characters want incompatible things and may be right about different matters. No character exists solely to deliver the author's conclusion.
+5. **The author accepted O-004: open conflict must be preserved.** Local disagreements in the drafts are not proof that the five-book sequence avoids predetermined conclusions. Characters must be able to win local arguments, change the sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer. Real people appear only through cited testimony, and no character exists solely to deliver the author's conclusion.
 
 6. **Apparatus comes after the dramatic spine.** Response scores, plates, canons, and registers may later make the argument performable. They may not substitute for characterization, source inspection, an authorial decision, or review by affected readers.
 
@@ -151,6 +151,8 @@ The author selected Candidate B, so Elian is a bridge engineer for the next revi
 
 The author or editor also appears at designated points. The book must ask whether its own excellent sentences, beautiful plates, and satisfying counterpoint are doing to harmful eloquence what the town does to Elian's working creation.
 
+Under O-004, a local dispute is not enough. The revision and any replacement sequence must allow characters to win local arguments, change the proposed order, and preserve at least one substantive objection that the author cannot answer neatly. Independent plain reading must test whether the conflict can alter the book rather than merely illustrate its conclusion.
+
 ## 5. Original bell-centered sequence, not approved
 
 The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet.
@@ -165,7 +167,7 @@ The table below preserves the original bell-centered proposal for comparison. It
 | **Book V: Of Response and Responsibility** | Each party must answer for design, use, benefit, and repair | Responsibility without a single conductor | An open register with reasoned dispositions |
 | **Responsory** | A response occurs, but no final chord acquits the participants | The reader's answer and its limits | Public responses, never a hidden authoritative plaintext |
 
-The sequence is provisional. Book III may need to move earlier if the drama cannot sustain the present order. No new plate, cipher, or canon should be commissioned to solve a structural problem in the prose.
+The sequence remains provisional under O-004. Characters must be able to win local arguments and change the proposed order, and at least one substantive objection must remain without a neat authorial answer. Book III may need to move earlier if the drama cannot sustain the present order. No new plate, cipher, or canon should be commissioned to solve a structural problem in the prose.
 
 ## 6. Formal principles
 
@@ -224,7 +226,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-003 are accepted. Record reasoned dispositions for O-004 through O-009 in the append-only register before Book I.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-004 are accepted. Record reasoned dispositions for O-005 through O-009 in the append-only register before Book I.
 2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.

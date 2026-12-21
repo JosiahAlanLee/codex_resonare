@@ -97,3 +97,11 @@
 **Decision:** Accept O-003 and add a labeled non-canonical author self-objection to the bridge draft. The note challenges tragic elegance, Mara's instrumentalization, and any reading of the final drawing as an authorial reward.  
 **Consequences:** The revision must dramatize resistance rather than rely on the appended note. Mara needs a life beyond Elian's education, and readers must be able to refuse the bridge without punishment. Independent and affected-reader review remains required. O-004 through O-009 remain open.  
 **Revisit when:** Independent readers show that the prose still rewards coercion or denies Mara independent judgment.
+
+## ADR-013: Preserve open conflict against predetermined conclusions
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-004 warns that the five-book sequence may reproduce *Speculorum*'s pattern in which characters illustrate a predetermined conclusion. The current drafts contain local disagreements, but those scenes do not establish that the sequence preserves open conflict.  
+**Decision:** Accept O-004. The sequence remains provisional. Characters must be able to win local arguments, change the proposed sequence, and preserve at least one dramatic or philosophical objection that the author cannot answer neatly.  
+**Consequences:** The bridge revision and independent plain reading must test whether conflict can alter the book rather than merely decorate its conclusion. No character may exist solely to deliver the author's thesis. O-005 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** Independent plain reading shows that characters exist only to illustrate the conclusion, or the author explicitly approves a replacement sequence after its conflict has been tested.

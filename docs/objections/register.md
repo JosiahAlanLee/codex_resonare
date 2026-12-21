@@ -254,3 +254,12 @@ Pending.
 **Reason:** The bridge's redundancy, the saved eleven, Mara's technical care, and the old drawing can make coercion beautiful and turn affected people into material for the author's design. A note alone cannot prove that the prose resists that pleasure.  
 **Resulting action:** Add a clearly labeled non-canonical author self-objection to `books/00_prologus/alternatives/bridge.md` and align the concept's ethical boundaries. The revision must dramatize Mara's independent life and permit readers to refuse the bridge without being punished. Independent and affected-reader review remains required.  
 **Remaining gate:** O-004 through O-009 remain open. This disposition does not waive independent review, the Book I gate, or the generated-apparatus gate.
+
+### O-004 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: preserve open conflict.  
+**Date:** 2026-12-21  
+**Reason:** The drafts contain local disagreements, but those scenes do not prove that the five-book sequence will avoid predetermined conclusions. Characters must be able to win local arguments, alter the proposed sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer.  
+**Resulting action:** Keep the sequence provisional and require the bridge revision and plain reading to preserve open conflict rather than merely illustrate the author's conclusion. No character may exist solely to deliver that conclusion, and at least one substantive objection within the drama must remain visibly unresolved.  
+**Remaining gate:** O-005 through O-009 remain open. This disposition does not waive independent plain reading, the Book I gate, or the generated-apparatus gate.

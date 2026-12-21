@@ -1,8 +1,8 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2.3 author decision addenda  
+**Version:** 0.2.4 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-003 accepted; O-004 through O-009 pending
+**Status:** Bridge selected; O-001 through O-004 accepted; O-005 through O-009 pending
 
 ## 1. Purpose
 
@@ -22,7 +22,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 | Phase | Required output | Gate to proceed |
 |---|---|---|
-| **0. Proposal** | Concept, architecture, source policy, decisions, manifest, initial objections | Author critique and disposition of O-001 through O-008 |
+| **0. Proposal** | Concept, architecture, source policy, decisions, manifest, initial objections | Author critique and disposition of O-001 through O-009 |
 | **1. Dramatic spine** | Two alternative prologues and a comparison, then one revised prologue and Book I after anchor selection and objection dispositions | Author selects an anchor and disposes objections; plain reading preserves conflict; Thiel audio and required sources checked |
 | **2. Remaining prose** | Books II to V and a realized responsory | Independent readers identify no character who exists only as a thesis |
 | **3. Response apparatus** | Versioned response scores and derived artifacts | Every artifact traces to one canonical source and states its limits |
@@ -31,7 +31,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-003. A non-canonical self-objection is now appended to the bridge draft. O-004 through O-009 remain open. The revised canonical prologue and Book I have not started.
+**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-004. A non-canonical self-objection is appended to the bridge draft, and the sequence must preserve open conflict rather than predetermined conclusions. O-005 through O-009 remain open. The revised canonical prologue and Book I have not started.
 
 ## 4. Proposed tree
 
@@ -103,7 +103,7 @@ Phase 0 contained only the proposal documents, manifest, test, and pull-request 
 - Explicit policies on manuscript priority, real-person dialogue, Thiel, endings, objections, and model review.
 - Ordered parts with stable IDs, status, and a question for each part.
 
-Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-003 acceptances and self-objection, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
+Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-004 acceptances, the self-objection, the open-conflict disposition and ADR-013, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
 
 ## 6. Response-score model
 
@@ -190,7 +190,7 @@ Current standard-library Python tests cover:
 - Presence of proposal documents and both alternative prologues.
 - A recorded bridge selection, two retained candidate files, and revision still marked planned.
 - Exact agreement between manifest source IDs and the source register.
-- Unique objection IDs, preserved original statuses, the appended O-001 through O-003 acceptances, and the bridge self-objection.
+- Unique objection IDs, preserved original statuses, exactly four appended acceptances for O-001 through O-004, the bridge self-objection, and the open-conflict disposition with ADR-013.
 
 Phase 1 also checks relative links, JSON parsing, and scans for forbidden dash characters and forbidden repository URI schemes. These checks do not establish literary quality, source completeness, or technical plausibility.
 
