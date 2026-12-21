@@ -2,8 +2,8 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Anchor comparison, version 0.2  
-**Phase:** Alternative prologues and source development before generated apparatus
+**Status:** Anchor selected, objection dispositions in progress, version 0.2.1  
+**Phase:** Bridge revision preparation before Book I and generated apparatus
 
 *Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
 
@@ -13,14 +13,11 @@
 
 The working suspicion is that competence can make harm admirable and passion can make it contagious. The book must test that suspicion rather than decorate a predetermined conclusion.
 
-## Narrative anchor candidates
+## Selected narrative anchor
 
-Two complete short alternative prologues now exist:
+The author selected [**The Bridge That Held**](books/00_prologus/alternatives/bridge.md) on 2026-12-21. An evacuation bridge becomes the only permitted route, then closes for a safety test while downstream pumps still need attention. The complete short draft is the selected anchor, not a revised canonical prologue.
 
-- [The Bell That Worked](books/00_prologus/alternatives/bell.md): a reliable flood warning becomes an instrument of coordination and command.
-- [The Bridge That Held](books/00_prologus/alternatives/bridge.md): an evacuation bridge becomes the only permitted route, then closes for a safety test while downstream pumps still need attention.
-
-The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommends **The Bridge That Held** for the next revision. This is a non-binding recommendation, not an author selection. The author must choose an anchor and dispose of the open objections before Book I.
+[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision.** O-002 through O-009 remain open and require reasoned dispositions before Book I.
 
 ## Governing distinctions
 
@@ -43,4 +40,4 @@ The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommends **The Bridge That 
 
 ## Current boundary
 
-This phase contains two complete short drafts, not a selected or revised canonical prologue. It does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, or qualified acoustic and engineering review. The objections remain visible in the register rather than being silently resolved.
+This phase contains two complete short drafts and a selected anchor, not a revised canonical prologue. It does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, or qualified acoustic and engineering review. Earlier objection text remains visible, with new dispositions appended rather than silently rewriting the record.

@@ -1,24 +1,30 @@
 {
   "title": "Codex Resonare",
   "description": "An attempt to grapple with the existence of competent passionate evil.",
-  "version": "0.2.0",
-  "status": "anchor-comparison",
+  "version": "0.2.1",
+  "status": "anchor-selected-objections-pending",
   "date": "2026-12-21",
   "standalone": true,
   "relationship_to_previous_codices": "formal-dialogue",
   "central_question": "When a competent and passionate actor does harm effectively, what does the act awaken in other people, and who answers for the responses it recruits?",
-  "narrative_anchor": "Pending author selection",
-  "anchor_recommendation": "The Bridge That Held, recommended by comparison only and not selected by the author",
+  "narrative_anchor": "The Bridge That Held",
+  "anchor_selection": {
+    "status": "selected-by-author",
+    "date": "2026-12-21",
+    "path": "books/00_prologus/alternatives/bridge.md",
+    "revision_status": "planned"
+  },
+  "anchor_recommendation": "The Bridge That Held, recommended by comparison and selected by the author on 2026-12-21",
   "narrative_anchor_candidates": [
     {
       "title": "The Bell That Worked",
       "path": "books/00_prologus/alternatives/bell.md",
-      "status": "complete-short-alternative-draft"
+      "status": "complete-short-alternative-draft-not-selected"
     },
     {
       "title": "The Bridge That Held",
       "path": "books/00_prologus/alternatives/bridge.md",
-      "status": "complete-short-alternative-draft"
+      "status": "selected-by-author-revision-pending"
     }
   ],
   "policies": {
@@ -33,9 +39,9 @@
     {
       "id": "prologus",
       "order": 0,
-      "title": "Prologue: anchor pending",
+      "title": "The Bridge That Held: revision pending",
       "status": "planned",
-      "question": "What changes when an effective good becomes an instrument of coordination, command, or compulsory access?"
+      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?"
     },
     {
       "id": "de-efficacia",

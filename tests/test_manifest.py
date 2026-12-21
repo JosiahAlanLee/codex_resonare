@@ -55,17 +55,25 @@ class ManifestTests(unittest.TestCase):
             with self.subTest(document=relative):
                 self.assertTrue((ROOT / relative).is_file())
 
-    def test_anchor_candidates_exist_and_selection_is_pending(self):
-        self.assertEqual(self.manifest["narrative_anchor"], "Pending author selection")
+    def test_anchor_selection_and_candidates_are_recorded(self):
+        self.assertEqual(self.manifest["narrative_anchor"], "The Bridge That Held")
+        selection = self.manifest["anchor_selection"]
+        self.assertEqual(selection["status"], "selected-by-author")
+        self.assertEqual(selection["revision_status"], "planned")
         candidates = self.manifest["narrative_anchor_candidates"]
         self.assertEqual(len(candidates), 2)
-        self.assertIn("not selected", self.manifest["anchor_recommendation"])
         for candidate in candidates:
             with self.subTest(candidate=candidate["title"]):
                 self.assertTrue((ROOT / candidate["path"]).is_file())
-                self.assertEqual(
-                    candidate["status"], "complete-short-alternative-draft"
-                )
+        by_title = {candidate["title"]: candidate for candidate in candidates}
+        self.assertEqual(
+            by_title["The Bridge That Held"]["status"],
+            "selected-by-author-revision-pending",
+        )
+        self.assertEqual(
+            by_title["The Bell That Worked"]["status"],
+            "complete-short-alternative-draft-not-selected",
+        )
 
     def test_manifest_source_ids_match_source_register(self):
         register = (ROOT / "docs/SOURCES.md").read_text(encoding="utf-8")
@@ -73,7 +81,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(set(self.manifest["source_ids"]), registered)
         self.assertEqual(len(self.manifest["source_ids"]), len(registered))
 
-    def test_objection_ids_are_unique_and_open(self):
+    def test_objection_history_and_o_001_disposition_are_preserved(self):
         register = (ROOT / "docs/objections/register.md").read_text(
             encoding="utf-8"
         )
@@ -85,6 +93,10 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(statuses), len(ids))
         self.assertTrue(all(status == "open" for status in statuses))
+        self.assertIn("**Disposition status:** accepted", register)
+        self.assertIn(
+            "**Author disposition:** Accepted with bridge revision.", register
+        )
 
 
 if __name__ == "__main__":

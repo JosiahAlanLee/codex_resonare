@@ -1,8 +1,8 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2 phase 1 comparison  
+**Version:** 0.2.1 author decision addendum  
 **Date:** 2026-12-21  
-**Status:** Two alternatives drafted; anchor selection and objection dispositions pending
+**Status:** Bridge selected; O-001 accepted with revision; O-002 through O-009 pending
 
 ## 1. Purpose
 
@@ -23,7 +23,7 @@ The repository should make the work inspectable without allowing the inspection 
 | Phase | Required output | Gate to proceed |
 |---|---|---|
 | **0. Proposal** | Concept, architecture, source policy, decisions, manifest, initial objections | Author critique and disposition of O-001 through O-008 |
-| **1. Dramatic spine** | Two alternative prologues and a comparison, then one revised prologue and Book I after author selection | Author selects an anchor and disposes objections; plain reading preserves conflict; Thiel audio and required sources checked |
+| **1. Dramatic spine** | Two alternative prologues and a comparison, then one revised prologue and Book I after anchor selection and objection dispositions | Author selects an anchor and disposes objections; plain reading preserves conflict; Thiel audio and required sources checked |
 | **2. Remaining prose** | Books II to V and a realized responsory | Independent readers identify no character who exists only as a thesis |
 | **3. Response apparatus** | Versioned response scores and derived artifacts | Every artifact traces to one canonical source and states its limits |
 | **4. Material edition** | Plates, canons, optional cipher, binding | Visual, audio, cipher, and physical checks actually performed |
@@ -31,7 +31,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The comparison recommends the bridge, but the author has not selected an anchor. The revised canonical prologue and Book I have not started.
+**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 with bridge revision. O-002 through O-009 remain open. The revised canonical prologue and Book I have not started.
 
 ## 4. Proposed tree
 
@@ -99,11 +99,11 @@ Phase 0 contained only the proposal documents, manifest, test, and pull-request 
 
 - Title, version, date, and status.
 - The standalone and formal-dialogue relationship.
-- The central question, pending narrative anchor, two candidate paths, and any non-binding comparison recommendation.
+- The central question, selected narrative anchor, author selection record, two candidate paths, and revision status.
 - Explicit policies on manuscript priority, real-person dialogue, Thiel, endings, objections, and model review.
 - Ordered parts with stable IDs, status, and a question for each part.
 
-Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a pending anchor with two alternatives, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
+Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 acceptance, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
 
 ## 6. Response-score model
 
@@ -188,16 +188,15 @@ Current standard-library Python tests cover:
 - Nonempty questions and planned status.
 - Explicit literature, attribution, ending, and review policies.
 - Presence of proposal documents and both alternative prologues.
-- A pending anchor, two candidates, and a recommendation explicitly marked as not selected.
+- A recorded bridge selection, two retained candidate files, and revision still marked planned.
 - Exact agreement between manifest source IDs and the source register.
-- Unique objection IDs and absence of silently closed entries.
+- Unique objection IDs, preserved original statuses, and the appended O-001 acceptance.
 
 Phase 1 also checks relative links, JSON parsing, and scans for forbidden dash characters and forbidden repository URI schemes. These checks do not establish literary quality, source completeness, or technical plausibility.
 
 Later validation may add:
 
 - Response-score schema and relative-link integrity checks in the test suite.
-- Response-score schema checks.
 - Derived-artifact provenance checks.
 - Manuscript and score divergence checks.
 - Quote-to-source checks with timestamps or passage identifiers.

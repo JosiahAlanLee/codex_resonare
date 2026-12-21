@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2 phase 1 comparison  
+**Version:** 0.2.1 author decision addendum  
 **Date:** 2026-12-21  
-**Status:** Two anchors drafted; author selection and objection dispositions pending
+**Status:** Bridge selected; O-001 accepted with revision; O-002 through O-009 pending
 
 ## Question
 
@@ -18,7 +18,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 1. **The third book needs a new question, not another acoustic treatise.** *Speculorum* already contains a tuner, a choirmaster, and *Cista Resonantiae*. *Intervallorum* already asks when voice and exit can alter a relation. *Resonare* moves from the physics of resonance and the mechanics of correction to the ethics of amplification, attraction, imitation, and recruited participation.
 
-2. **Two narrative anchors are drafted, and neither is selected.** *The Bell That Worked* makes a reliable flood warning coordinate labor and command. *The Bridge That Held* makes an evacuation bridge the only permitted route before a safety test closes it. The [phase 1 comparison](ANCHOR-COMPARISON.md) recommends the bridge for the next revision, but that recommendation is not an author disposition.
+2. **The author selected The Bridge That Held.** It makes an evacuation bridge the only permitted route before a safety test closes it. *The Bell That Worked* remains an unselected alternative. The [phase 1 comparison](ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation and accepted O-001 with bridge revision.
 
 3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer.
 
@@ -30,7 +30,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 ## Methodology and inspection limits
 
-This proposal uses four kinds of evidence:
+This proposal uses five kinds of evidence:
 
 - Direct inspection of the earlier codices at the commits recorded in [Source Notes](#source-notes).
 - The official episode page, official YouTube recording page, and secondary reporting for the contemporary Thiel interview.
@@ -58,11 +58,11 @@ The limits matter:
 
 The distinction is not that the earlier books ignore other people. *Intervallorum* is deeply concerned with them. The distinction is the new center of gravity. *Intervallorum* asks whether a warning can become effective correction. *Resonare* asks what happens when an act is already effective and the dangerous question is how its effectiveness recruits other people's admiration, habit, fear, benefit, imitation, and silence.
 
-## 2. Narrative anchor candidates
+## 2. Narrative anchor selection
 
-Two complete short prologues now exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommends the bridge for the next plain-reading revision because it is more distinct from the earlier codices and gives Mara greater independent agency. The author has not selected an anchor.
+Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. Its revision remains planned.
 
-### Candidate A: The Bell That Worked
+### Candidate A, not selected: The Bell That Worked
 
 The river town of Vell suffers repeated floods. Elian Voss, a bell-founder of exceptional skill and genuine devotion, creates a warning bell whose tone carries above water, wind, and ordinary noise. During its first winter, the bell helps save eleven people. His passion is real. So is the good.
 
@@ -80,9 +80,9 @@ The phase 0 specimen was only a tonal sketch. The complete alternative draft now
 - The bell's later uses must grow from identifiable design and institutional choices rather than from an unexplained corruption of a neutral object.
 - The ending must not reward Elian with a convenient conversion, punish Mara for speaking, or imply that destroying the bell repairs the past.
 
-### Candidate B: The Bridge That Held
+### Candidate B, selected: The Bridge That Held
 
-Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft and the reasons for recommending it are in the [anchor comparison](ANCHOR-COMPARISON.md).
+Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md).
 
 ## 3. The philosophical problem
 
@@ -140,7 +140,7 @@ Thiel, Aristotle, Plato, Weil, Le Guin, Arendt, Marlowe, and Goethe appear only 
 
 ### Fictional company
 
-Elian is a bell-founder under Candidate A and a bridge engineer under Candidate B. Sera's technical relationship to him changes with that choice. The shared dramatic functions below do not select either anchor.
+The author selected Candidate B, so Elian is a bridge engineer for the next revision. Candidate A roles remain documented for the unselected bell alternative. The shared dramatic functions below do not constitute a second anchor selection.
 
 | Character | Want | Blind spot | Capacity to surprise the author |
 |---|---|---|---|
@@ -151,9 +151,9 @@ Elian is a bell-founder under Candidate A and a bridge engineer under Candidate 
 
 The author or editor also appears at designated points. The book must ask whether its own excellent sentences, beautiful plates, and satisfying counterpoint are doing to harmful eloquence what the town does to Elian's working creation.
 
-## 5. Proposed sequence
+## 5. Original bell-centered sequence, not approved
 
-The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. If the author selects the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements.
+The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet.
 
 | Part | Dramatic movement | Philosophical pressure | Later apparatus, if earned |
 |---|---|---|---|
@@ -213,7 +213,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Open Questions
 
-1. Should the author select the bridge, retain the bell, or request another alternative? If the bell is retained, what new question distinguishes it from *Speculorum*'s tuner and *Cista Resonantiae*, and from Le Guin's bells?
+1. What response in Book I can change the proposed bridge sequence rather than merely illustrate effectiveness, and how can the revision preserve the distinctness that answered O-001?
 2. Can Elian remain morally intelligent and sympathetic without the book excusing him?
 3. Can Mara possess authority, desire, and error without becoming a device for Elian's education?
 4. Does the focus on passionate evil exclude bureaucratic, ordinary, or thoughtless participation?
@@ -224,8 +224,8 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Choose the anchor at the author gate.** Select the bridge, retain the bell, or request another alternative. Record reasoned dispositions in the append-only register; the comparison's recommendation is not a selection.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 is accepted with revision. Record reasoned dispositions for O-002 through O-009 in the append-only register before Book I.
 2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
-3. **Obtain technical review.** Check the bell's masking claim and the bridge's load test, closures, and bypass with qualified readers. Revise or remove unsupported specifics.
+3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
-5. **Write only after the gate.** Revise one prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.
+5. **Write only after the gate.** Revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.

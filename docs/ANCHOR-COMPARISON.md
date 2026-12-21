@@ -1,8 +1,8 @@
 # Anchor Comparison: Bell and Bridge
 
-**Version:** 0.1 phase 1 comparison  
+**Version:** 0.1.1 comparison with author decision addendum  
 **Date:** 2026-12-21  
-**Status:** Recommendation only; no anchor has been selected by the author
+**Status:** Bridge selected by the author; O-001 accepted with bridge revision
 
 ## Drafts under comparison
 
@@ -42,7 +42,7 @@ The limits are material:
 
 ## Recommendation
 
-**The Bridge That Held is the stronger working anchor for the next plain-reading revision.** This is a reasoned recommendation, not an author disposition.
+**The Bridge That Held is the stronger working anchor for the next plain-reading revision.** This was a reasoned recommendation, not an author disposition when made. The author subsequently selected the bridge and accepted O-001 with bridge revision on 2026-12-21. See the author decision addendum below.
 
 The recommendation rests on four reasons:
 
@@ -79,7 +79,7 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Objections affected by this phase
 
-- **O-001:** Evidence and a non-acoustic alternative now exist. The author's selection remains pending.
+- **O-001:** Accepted with bridge revision on 2026-12-21. The bridge is selected and its revision remains planned.
 - **O-002:** Plato and Faust inspections add substance. Arendt inspection remains partial, and passion has not been justified as necessary. Open.
 - **O-003:** Both drafts give Mara material choices, but neither yet contains a sufficient objection to the book's own beauty. Independent review remains absent. Open.
 - **O-004:** Mara rejects Sera, Elian refuses certification, and the council retains a safety case. These are local disputes, not proof that the five-book sequence will preserve disagreement. Open.
@@ -91,9 +91,9 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Open questions
 
-1. Does the author select the bridge, retain the bell, or request another alternative?
-2. If the bridge is selected, what response in Book I can change the proposed sequence rather than merely illustrate effectiveness?
-3. If the bell is retained, what new question distinguishes it from *Speculorum* and *Omelas* beyond a change of institution?
+1. What response in Book I can change the proposed bridge sequence rather than merely illustrate effectiveness?
+2. How can the bridge revision preserve the distinctness that answered O-001?
+3. Which bell-derived acoustic motifs, if any, should be excluded so that the selected revision does not combine both anchors by default?
 4. What does Mara want when Elian is not present, and where can she be wrong without the plot punishing her for speaking?
 5. Does either ending give the author an answer too easily?
 6. Which technical details can qualified readers defend, and which should be removed?
@@ -101,11 +101,11 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Next steps
 
-1. **Author gate:** Select an anchor and record reasoned dispositions in the append-only register. Do not treat this recommendation as that decision.
+1. **Remaining author gate:** The bridge is selected and O-001 is accepted with revision. Record reasoned dispositions for O-002 through O-009 in the append-only register before Book I.
 2. **Plain reading:** Ask at least one independent reader to summarize what each character wants and where each argument succeeds. Do not begin with a request to evaluate the concept.
-3. **Technical reading:** Obtain acoustic review for the bell and engineering or emergency-coordination review for the bridge. Revise unsupported specifics.
+3. **Technical reading:** Obtain engineering or emergency-coordination review for the selected bridge. Obtain acoustic review for the bell only if that alternative is revived. Revise unsupported specifics.
 4. **Source completion:** Transcribe the official Thiel passage with timestamps and immediate context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
-5. **Literature first:** Only after the anchor decision, revise one prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
+5. **Literature first:** After the remaining objection dispositions, revise the selected bridge prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
 
 ## Source Notes
 
@@ -129,3 +129,9 @@ Credibility means usefulness for this specific comparison, not blanket verificat
 | [Penguin reader guide to Arendt](https://www.penguinrandomhouse.com/books/320983/eichmann-in-jerusalem-by-hannah-arendt/readers-guide) | 3/5 as publisher secondary discussion with page references; not a substitute for the later primary passages | Page update not stated; accessed 2026-12-21 |
 | [Simone Weil, The Iliad, or The Poem of Force, Mary McCarthy translation](https://www.marxists.org/history/usa/pubs/politics/v2nNovember%201945.pdf) | 5/5 for the accessed 1945 printing | Original printing 1945-11; accessed 2026-12-21 |
 | [Ursula K. Le Guin, The Ones Who Walk Away from Omelas](https://files.commons.gc.cuny.edu/wp-content/blogs.dir/31760/files/2024/01/ursula-k-le-guin-the-ones-who-walk-away-from-omelas.pdf) | 5/5 for the accessed full text | Work 1973; accessed 2026-12-21 |
+
+## Author Decision Addendum, 2026-12-21
+
+The author selected **The Bridge That Held** as the narrative anchor and accepted **O-001 with bridge revision**. The selection accepts the comparison's reasons: greater distinctness from the earlier codices, a material non-acoustic form for response, greater independent agency for Mara, and a productive but unsettled fit with the inspected Faust materials.
+
+The bell remains an unselected alternative. The bridge draft is not yet a revised canonical prologue, and the original bell-centered five-book sequence is not approved. O-002 through O-009 remain open. Book I and generated apparatus remain paused pending their reasoned dispositions and the required independent, source, and technical review.

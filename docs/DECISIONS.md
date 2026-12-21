@@ -68,8 +68,16 @@
 
 ## ADR-009: Alternative anchors remain distinct until author selection
 
-**Status:** Proposed comparison recommendation; author selection pending  
+**Status:** Superseded by ADR-010 on 2026-12-21  
 **Context:** The bell candidate repeats acoustic material already present in the earlier codices and in *Omelas*. The bridge candidate gives response a non-acoustic material form and gives Mara greater independent agency.  
 **Decision:** Preserve two complete short alternatives without combining them. The phase 1 comparison recommends *The Bridge That Held* for the next plain-reading revision, but neither candidate becomes canonical until the author selects one and records reasoned objection dispositions.  
-**Consequences:** The manifest names the anchor as pending. Character roles, the five-book sequence, and technical review requirements remain candidate-dependent. No Book I or generated apparatus may treat the recommendation as approval.  
+**Consequences at the comparison stage:** The manifest named the anchor as pending. Character roles, the five-book sequence, and technical review requirements remained candidate-dependent. No Book I or generated apparatus could treat the recommendation as approval.  
 **Revisit when:** The author selects the bell, selects the bridge, or commissions another alternative.
+
+## ADR-010: Bridge selected and O-001 accepted with revision
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** The phase 1 comparison recommended *The Bridge That Held* because it is more distinct from the earlier codices, gives response a material non-acoustic form, and gives Mara greater independent agency. The author selected the bridge and then accepted O-001 with bridge revision.  
+**Decision:** *The Bridge That Held* is the selected narrative anchor. *The Bell That Worked* remains an unselected alternative. O-001 is accepted on the strength of the completed comparison and the author's selection, with the bridge revision required to preserve its distinctive dramatic work.  
+**Consequences:** The manifest names the bridge while its revision remains planned. The original bell-centered sequence is not approved. O-002 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** Plain reading or technical review shows that the bridge revision does not preserve its distinctive conflict, or the author explicitly changes the anchor.

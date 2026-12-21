@@ -225,3 +225,14 @@ Obtain qualified independent review. Record which details are defensible, which 
 ### Author disposition
 
 Pending.
+
+## Author Disposition Addendum, 2026-12-21
+
+### O-001 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted with bridge revision.  
+**Date:** 2026-12-21  
+**Reason:** The author selected *The Bridge That Held* after the completed comparison. Its routes, load paths, maintenance access, and closure rules perform dramatic work distinct from the earlier codices' acoustic apparatus, and Mara receives greater independent agency.  
+**Resulting action:** The bridge is the selected narrative anchor and its revision remains planned. The bell is retained as an unselected alternative. The original bell-centered sequence is not approved.  
+**Remaining gate:** O-002 through O-009 remain open. Book I and generated apparatus remain paused pending their reasoned dispositions and the required review.
