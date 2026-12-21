@@ -87,5 +87,13 @@
 **Status:** Accepted by the author on 2026-12-21  
 **Context:** O-002 warns that competent passionate evil may exclude bureaucratic, ordinary, thoughtless, or unpassionate participation. Arendt inspection remains partial, with an authorized introduction and opening chapter plus a secondary publisher guide.  
 **Decision:** Accept O-002. Passion is one axis of attention, craft, devotion, and commitment, not a necessary condition for harm. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility.  
-**Consequences:** The bridge revision must not make intensity a prerequisite for culpability or participation. Later primary Arendt passages remain required before Book III is fixed. O-003 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Consequences at the O-002 decision:** The bridge revision was required not to make intensity a prerequisite for culpability or participation. Later primary Arendt passages remained required before Book III could be fixed. O-003 through O-009 remained open, and Book I and generated apparatus remained gated.  
 **Revisit when:** The required Arendt primary reading or independent philosophical review materially challenges this framework.
+
+## ADR-012: Add an explicit self-objection to the book's beauty
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-003 warns that resonance may aestheticize harm and turn affected people into instruments in someone else's score. The selected bridge draft rewards admiration for redundancy, technical care, and the old drawing.  
+**Decision:** Accept O-003 and add a labeled non-canonical author self-objection to the bridge draft. The note challenges tragic elegance, Mara's instrumentalization, and any reading of the final drawing as an authorial reward.  
+**Consequences:** The revision must dramatize resistance rather than rely on the appended note. Mara needs a life beyond Elian's education, and readers must be able to refuse the bridge without punishment. Independent and affected-reader review remains required. O-004 through O-009 remain open.  
+**Revisit when:** Independent readers show that the prose still rewards coercion or denies Mara independent judgment.

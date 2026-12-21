@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.2 author decision addendum  
+**Version:** 0.2.3 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 and O-002 accepted; O-003 through O-009 pending
+**Status:** Bridge selected; O-001 through O-003 accepted; O-004 through O-009 pending
 
 ## Question
 
@@ -183,7 +183,7 @@ The work will use AI and computational tools while examining effective agency an
 
 The book must not turn affected people into material for Elian's story. Mara and others need histories that exceed their function in Elian's story. Historical atrocities must not be used as decorative equivalents for a fictional municipal dispute. Any comparison must state its scope and disanalogies.
 
-Most importantly, the codex must risk making harmful eloquence attractive. That risk is not a reason to avoid the subject. It is a reason to include an explicit objection to the book's own beauty and to seek readers who are not rewarded by the author's approval.
+Most importantly, the codex must risk making harmful eloquence attractive. Under O-003, the author accepted an explicit self-objection, now appended to the selected bridge draft as a labeled non-canonical note. It challenges tragic elegance, Mara's instrumentalization, and any reading of the old drawing as an authorial reward. The revision must dramatize resistance rather than rely on the note. Independent and affected readers must test whether readers can refuse the bridge without being punished.
 
 ## Source Notes
 
@@ -224,7 +224,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected, O-001 is accepted with revision, and O-002 is accepted with passion as one axis. Record reasoned dispositions for O-003 through O-009 in the append-only register before Book I.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-003 are accepted. Record reasoned dispositions for O-004 through O-009 in the append-only register before Book I.
 2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.

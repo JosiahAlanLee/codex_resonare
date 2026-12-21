@@ -51,3 +51,13 @@ Elian offered to carry the pump parts himself as soon as the test ended. Mara to
 At dawn, the council closed the bridge for its load test. Mara took the old drawing to the downstream gate. The drawing still showed the bypass, but the council had changed the lock and Mara did not know whether any of the old mechanism remained.
 
 For the first time, she did not ask Elian whether the bridge would hold.
+
+---
+
+## Author Self-Objection to This Draft
+
+**Status:** Non-canonical note added under O-003 on 2026-12-21.
+
+The redundant arches, the saved eleven, Mara's technical care, and the old drawing are arranged to reward admiration. That pleasure can make closure feel like tragic necessity rather than a distribution of power. Mara must not exist only to complete Elian's education or to make the author's sentences beautiful. The final drawing must not become a reward for her suffering or proof that the author has solved the conflict.
+
+A reader should be able to hate the bridge, refuse its terms, or remain unpersuaded by Mara without the draft punishing that judgment. This note is an objection, not evidence that the draft has answered it. Independent and affected readers must test whether the prose actually permits that resistance.

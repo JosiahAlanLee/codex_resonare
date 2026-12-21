@@ -93,13 +93,21 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(statuses), len(ids))
         self.assertTrue(all(status == "open" for status in statuses))
-        self.assertEqual(register.count("**Disposition status:** accepted"), 2)
+        self.assertEqual(register.count("**Disposition status:** accepted"), 3)
         self.assertIn(
             "**Author disposition:** Accepted with bridge revision.", register
         )
         self.assertIn(
             "**Author disposition:** Accepted: passion is one axis.", register
         )
+        self.assertIn(
+            "**Author disposition:** Accepted: add self-objection.", register
+        )
+        bridge = (ROOT / "books/00_prologus/alternatives/bridge.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("## Author Self-Objection to This Draft", bridge)
+        self.assertIn("Non-canonical note added under O-003", bridge)
 
 
 if __name__ == "__main__":

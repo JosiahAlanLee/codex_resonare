@@ -245,3 +245,12 @@ Pending.
 **Reason:** The phrase competent passionate evil must not exclude bureaucratic, ordinary, thoughtless, or unpassionate participation in harm. Passion can sustain attention or devotion, but it is not a necessary condition for culpable action or recruited participation.  
 **Resulting action:** Retain the concept's explicit statement that passion is a separate axis. Bureaucratic routine, accommodation, and benefit must remain possible forms of responsibility in the bridge revision. Later primary Arendt passages on thoughtlessness, bureaucracy, and responsibility are still required before Book III is fixed.  
 **Remaining gate:** O-003 through O-009 remain open. This disposition does not waive the Arendt source inspection, independent review, Book I gate, or generated-apparatus gate.
+
+### O-003 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: add self-objection.  
+**Date:** 2026-12-21  
+**Reason:** The bridge's redundancy, the saved eleven, Mara's technical care, and the old drawing can make coercion beautiful and turn affected people into material for the author's design. A note alone cannot prove that the prose resists that pleasure.  
+**Resulting action:** Add a clearly labeled non-canonical author self-objection to `books/00_prologus/alternatives/bridge.md` and align the concept's ethical boundaries. The revision must dramatize Mara's independent life and permit readers to refuse the bridge without being punished. Independent and affected-reader review remains required.  
+**Remaining gate:** O-004 through O-009 remain open. This disposition does not waive independent review, the Book I gate, or the generated-apparatus gate.
