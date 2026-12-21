@@ -236,3 +236,12 @@ Pending.
 **Reason:** The author selected *The Bridge That Held* after the completed comparison. Its routes, load paths, maintenance access, and closure rules perform dramatic work distinct from the earlier codices' acoustic apparatus, and Mara receives greater independent agency.  
 **Resulting action:** The bridge is the selected narrative anchor and its revision remains planned. The bell is retained as an unselected alternative. The original bell-centered sequence is not approved.  
 **Remaining gate:** O-002 through O-009 remain open. Book I and generated apparatus remain paused pending their reasoned dispositions and the required review.
+
+### O-002 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: passion is one axis.  
+**Date:** 2026-12-21  
+**Reason:** The phrase competent passionate evil must not exclude bureaucratic, ordinary, thoughtless, or unpassionate participation in harm. Passion can sustain attention or devotion, but it is not a necessary condition for culpable action or recruited participation.  
+**Resulting action:** Retain the concept's explicit statement that passion is a separate axis. Bureaucratic routine, accommodation, and benefit must remain possible forms of responsibility in the bridge revision. Later primary Arendt passages on thoughtlessness, bureaucracy, and responsibility are still required before Book III is fixed.  
+**Remaining gate:** O-003 through O-009 remain open. This disposition does not waive the Arendt source inspection, independent review, Book I gate, or generated-apparatus gate.

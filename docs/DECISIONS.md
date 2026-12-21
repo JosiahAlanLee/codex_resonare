@@ -79,5 +79,13 @@
 **Status:** Accepted by the author on 2026-12-21  
 **Context:** The phase 1 comparison recommended *The Bridge That Held* because it is more distinct from the earlier codices, gives response a material non-acoustic form, and gives Mara greater independent agency. The author selected the bridge and then accepted O-001 with bridge revision.  
 **Decision:** *The Bridge That Held* is the selected narrative anchor. *The Bell That Worked* remains an unselected alternative. O-001 is accepted on the strength of the completed comparison and the author's selection, with the bridge revision required to preserve its distinctive dramatic work.  
-**Consequences:** The manifest names the bridge while its revision remains planned. The original bell-centered sequence is not approved. O-002 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Consequences at the O-001 decision:** The manifest named the bridge while its revision remained planned. The original bell-centered sequence was not approved. O-002 through O-009 remained open, and Book I and generated apparatus remained gated.  
 **Revisit when:** Plain reading or technical review shows that the bridge revision does not preserve its distinctive conflict, or the author explicitly changes the anchor.
+
+## ADR-011: Passion is one axis, not a necessary condition for harm
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-002 warns that competent passionate evil may exclude bureaucratic, ordinary, thoughtless, or unpassionate participation. Arendt inspection remains partial, with an authorized introduction and opening chapter plus a secondary publisher guide.  
+**Decision:** Accept O-002. Passion is one axis of attention, craft, devotion, and commitment, not a necessary condition for harm. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility.  
+**Consequences:** The bridge revision must not make intensity a prerequisite for culpability or participation. Later primary Arendt passages remain required before Book III is fixed. O-003 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** The required Arendt primary reading or independent philosophical review materially challenges this framework.

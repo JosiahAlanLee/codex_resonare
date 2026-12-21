@@ -81,7 +81,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(set(self.manifest["source_ids"]), registered)
         self.assertEqual(len(self.manifest["source_ids"]), len(registered))
 
-    def test_objection_history_and_o_001_disposition_are_preserved(self):
+    def test_objection_history_and_dispositions_are_preserved(self):
         register = (ROOT / "docs/objections/register.md").read_text(
             encoding="utf-8"
         )
@@ -93,9 +93,12 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(statuses), len(ids))
         self.assertTrue(all(status == "open" for status in statuses))
-        self.assertIn("**Disposition status:** accepted", register)
+        self.assertEqual(register.count("**Disposition status:** accepted"), 2)
         self.assertIn(
             "**Author disposition:** Accepted with bridge revision.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: passion is one axis.", register
         )
 
 
