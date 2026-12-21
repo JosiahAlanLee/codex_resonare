@@ -49,10 +49,29 @@ class ManifestTests(unittest.TestCase):
             "docs/ARCHITECTURE.md",
             "docs/SOURCES.md",
             "docs/DECISIONS.md",
+            "docs/ANCHOR-COMPARISON.md",
             "docs/objections/register.md",
         ):
             with self.subTest(document=relative):
                 self.assertTrue((ROOT / relative).is_file())
+
+    def test_anchor_candidates_exist_and_selection_is_pending(self):
+        self.assertEqual(self.manifest["narrative_anchor"], "Pending author selection")
+        candidates = self.manifest["narrative_anchor_candidates"]
+        self.assertEqual(len(candidates), 2)
+        self.assertIn("not selected", self.manifest["anchor_recommendation"])
+        for candidate in candidates:
+            with self.subTest(candidate=candidate["title"]):
+                self.assertTrue((ROOT / candidate["path"]).is_file())
+                self.assertEqual(
+                    candidate["status"], "complete-short-alternative-draft"
+                )
+
+    def test_manifest_source_ids_match_source_register(self):
+        register = (ROOT / "docs/SOURCES.md").read_text(encoding="utf-8")
+        registered = set(re.findall(r"^\| (S\d{2}[a-z]?) \|", register, re.MULTILINE))
+        self.assertEqual(set(self.manifest["source_ids"]), registered)
+        self.assertEqual(len(self.manifest["source_ids"]), len(registered))
 
     def test_objection_ids_are_unique_and_open(self):
         register = (ROOT / "docs/objections/register.md").read_text(

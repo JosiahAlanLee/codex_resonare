@@ -1,0 +1,131 @@
+# Anchor Comparison: Bell and Bridge
+
+**Version:** 0.1 phase 1 comparison  
+**Date:** 2026-12-21  
+**Status:** Recommendation only; no anchor has been selected by the author
+
+## Drafts under comparison
+
+- [The Bell That Worked](../books/00_prologus/alternatives/bell.md): an acoustic warning becomes a reliable instrument of coordination and command.
+- [The Bridge That Held](../books/00_prologus/alternatives/bridge.md): an evacuation bridge becomes the only permitted route, then closes for a safety test while the downstream pumps still need attention.
+
+Both are complete short prologues, not tonal specimens. Both preserve a genuine good, a defensible coordination problem, and an unresolved ending. Neither contains dialogue for a real person or a direct quotation from the Thiel interview.
+
+## Methodology and inspection limits
+
+This comparison uses close reading of the two drafts against the derivative-work, aestheticization, dialogue, and scope objections in the register. It also uses the earlier codices at the commits recorded below and the source inspections added in phase 1.
+
+The limits are material:
+
+- These are model-assisted literary drafts. No independent or affected reader has reviewed them. Agreement among models would not be corroboration.
+- The earlier books were inspected for literary and philosophical design. Their mathematical, historical, and operational claims were not independently reverified.
+- The official Thiel recording was located on YouTube, but the audio was not heard and the transcript text was not retrieved. The official page exposes a transcript control, which is not evidence that the transcript was read. Exact Thiel wording therefore remains secondary and is not quoted in either prologue.
+- Arendt inspection is partial. Penguin's authorized sample covers the introduction and opening chapter. Penguin's reader guide supplies secondary discussion and page references for later passages. The later primary passages on thoughtlessness, bureaucracy, and responsibility still require inspection in an identified edition.
+- Faust inspection covers selected scenes, not either complete work. Marlowe's inspected text is the 1628 quarto with editorial scene divisions. Goethe's Part II passages use Bayard Taylor's translation. The inspected Part I Dungeon text does not identify its translator on the page, so its wording must be collated before quotation.
+- Plato was read in Jowett's translation on a Perseus-derived host. Greek nuance was not independently examined. Loeb automated access was blocked.
+- The bell's masking of pump signals and the bridge's load test, bypass, and closure rules are fictional technical proposals. They have not received acoustic or engineering review.
+- No response score, plate, canon, cipher, or binding code was created. No complete book build exists or was run.
+
+## Comparison
+
+| Criterion | The Bell That Worked | The Bridge That Held |
+|---|---|---|
+| Distinctness from the earlier codices | Weakest point. *Speculorum* already begins with a tuner and contains *Cista Resonantiae*. *Intervallorum* already asks when voice and exit alter a relation. A bell-centered third book risks becoming another acoustic system. | Stronger. Load paths, route dependence, maintenance access, and closure rules provide a non-acoustic dramatic arrangement. The title can remain the verb *resonare*, meaning to respond, without requiring a sonic plot. |
+| Relation to *Omelas* | Direct and dangerous. Le Guin's festival begins with bells, and this draft makes a bell the center of civic life. The connection must be acknowledged rather than treated as innocent. | Less direct. The bridge does not reproduce *Omelas*'s opening or its child as the hidden cost. It still needs to avoid becoming a simple allegory in which one sufferer explains the town. |
+| Genuine competence and genuine good | Elian's craft and the eleven saved are real. The later council also has real coordination gains. | Elian's redundant design and the eleven saved are real. Mara initially supports the closures because the ford is dangerous. The later safety test is also defensible. |
+| Mara's agency and material cost | Mara keeps her own record, benefits from the schedule, rejects Sera's demand to break the bell, and asks for silence. She still risks existing mainly as an objection to Elian's design. | Mara supports the closures, uses her pass, benefits from the inspector's praise of her pump records, considers the danger to her crew, orders them out, and acts on the old drawing. She has more independent motion, but the final bypass must not become an automatic authorial endorsement. |
+| Institutional plausibility | Emergency coordination and curfew use are plausible. The claim that one bell masks three pump signals needs acoustic and operational review. | Route closure and load testing are plausible. The crack, permitted loads, removed bypass, and available alternatives need engineering review. |
+| Philosophical reach | Strong for attention, masking, acoustic legitimacy, and the difference between hearing and answering. It can easily slide into suggesting that dissonance is automatically virtuous. | Strong for accommodation, distributed load, maintenance, compelled participation, and the difference between a structure's strength and a community's freedom. It can easily slide into suggesting that every durable structure is domination. |
+| Risk of predetermined conclusions | High in the final scene. The clerk, the agenda, and the ringer can become too neat an emblem of institutional bad faith. Elian must remain more intelligent than his defense. | High in the final image. The old drawing can become a magical authorial answer. Mara's uncertainty and the council's safety case must remain real. |
+| Suitability for five books | Natural affinity with counterpoint and response scores, but also the greatest temptation to let apparatus replace prose. | Requires more invention to connect each book to response rather than sound. That difficulty may protect the priority of literature over generated apparatus. |
+| Fit with the inspected Faust materials | Can stage devotion to craft and the pleasure of power, but the acoustic frame is not required by those texts. | Especially strong. Goethe's Faust joins aspiration to error, imagines collective freedom while directing reward, allure, conscription, and compulsion, and receives an ending involving grace and Margaret's intercession. |
+
+## Recommendation
+
+**The Bridge That Held is the stronger working anchor for the next plain-reading revision.** This is a reasoned recommendation, not an author disposition.
+
+The recommendation rests on four reasons:
+
+1. **It answers O-001 more directly.** The bridge performs dramatic work without repeating the earlier codices' tuner, choir, resonance chamber, or Le Guin's bells.
+2. **It gives response a material form.** People reorganize routes, labor, maintenance, and permission around something that genuinely works. Accommodation can therefore be shown without reducing resonance to audible similarity.
+3. **It gives Mara more than an objection to Elian.** She helps create the arrangement, benefits from it, confronts a risk she helped accept, protects her crew, and chooses an uncertain action. Her story does not begin only when Elian needs correction.
+4. **It opens the inspected Faust comparison without settling it.** Goethe's project is effective and imaginatively emancipatory while depending on other people's labor and compliance. Its ending does not say that achievement alone redeems. That complexity serves the central question better than a simple opposition between a beautiful instrument and its victims.
+
+The bell should remain available as an alternative. It is stronger if the author wants literal resonance, acoustic masking, and formal counterpoint to be the book's explicit subject. Selecting it would require a more explicit account of what this third bell asks that *Speculorum* and *Omelas* did not already ask. Combining the two anchors by default would weaken the test rather than resolve it.
+
+## What the source inspections change
+
+### Effectiveness is not yet practical wisdom
+
+Aristotle's inspected Book VI supports the distinction between calculating successfully toward a target and choosing a good end. Both drafts therefore keep effectiveness real. The council's records cannot be dismissed as mere fraud, and Elian's early good cannot be retroactively called a mistake.
+
+### Plato prevents a single dramatic pole
+
+In *Gorgias* 475a-479e, Socrates argues that doing wrong is worse than suffering it and compares just punishment to medicine for vice. In 483a-486e, Callicles challenges the conventional restraints and Socratic way of life. The manuscript should not let Socrates win automatically or turn Callicles into a modern cartoon. The bridge draft is useful here because Ivo's safety argument and Mara's access argument can both retain force.
+
+### Marlowe does not offer a simple success story
+
+In the inspected 1628 text, Faustus imagines profit, delight, power, honor, and omnipotence in Scene 1. In Scene 19 he begs time to stop and cries, "O Ile leap up to Heaven, who puls me downe?" Scene 20 ends with the chorus warning against unlawful wondering. These passages do not support a simple claim that passionate competence is vindicated by what it accomplishes. They also should not be reduced to a claim that knowledge itself is the sole sin.
+
+### Goethe makes other people's responses central
+
+The heavenly prologue joins human aspiration to error. In Part I's Dungeon, Margaret refuses Faust's attempt to force her escape, commends herself to judgment, and is declared saved while Faust departs with Mephistopheles. In Part II, Faust imagines people standing on free soil while directing that they be moved by "Reward, allure, conscript, compel." The final scene joins unwearied aspiration to grace, and Margaret appears among those who intercede for him.
+
+The inspected texts therefore complicate the reported Thiel comparison rather than merely confirming it. Achievement, aspiration, grace, coercion, suffering, and another person's love cannot be collapsed into one mechanism of redemption. This is an interpretation of the accessed translations, not a claim about Thiel's intention or a complete account of Goethe's theology.
+
+### Arendt limits the passion premise
+
+The authorized sample and publisher guide are enough to require caution, not enough to claim that Arendt's whole argument has been mastered. Passion should remain one axis of the fiction, not a necessary condition for participation in harm. Ivo's routines, Mara's accommodation, and other people's benefits must remain possible forms of responsibility. The later primary Arendt passages are still required before Book III is fixed.
+
+## Objections affected by this phase
+
+- **O-001:** Evidence and a non-acoustic alternative now exist. The author's selection remains pending.
+- **O-002:** Plato and Faust inspections add substance. Arendt inspection remains partial, and passion has not been justified as necessary. Open.
+- **O-003:** Both drafts give Mara material choices, but neither yet contains a sufficient objection to the book's own beauty. Independent review remains absent. Open.
+- **O-004:** Mara rejects Sera, Elian refuses certification, and the council retains a safety case. These are local disputes, not proof that the five-book sequence will preserve disagreement. Open.
+- **O-005:** The official recording is located, but audio and transcript inspection remain incomplete. Open.
+- **O-006:** The required next substantive work has been performed: two prologues, a comparison, and the available priority inspections with their limits recorded. Further architecture should stop until the author responds. Author disposition pending.
+- **O-007:** No independent review has occurred. Open.
+- **O-008:** No Latin review has occurred. Open.
+- **O-009:** New technical objection recorded for the acoustic and engineering specifics. Open.
+
+## Open questions
+
+1. Does the author select the bridge, retain the bell, or request another alternative?
+2. If the bridge is selected, what response in Book I can change the proposed sequence rather than merely illustrate effectiveness?
+3. If the bell is retained, what new question distinguishes it from *Speculorum* and *Omelas* beyond a change of institution?
+4. What does Mara want when Elian is not present, and where can she be wrong without the plot punishing her for speaking?
+5. Does either ending give the author an answer too easily?
+6. Which technical details can qualified readers defend, and which should be removed?
+7. Who will review the philosophical, historical, labor, religious, acoustic, and engineering comparisons independently?
+
+## Next steps
+
+1. **Author gate:** Select an anchor and record reasoned dispositions in the append-only register. Do not treat this recommendation as that decision.
+2. **Plain reading:** Ask at least one independent reader to summarize what each character wants and where each argument succeeds. Do not begin with a request to evaluate the concept.
+3. **Technical reading:** Obtain acoustic review for the bell and engineering or emergency-coordination review for the bridge. Revise unsupported specifics.
+4. **Source completion:** Transcribe the official Thiel passage with timestamps and immediate context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
+5. **Literature first:** Only after the anchor decision, revise one prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
+
+## Source Notes
+
+Credibility means usefulness for this specific comparison, not blanket verification of every claim in a source.
+
+| Source | Credibility | Last updated or access limit |
+|---|---:|---|
+| [Intervallorum Clavis](https://github.com/JosiahAlanLee/Codex-Intervallorum/blob/8a1bdd3efe597bfc4d8e74b5b315b8dbc6598b82/books/07_septimus/manuscript/clavis.md) | 5/5 as primary editorial statement | Commit inspected 2026-12-21 |
+| [Speculorum prologue](https://github.com/JosiahAlanLee/Codex_Speculorum/blob/ef6ceaa12c19eea81ab272daacbcc704e0521602/books/00_prologus/manuscript/prologus.md) and [Book III](https://github.com/JosiahAlanLee/Codex_Speculorum/blob/ef6ceaa12c19eea81ab272daacbcc704e0521602/books/03_liber_tertius/manuscript/reading-edition.md) | 5/5 for literary design; mathematical claims not independently verified | Commit inspected 2026-12-21 |
+| [Official MD MEETS episode page](https://shows.acast.com/md-meets/episodes/peter-thiel-the-ai-crisis-europes-decline-the-battle-for-ame) | 4/5 for identity, date, and described scope; audio not heard | Episode 2026-09-24; accessed 2026-12-21 |
+| [Official YouTube recording](https://www.youtube.com/watch?v=B7yl7fEHeKM) | 4/5 for recording identity, date, chapters, and transcript control; neither audio nor transcript text inspected | Published 2026-09-24; accessed 2026-12-21 |
+| [IBTimes UK secondary report](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154) | 3/5 as secondary transcription and context | Reported 2026-10-01; accessed 2026-12-21 |
+| [Aristotle, Nicomachean Ethics Book VI, Ross translation](https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html) | 5/5 for the accessed translation | Page metadata 2021-06-09; accessed 2026-12-21 |
+| [Plato, Gorgias 475a-479e, Jowett translation](https://www.greekmythology.com/sources/plato/gorgias/475-479) | 4/5 for the accessed Greek and English passage; host apparatus is secondary | Page citation dated 2026-10-05; accessed 2026-12-21 |
+| [Plato, Gorgias 483a-486e, Jowett translation](https://www.greekmythology.com/sources/plato/gorgias/483-486) | 4/5 for the accessed translation | Translation 1892; page update not stated; accessed 2026-12-21 |
+| [Marlowe, Doctor Faustus, Scene 1](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_1), [Scene 19](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_19), and [Scene 20](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_20) | 5/5 for the accessed 1628 quarto text; scene divisions are editorial | Page revisions inspected 2026-12-21 |
+| [Goethe, Faust, Prologue in Heaven, Bayard Taylor translation](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Prologue_in_heaven) | 5/5 for the accessed translation; German nuance not independently examined | Translation 1870-1871; page revision inspected 2026-12-21 |
+| [Goethe, Faust Part II, Act V scenes V](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/V), [VI](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI), and [VII](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII) | 5/5 for the accessed Taylor translation | Translation 1871; page revisions inspected 2026-12-21 |
+| [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | 3/5 for the full accessed scene; translator not identified on the page and collation required | Page update not stated; accessed 2026-12-21 |
+| [Arendt, Eichmann in Jerusalem, authorized Penguin sample](https://cdn.penguin.co.uk/dam-assets/books/9780241552292/9780241552292-sample.pdf) | 4/5 for the inspected introduction and opening chapter; later passages not included | Penguin Classics edition 2022; accessed 2026-12-21 |
+| [Penguin reader guide to Arendt](https://www.penguinrandomhouse.com/books/320983/eichmann-in-jerusalem-by-hannah-arendt/readers-guide) | 3/5 as publisher secondary discussion with page references; not a substitute for the later primary passages | Page update not stated; accessed 2026-12-21 |
+| [Simone Weil, The Iliad, or The Poem of Force, Mary McCarthy translation](https://www.marxists.org/history/usa/pubs/politics/v2nNovember%201945.pdf) | 5/5 for the accessed 1945 printing | Original printing 1945-11; accessed 2026-12-21 |
+| [Ursula K. Le Guin, The Ones Who Walk Away from Omelas](https://files.commons.gc.cuny.edu/wp-content/blogs.dir/31760/files/2024/01/ursula-k-le-guin-the-ones-who-walk-away-from-omelas.pdf) | 5/5 for the accessed full text | Work 1973; accessed 2026-12-21 |

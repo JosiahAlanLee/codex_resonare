@@ -154,3 +154,74 @@ Obtain competent Latin review before using the titles in a bound manuscript. Kee
 ### Author disposition
 
 Pending.
+
+## Phase 1 addendum, 2026-12-21
+
+This addendum appends evidence and does not close or rewrite O-001 through O-008. The two complete drafts and the comparison are recorded in `docs/ANCHOR-COMPARISON.md`.
+
+### O-001 evidence
+
+The bell and the non-acoustic bridge have been drafted and compared. The comparison recommends the bridge because it answers the derivative-work objection more directly and gives Mara greater independent agency. It also records the bell's advantages for literal resonance and counterpoint. No anchor has been selected.
+
+**Author disposition:** Pending.
+
+### O-002 evidence
+
+Plato 475a-479e and 483a-486e, selected Marlowe scenes, and selected Goethe scenes have been inspected. Arendt inspection remains partial: an authorized introduction and opening chapter plus a publisher's secondary reader guide. The inspected Faust scenes complicate any simple account of achievement and redemption. They do not establish that passion is necessary for harm.
+
+**Author disposition:** Pending.
+
+### O-003 evidence
+
+Both drafts give Mara benefits, compromises, and choices. Mara rejects Sera's demand to break the bell in one draft and orders her own crew out of the pump house in the other. Neither draft yet contains a sufficient objection to the book's own beauty, and no independent review has occurred.
+
+**Author disposition:** Pending.
+
+### O-004 evidence
+
+The drafts preserve local disagreements: Mara rejects Sera, Elian refuses to certify a pedestrian crossing, and the council retains a safety case. These scenes do not establish that the proposed five-book sequence will avoid predetermined conclusions.
+
+**Author disposition:** Pending.
+
+### O-005 evidence
+
+The official YouTube recording and its chapter list were located. The audio was not heard and the transcript text was not retrieved. All Thiel wording remains secondary, and neither prologue quotes it.
+
+**Author disposition:** Pending.
+
+### O-006 evidence
+
+Two complete short prologues, the anchor comparison, and the available priority source inspections have been completed. Remaining access limits are recorded in `docs/SOURCES.md`. Further architecture should stop at the author gate.
+
+**Author disposition:** Pending.
+
+### O-007 evidence
+
+No independent or affected reader has reviewed the drafts. Technical and literary review requirements have been added, but recording a requirement is not meeting it.
+
+**Author disposition:** Pending.
+
+### O-008 evidence
+
+No Latin review occurred in this phase. The bridge comparison uses *resonare* as a verb meaning to respond, not as proof that the proposed part titles are grammatically sound.
+
+**Author disposition:** Pending.
+
+## O-009
+
+**Date:** 2026-12-21  
+**Object:** Technical plausibility of the alternative prologues  
+**Severity:** Medium  
+**Status:** open
+
+### Objection
+
+The bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass are specific technical claims. They have not received acoustic, engineering, or emergency-coordination review. Treating them as plausible merely because they serve the plot would repeat the error of confusing functional elegance with justification.
+
+### Required response
+
+Obtain qualified independent review. Record which details are defensible, which require revision, and which should be removed. Do not use a technical review to settle the philosophical or authorial questions by itself.
+
+### Author disposition
+
+Pending.

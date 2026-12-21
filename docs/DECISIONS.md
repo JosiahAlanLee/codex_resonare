@@ -65,3 +65,11 @@
 **Decision:** Create one minimal README commit on `main`, then place all substantive proposal work on `feature/concept-architecture` and open a draft pull request.  
 **Consequences:** `main` contains only repository identity and status before review. No manuscript or architecture is merged without the pull-request process.  
 **Revisit when:** The repository has an established base branch and review history.
+
+## ADR-009: Alternative anchors remain distinct until author selection
+
+**Status:** Proposed comparison recommendation; author selection pending  
+**Context:** The bell candidate repeats acoustic material already present in the earlier codices and in *Omelas*. The bridge candidate gives response a non-acoustic material form and gives Mara greater independent agency.  
+**Decision:** Preserve two complete short alternatives without combining them. The phase 1 comparison recommends *The Bridge That Held* for the next plain-reading revision, but neither candidate becomes canonical until the author selects one and records reasoned objection dispositions.  
+**Consequences:** The manifest names the anchor as pending. Character roles, the five-book sequence, and technical review requirements remain candidate-dependent. No Book I or generated apparatus may treat the recommendation as approval.  
+**Revisit when:** The author selects the bell, selects the bridge, or commissions another alternative.
