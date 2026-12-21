@@ -1,0 +1,67 @@
+# Decision Records
+
+**Date:** 2026-12-21
+
+## ADR-001: Standalone work in formal dialogue
+
+**Status:** Accepted in the commissioning conversation  
+**Context:** The new repository could become a direct sequel, a shared narrative, or a separate work related through form and questions.  
+**Decision:** *Codex Resonare* is standalone. It shares no continuing characters or plot with the earlier codices. It may cite their motifs and argue with their methods.  
+**Consequences:** The new book needs its own dramatic world and cannot rely on earlier lore. Similarities must be acknowledged rather than treated as accidental.  
+**Revisit when:** The author explicitly commissions a shared narrative.
+
+## ADR-002: Thiel is one voice among several
+
+**Status:** Accepted in the commissioning conversation  
+**Context:** The repository description echoes a recent argument about evil and competence.  
+**Decision:** Thiel's documented argument is an interlocutor, not the governing thesis or a license to psychologize him.  
+**Consequences:** The book requires countervoices, exact source handling, and space for arguments that Thiel's reported distinction does not settle.  
+**Revisit when:** New primary material changes the account of the interview.
+
+## ADR-003: Literature before apparatus
+
+**Status:** Proposed  
+**Context:** *Speculorum* is conceptually concentrated but sometimes under-realized dramatically. *Intervallorum* is literarily stronger but expansive and editorially unfinished.  
+**Decision:** Complete the dramatic spine before commissioning generated plates, canons, ciphers, or binding systems.  
+**Consequences:** Early pull requests may look small. Apparatus cannot be used to conceal an unresolved structural problem.  
+**Revisit when:** A specific artifact is needed to solve an identified literary problem.
+
+## ADR-004: Real people appear through testimony only
+
+**Status:** Proposed  
+**Context:** Literary dialogue can easily put invented words into a real person's mouth.  
+**Decision:** Real people appear through cited texts and access records. Fictional characters may respond to those texts.  
+**Consequences:** Documentary and fictional layers must remain visibly distinct.  
+**Revisit when:** The author explicitly commissions a documented historical drama with a different review standard.
+
+## ADR-005: No hidden authoritative ending
+
+**Status:** Proposed  
+**Context:** Both earlier books use sealed or coded material. A digest can verify identity without settling interpretation.  
+**Decision:** The responsory may invite responses but may not conceal a plaintext that claims to resolve the work authoritatively.  
+**Consequences:** The ending must work as drama and argument before any cipher is considered.  
+**Revisit when:** A new form can preserve contestability and human reading.
+
+## ADR-006: Append-only objections with reasoned dispositions
+
+**Status:** Proposed  
+**Context:** Preserving dissent is not the same as answering it, while unanimous acceptance can look too clean.  
+**Decision:** Objections remain in the register. Every disposition requires a reason, date, and resulting action or explicit no-action rationale.  
+**Consequences:** Open and rejected entries remain visible.  
+**Revisit when:** A better editorial workflow preserves the same history and accountability.
+
+## ADR-007: Source inspection and computational verification remain separate
+
+**Status:** Proposed  
+**Context:** A program can check an implementation while the cited historical or philosophical source remains unread.  
+**Decision:** Source encounter and claim check use separate labels.  
+**Consequences:** Tests cannot promote secondary or preview material into primary inspection.  
+**Revisit when:** A schema expresses the distinction more clearly without losing information.
+
+## ADR-008: Minimal initialization of the empty repository
+
+**Status:** Accepted in the commissioning conversation  
+**Context:** GitHub cannot open a pull request until a base branch and initial commit exist.  
+**Decision:** Create one minimal README commit on `main`, then place all substantive proposal work on `feature/concept-architecture` and open a draft pull request.  
+**Consequences:** `main` contains only repository identity and status before review. No manuscript or architecture is merged without the pull-request process.  
+**Revisit when:** The repository has an established base branch and review history.
