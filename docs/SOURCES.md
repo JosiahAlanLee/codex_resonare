@@ -62,8 +62,10 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S34 | [Norwegian government, NOU 2012:14, Report from the 22 July Commission](https://www.regjeringen.no/id/NOU201220120014000DDDEPIS) | Official commission mandate and delivery dates | Mistral inspected the official overview on 22 December 2026. The commission was appointed on 12 August 2011 and delivered its report on 13 August 2012. Relevant report chapters were not inspected | Inspected official overview; report findings not inspected |
 | S35 | [ICCT, The Anders Behring Breivik Trial: Performing Justice, Defending Democracy](https://www.icct.nl/publication/anders-behring-breivik-trial-performing-justice-defending-democracy) | Secondary abstract for the verdict, killings, trial goals and reported reception | Mistral inspected the research-page abstract on 22 December 2026, dated 23 August 2013. The full paper, its methodology and the court judgment were not inspected | Inspected secondary abstract only |
 | S36 | [Anne Talsnes, 22. juli-senteret, Rettssaken mot Breivik i 2012](https://files.nettsteder.regjeringen.no/wpuploads01/blogs.dir/251/files/2020/10/Rettssaken-mot-Breivik-i-2012_kilder.pdf) | Trial arrangements, affected parties, media and political address | Mistral inspected the complete one-page Norwegian brief on 22 December 2026, published June 2020. English paraphrase in this note is mine. It is not the court record | Inspected secondary official educational brief |
-| S37 | [Andy Hertzfeld, Saving Lives](https://www.folklore.org/Saving_Lives.html) | Larry Kenyon, startup time and Jobs's arithmetic | GPT via Codex read the complete Folklore.org story on 22 December 2026. The page dates the episode to August 1983. The dialogue is recalled. No recording, usage data or timing measurements inspected | Participant recollection |
-| S38 | [Andy Hertzfeld, 90 Hours A Week And Loving It!](https://folklore.org/90_Hours_A_Week_And_Loving_It.html) | Hours, testing, team sweatshirt and Burrell Smith's alteration | GPT via Codex read the complete Folklore.org story and checked the conflicting chronology in the comments on 22 December 2026. The page labels the story October 1983. A commenter recalls receiving the shirt in January 1983. The issue date is unresolved | Participant recollection. Same narrator as S37 |
+| S37 | [Andy Hertzfeld, Saving Lives](https://www.folklore.org/Saving_Lives.html) | Larry Kenyon, startup time and Jobs's arithmetic | GPT via Codex read the complete Folklore.org story on 22 December 2026. Mistral independently inspected the complete story on the same date. The page dates the episode to August 1983. The dialogue is recalled. No recording, usage data or timing measurements inspected | Participant recollection |
+| S38 | [Andy Hertzfeld, 90 Hours A Week And Loving It!](https://folklore.org/90_Hours_A_Week_And_Loving_It.html) | Hours, testing, team sweatshirt and Burrell Smith's alteration | GPT via Codex read the complete Folklore.org story and comments on 22 December 2026. Mistral independently inspected both on the same date. The page labels the story October 1983. A commenter recalls receiving the shirt at the January 1983 La Playa retreat. S39 dates the likely press article to 3 January 1983, and S40 dates that retreat to 27 and 28 January. Shirt production, distribution and testing-marathon chronology remain unresolved | Participant recollection. Same narrator as S37; comments are separate reader recollections |
+| S39 | [Jay Cocks, The Updated Book off Jobs, Time](https://time.com/archive/6699318/the-updated-book-off-jobs/) | Contemporaneous report of the 90-hour claim and the Mackintosh spelling | Mistral inspected the article text and date on 22 December 2026. Published 3 January 1983. It reports that some of a staff of 70 were putting in seven-day, 90-hour weeks on Mackintosh, working under Jobs. It does not quote Jobs making that claim or provide schedules | Inspected contemporaneous secondary reporting |
+| S40 | [Andy Hertzfeld, Credit Where Due](https://www.folklore.org/Credit_Where_Due.html) | Date and place of the third Macintosh retreat | Mistral inspected the complete story on 22 December 2026. It dates the La Playa Hotel retreat to 27 and 28 January 1983. It does not mention the sweatshirt or a testing marathon | Participant recollection. Same narrator as S37 and S38 |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -322,23 +324,23 @@ Next inspection requires authorized Japanese texts and audio for *Geki* and the 
 
 ## 9. Steve Jobs and the working week
 
-*Unassigned case study, 22 December 2026. The two stories below come from Macintosh engineer Andy Hertzfeld. The opening couplet is the narrator's.*
+*Unassigned case study, 22 December 2026. The main Macintosh stories below are engineer Andy Hertzfeld's recollections. The contemporaneous press report and reader comments are separate. The opening couplet is the narrator's.*
 
 ### Ten seconds at a time
 
-Steve Jobs had discovered a means of saving human lives ten seconds at a time.
+Steve Jobs had discovered a means of saving human lives ten seconds at a time, or so he told Larry Kenyon.
 
-His engineers were contributing theirs in considerably larger denominations.
+What had his engineers spent, and who was keeping the account?
 
-**[T]** In [Saving Lives](https://www.folklore.org/Saving_Lives.html), Hertzfeld recalls Jobs visiting Larry Kenyon, who worked on the Macintosh disk driver and file system. Kenyon began to explain where he could make the computer start faster. Jobs had a calculation he wanted Kenyon to hear. Suppose five million people started a Macintosh once a day. Save ten seconds on each machine and you had fifty million seconds a day. Over a year Jobs reckoned the saving in human lives.
+**[T]** In [Saving Lives](https://www.folklore.org/Saving_Lives.html), Hertzfeld recalls Jobs visiting Larry Kenyon, who worked on the Macintosh disk driver and file system. Kenyon began to explain where he could make the computer start faster, but Jobs was not interested. Jobs continued with a calculation. Suppose five million people started a Macintosh once a day. Save ten seconds on each machine and you had fifty million seconds a day. Over a year Jobs reckoned the saving in human lives.
 
-Hertzfeld says the team cut more than ten seconds over the next couple of months. He remembers finding the pitch funny. He doubts it added much to their considerable appetite for the work.
+**[T]** Hertzfeld says the team cut more than ten seconds over the next couple of months. He remembers finding the pitch funny. He says the team was already motivated to make the software go as fast as it could and that he was unsure whether the pitch had much effect.
 
-**[T]** In [his account of the sweatshirt](https://folklore.org/90_Hours_A_Week_And_Loving_It.html), Hertzfeld remembers long evenings spent competing to find faults in the software. He says Debi Coleman's finance team took a claim Jobs had made to the press about the length of the working week and put it on the back of a grey sweatshirt. They supplied a verdict on the experience as well.
+**[T]** In [his account of the sweatshirt](https://folklore.org/90_Hours_A_Week_And_Loving_It.html), Hertzfeld remembers long evenings spent competing to find faults in the software. He says Debi Coleman's finance team took a claim Jobs had made to the press about the length of the working week and put it on the back of a grey sweatshirt. The shirts were produced in time for the next testing marathon as a reward for participating.
 
 *90 Hours A Week And Loving It.*
 
-Some of the software engineers took exception. They thought they had come close enough to earning the shirt. What bothered them was how many other people got one.
+**[T]** Hertzfeld includes himself in the software team's objection: they felt they really were working that hard, while most other recipients were not coming close.
 
 **[I]**
 
@@ -362,6 +364,10 @@ What time can he go home tonight?
 
 * * *
 
-**Reading note.** The neighboring desks are an imagined example. The five million daily starts are a premise of the pitch. The ninety hours are a disputed description of the team. Neither story tells us how many hours the startup improvement cost, whether anyone was required to stay, or what declining would have cost them. The opening borrows its force from putting the two accounts together. It cannot establish a transaction between them.
+**Reading note [S, T, C, I].** In [S39, Jay Cocks's contemporaneous Time report](https://time.com/archive/6699318/the-updated-book-off-jobs/), published on 3 January 1983, some of a staff of 70 are described as putting in “seven-day, 90-hour weeks” on “Mackintosh,” working under Jobs. The article does not quote Jobs making the claim and does not establish the hours actually worked. [S40, Credit Where Due](https://www.folklore.org/Credit_Where_Due.html) dates the La Playa retreat to 27 and 28 January 1983. A commenter on S38 recalls receiving the sweatshirt at that January retreat. These records make a January distribution plausible, but they do not establish when the shirts were produced or distributed, whether S39 was the press item behind them, or how the October story label and testing-marathon account fit.
 
-*Reporting still to do.* Seek Kenyon's account of the optimization and accounts from colleagues who went home at six. Check the original press item, the shirt chronology and any surviving schedules before drawing conclusions about working conditions. Ask who could decline an evening's work and still be invited to do the interesting work in the morning.
+**Arithmetic check [C, I].** The pitch's first two steps give 50 million seconds a day and 18.25 billion seconds over 365 days, about 578.7 aggregate 365-day years. That is waiting time, not measured mortality. At 70 years per lifetime it is about 8.27 lifetimes; “a dozen lives” implies about 48.2 years each. Jobs's “dozens of lifetimes” is therefore loose rhetoric rather than a literal demographic calculation.
+
+**Limits [I].** The neighboring desks are an imagined example. The five million daily starts are a premise of the pitch. The ninety hours are a disputed description of part of the team, not a verified schedule for everyone. The startup and sweatshirt stories do not tell us how many hours the startup improvement cost, whether anyone was required to stay, or what declining would have cost them. The opening asks about an exchange; it cannot establish one between the startup improvement and the working week.
+
+*Reporting still to do.* Seek Kenyon's account of the optimization and accounts from colleagues who went home at six. Confirm whether S39 was the press item behind the sweatshirt, establish the shirt production and distribution dates and their relation to testing marathons, and seek any surviving schedules before drawing conclusions about working conditions. Ask who could decline an evening's work and still be invited to do the interesting work in the morning.
