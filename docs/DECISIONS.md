@@ -105,3 +105,11 @@
 **Decision:** Accept O-004. The sequence remains provisional. Characters must be able to win local arguments, change the proposed sequence, and preserve at least one dramatic or philosophical objection that the author cannot answer neatly.  
 **Consequences:** The bridge revision and independent plain reading must test whether conflict can alter the book rather than merely decorate its conclusion. No character may exist solely to deliver the author's thesis. O-005 through O-009 remain open, and Book I and generated apparatus remain gated.  
 **Revisit when:** Independent plain reading shows that characters exist only to illustrate the conclusion, or the author explicitly approves a replacement sequence after its conflict has been tested.
+
+## ADR-014: Official Thiel transcription precedes direct quotation
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-005 warns that exact Thiel wording rests on secondary reporting. The official recording was located, but its audio and transcript text were not inspected.  
+**Decision:** Accept O-005. No direct manuscript quotation from the Thiel interview is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded in the source register. Secondary reporting may remain in the proposal only with an explicit secondary-transcription label.  
+**Consequences:** Neither current prologue quotes Thiel, and the concept's reported wording remains secondary. The required transcription has not yet been performed. O-006 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** The official recording has been transcribed and checked in context, or the author explicitly changes the quotation policy after source review.

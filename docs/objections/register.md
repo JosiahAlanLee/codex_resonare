@@ -263,3 +263,12 @@ Pending.
 **Reason:** The drafts contain local disagreements, but those scenes do not prove that the five-book sequence will avoid predetermined conclusions. Characters must be able to win local arguments, alter the proposed sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer.  
 **Resulting action:** Keep the sequence provisional and require the bridge revision and plain reading to preserve open conflict rather than merely illustrate the author's conclusion. No character may exist solely to deliver that conclusion, and at least one substantive objection within the drama must remain visibly unresolved.  
 **Remaining gate:** O-005 through O-009 remain open. This disposition does not waive independent plain reading, the Book I gate, or the generated-apparatus gate.
+
+### O-005 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: transcribe with timestamps first.  
+**Date:** 2026-12-21  
+**Reason:** Exact Thiel wording currently rests on secondary reporting. The official recording was located, but neither its audio nor its transcript text was inspected, so secondary transcription cannot establish verified wording for a direct manuscript quotation.  
+**Resulting action:** Before any direct quotation, transcribe the official recording with timestamps and immediate context and record that inspection in `docs/SOURCES.md`. Until then, keep all Thiel wording labeled as secondary transcription and do not quote it in a manuscript. Neither current prologue quotes Thiel. No transcription has yet been performed under this disposition.  
+**Remaining gate:** O-006 through O-009 remain open. This disposition does not waive the required source inspection, independent review, the Book I gate, or the generated-apparatus gate.

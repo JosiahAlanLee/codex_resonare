@@ -1,8 +1,8 @@
 # Anchor Comparison: Bell and Bridge
 
-**Version:** 0.1.4 comparison with author decision addenda  
+**Version:** 0.1.5 comparison with author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-004 accepted; O-005 through O-009 pending
+**Status:** Bridge selected; O-001 through O-005 accepted; O-006 through O-009 pending
 
 ## Drafts under comparison
 
@@ -83,7 +83,7 @@ The authorized sample and publisher guide are enough to require caution, not eno
 - **O-002:** Accepted on 2026-12-21. Passion is one axis, not a necessary condition for harm. Arendt inspection remains partial, and later primary passages are still required before Book III is fixed.
 - **O-003:** Accepted on 2026-12-21. A non-canonical author self-objection is now appended to the selected bridge draft. Independent and affected-reader review remains absent and required.
 - **O-004:** Accepted on 2026-12-21 with open conflict preserved as a requirement. Mara rejects Sera, Elian refuses certification, and the council retains a safety case, but these local disputes are not proof that the five-book sequence will preserve disagreement. The sequence remains provisional, and characters must be able to win local arguments, change it, and leave at least one substantive objection unresolved.
-- **O-005:** The official recording is located, but audio and transcript inspection remain incomplete. Open.
+- **O-005:** Accepted on 2026-12-21 with official transcription required first. The recording is located, but neither audio nor transcript text has been inspected. No direct manuscript quotation is permitted until the official recording is transcribed with timestamps and immediate context and the inspection is recorded. Neither current prologue quotes Thiel, and no transcription has yet occurred.
 - **O-006:** The required next substantive work has been performed: two prologues, a comparison, and the available priority inspections with their limits recorded. Further architecture should stop until the author responds. Author disposition pending.
 - **O-007:** No independent review has occurred. Open.
 - **O-008:** No Latin review has occurred. Open.
@@ -101,7 +101,7 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Next steps
 
-1. **Remaining author gate:** The bridge is selected and O-001 through O-004 are accepted. Record reasoned dispositions for O-005 through O-009 in the append-only register before Book I.
+1. **Remaining author gate:** The bridge is selected and O-001 through O-005 are accepted. Record reasoned dispositions for O-006 through O-009 in the append-only register before Book I.
 2. **Plain reading:** Ask at least one independent reader to summarize what each character wants and where each argument succeeds. Do not begin with a request to evaluate the concept.
 3. **Technical reading:** Obtain engineering or emergency-coordination review for the selected bridge. Obtain acoustic review for the bell only if that alternative is revived. Revise unsupported specifics.
 4. **Source completion:** Transcribe the official Thiel passage with timestamps and immediate context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
@@ -134,4 +134,4 @@ Credibility means usefulness for this specific comparison, not blanket verificat
 
 The author selected **The Bridge That Held** as the narrative anchor and accepted **O-001 with bridge revision**. The selection accepts the comparison's reasons: greater distinctness from the earlier codices, a material non-acoustic form for response, greater independent agency for Mara, and a productive but unsettled fit with the inspected Faust materials.
 
-The bell remains an unselected alternative. The bridge draft is not yet a revised canonical prologue, and the original bell-centered five-book sequence is not approved. The author has accepted O-001 with bridge revision, O-002 with passion treated as one axis, O-003 with an explicit self-objection, and O-004 with open conflict preserved as a requirement. A labeled non-canonical note now challenges the bridge draft's tragic elegance and Mara's instrumentalization. Local disagreements do not prove that the sequence avoids predetermined conclusions: characters must be able to win local arguments, change the sequence, and leave at least one substantive objection unresolved. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Later primary Arendt reading and independent affected-reader review are still required. O-005 through O-009 remain open. Book I and generated apparatus remain paused pending their reasoned dispositions and the required independent, source, and technical review.
+The bell remains an unselected alternative. The bridge draft is not yet a revised canonical prologue, and the original bell-centered five-book sequence is not approved. The author has accepted O-001 with bridge revision, O-002 with passion treated as one axis, O-003 with an explicit self-objection, O-004 with open conflict preserved as a requirement, and O-005 with official transcription required before direct Thiel quotation. A labeled non-canonical note now challenges the bridge draft's tragic elegance and Mara's instrumentalization. Local disagreements do not prove that the sequence avoids predetermined conclusions: characters must be able to win local arguments, change the sequence, and leave at least one substantive objection unresolved. Neither prologue quotes Thiel, and the required official transcription has not yet occurred. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Later primary Arendt reading and independent affected-reader review are still required. O-006 through O-009 remain open. Book I and generated apparatus remain paused pending their reasoned dispositions and the required independent, source, and technical review.

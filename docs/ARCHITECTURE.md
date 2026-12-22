@@ -1,8 +1,8 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2.4 author decision addenda  
+**Version:** 0.2.5 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-004 accepted; O-005 through O-009 pending
+**Status:** Bridge selected; O-001 through O-005 accepted; O-006 through O-009 pending
 
 ## 1. Purpose
 
@@ -31,7 +31,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-004. A non-canonical self-objection is appended to the bridge draft, and the sequence must preserve open conflict rather than predetermined conclusions. O-005 through O-009 remain open. The revised canonical prologue and Book I have not started.
+**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-005. A non-canonical self-objection is appended to the bridge draft, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. No transcription has yet occurred. O-006 through O-009 remain open. The revised canonical prologue and Book I have not started.
 
 ## 4. Proposed tree
 
@@ -103,7 +103,7 @@ Phase 0 contained only the proposal documents, manifest, test, and pull-request 
 - Explicit policies on manuscript priority, real-person dialogue, Thiel, endings, objections, and model review.
 - Ordered parts with stable IDs, status, and a question for each part.
 
-Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-004 acceptances, the self-objection, the open-conflict disposition and ADR-013, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
+Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-005 acceptances, the self-objection, the open-conflict disposition and ADR-013, the transcription-first disposition and ADR-014, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest, but may not silently reinterpret these policies.
 
 ## 6. Response-score model
 
@@ -190,7 +190,7 @@ Current standard-library Python tests cover:
 - Presence of proposal documents and both alternative prologues.
 - A recorded bridge selection, two retained candidate files, and revision still marked planned.
 - Exact agreement between manifest source IDs and the source register.
-- Unique objection IDs, preserved original statuses, exactly four appended acceptances for O-001 through O-004, the bridge self-objection, and the open-conflict disposition with ADR-013.
+- Unique objection IDs, preserved original statuses, exactly five appended acceptances for O-001 through O-005, the bridge self-objection, the open-conflict disposition with ADR-013, and the transcription-first disposition with ADR-014.
 
 Phase 1 also checks relative links, JSON parsing, and scans for forbidden dash characters and forbidden repository URI schemes. These checks do not establish literary quality, source completeness, or technical plausibility.
 

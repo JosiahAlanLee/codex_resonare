@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.4 author decision addenda  
+**Version:** 0.2.5 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-004 accepted; O-005 through O-009 pending
+**Status:** Bridge selected; O-001 through O-005 accepted; O-006 through O-009 pending
 
 ## Question
 
@@ -20,7 +20,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 2. **The author selected The Bridge That Held.** It makes an evacuation bridge the only permitted route before a safety test closes it. *The Bell That Worked* remains an unselected alternative. The [phase 1 comparison](ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation and accepted O-001 with bridge revision.
 
-3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer.
+3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer. Under O-005, direct manuscript quotation requires transcription of the official recording with timestamps and immediate context. That transcription has not yet occurred, and current wording remains secondary.
 
 4. **Passion is a separate axis, not a necessary condition for harm.** The author accepted O-002 on that basis. The inspected reports document Thiel's competence argument, not a claim about his inner emotional life. Passion belongs to the fictional bridge engineer and to questions about craft and devotion. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Selected Faust passages have been inspected, while translation collation, wider context, and later Arendt primary reading remain open.
 
@@ -40,7 +40,7 @@ This proposal uses five kinds of evidence:
 
 The limits matter:
 
-- I located the official Thiel recording on YouTube but did not listen to the audio or retrieve the transcript text. Exact wording still rests on secondary transcription and must be checked against the recording before quotation in a manuscript.
+- I located the official Thiel recording on YouTube but did not listen to the audio or retrieve the transcript text. Exact wording still rests on secondary transcription. Under O-005, the official recording must be transcribed with timestamps and immediate context before any direct manuscript quotation. That transcription has not yet occurred.
 - Snopes blocked direct automated reading. Its search preview was inspected, but it is not treated as a directly opened source.
 - Hannah Arendt's *Eichmann in Jerusalem* has been inspected only through Penguin's authorized introduction and opening chapter, plus the publisher's secondary reader guide. The later primary passages on thoughtlessness, bureaucracy, and responsibility remain required.
 - Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. The Part I Dungeon translation requires collation before quotation, and Thiel's reported account is not a substitute for the texts.
@@ -90,7 +90,7 @@ Elian's evacuation bridge genuinely saves eleven people and later becomes the on
 
 The official MD MEETS page dates the Thiel conversation to 24 September 2026 and places it within a broad discussion of AI, politics, and technological effectiveness. ([MD MEETS episode page](https://shows.acast.com/md-meets/episodes/peter-thiel-the-ai-crisis-europes-decline-the-battle-for-ame))
 
-IBTimes reports Thiel's distinction between evil as the moral antonym of good and bad as the functional antonym, followed by the claim that an evil actor may at least be competent and get something done. The same report records his clarification that it is better to be good than evil. These quotations are secondary transcriptions pending an audio check. ([IBTimes UK](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154))
+IBTimes reports Thiel's distinction between evil as the moral antonym of good and bad as the functional antonym, followed by the claim that an evil actor may at least be competent and get something done. The same report records his clarification that it is better to be good than evil. These quotations are secondary transcriptions pending an audio check. Under O-005, no direct manuscript quotation is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded. That transcription has not yet occurred. ([IBTimes UK](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154))
 
 The distinction deserves a serious response. Incompetence can cause real harm, and moral condemnation can become a way of avoiding operational questions. But functional success does not settle the good of an end, the distribution of costs, or the legitimacy of the means.
 
@@ -226,7 +226,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-004 are accepted. Record reasoned dispositions for O-005 through O-009 in the append-only register before Book I.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-005 are accepted. Record reasoned dispositions for O-006 through O-009 in the append-only register before Book I.
 2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
