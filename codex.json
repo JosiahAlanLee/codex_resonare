@@ -1,30 +1,37 @@
 {
   "title": "Codex Resonare",
   "description": "An attempt to grapple with the existence of competent passionate evil.",
-  "version": "0.2.9",
-  "status": "anchor-selected-reviews-pending",
+  "version": "0.4.0",
+  "status": "editable-outline-provisional-drafts-publication-approval-pending",
   "date": "2026-12-22",
   "standalone": true,
+  "standalone_status": "working-premise-only",
   "relationship_to_previous_codices": "formal-dialogue",
+  "relationship_status": "working-premise-only",
   "central_question": "When a competent and passionate actor does harm effectively, what does the act awaken in other people, and who answers for the responses it recruits?",
   "narrative_anchor": "The Bridge That Held",
   "anchor_selection": {
-    "status": "selected-by-author",
+    "status": "provisional-pending-review",
     "date": "2026-12-21",
+    "status_date": "2026-12-22",
     "path": "books/00_prologus/alternatives/bridge.md",
-    "revision_status": "planned"
+    "revision_status": "provisional-draft-pending-review",
+    "revision_path": "books/00_prologus/manuscript/prologus.md",
+    "publication_status": "reviews-pending-explicit-publication-approval",
+    "changes_require_explicit_approval": true
   },
-  "anchor_recommendation": "The Bridge That Held, recommended by comparison and selected by the author on 2026-12-21",
+  "anchor_recommendation": "The Bridge That Held, recommended by comparison and selected by the author on 2026-12-21; current anchor status is provisional pending review",
   "narrative_anchor_candidates": [
     {
       "title": "The Bell That Worked",
       "path": "books/00_prologus/alternatives/bell.md",
-      "status": "complete-short-alternative-draft-not-selected"
+      "status": "complete-short-alternative-draft-preserved"
     },
     {
       "title": "The Bridge That Held",
       "path": "books/00_prologus/alternatives/bridge.md",
-      "status": "selected-by-author-revision-pending"
+      "status": "working-anchor-provisional-revision-pending-review",
+      "revision_path": "books/00_prologus/manuscript/prologus.md"
     }
   ],
   "policies": {
@@ -35,55 +42,49 @@
     "append_only_objections": true,
     "model_agreement_as_independent_corroboration": false
   },
+  "policy_status": {
+    "manuscript_first": "working-preference-only",
+    "real_people_as_fictional_speakers": "vetted-quotation-safeguard",
+    "thiel_as_single_thesis": "working-preference-only",
+    "hidden_authoritative_ending": "working-formal-preference",
+    "append_only_objections": "vetted-history-safeguard-outline-editable",
+    "model_agreement_as_independent_corroboration": "vetted-evidence-safeguard"
+  },
+  "workflow": {
+    "outline_path": "docs/OUTLINE.md",
+    "outline_status": "editable-working-outline",
+    "outline_changes_require_adr": false,
+    "manifest_parts_scope": "existing-manuscripts-only",
+    "explicit_approval_required_for": [
+      "anchor",
+      "quotation-policy",
+      "review-requirements",
+      "publication"
+    ],
+    "objection_history": "append-only",
+    "outline_history": "editable",
+    "review_addendum": "2026-12-22-author-vetting-review",
+    "provisional_experiments": {
+      "generated_apparatus": "allowed-as-narrow-ADR-019-exception",
+      "binding": "allowed-as-narrow-ADR-019-exception",
+      "publication_allowed": false,
+      "reviews_marked_complete": false
+    }
+  },
   "parts": [
     {
       "id": "prologus",
-      "order": 0,
-      "title": "The Bridge That Held: revision pending",
-      "status": "planned",
-      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?"
+      "title": "The Bridge That Held: provisional revision",
+      "status": "provisional-draft-pending-review",
+      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?",
+      "path": "books/00_prologus/manuscript/prologus.md"
     },
     {
       "id": "de-efficacia",
-      "order": 1,
-      "title": "Of Effectiveness",
-      "status": "planned",
-      "question": "Can functional success alter the moral status of an act without changing what the act does to others?"
-    },
-    {
-      "id": "de-passione",
-      "order": 2,
-      "title": "Of Passion",
-      "status": "planned",
-      "question": "When does devotion sustain attention, and when does it become an alibi?"
-    },
-    {
-      "id": "de-consensu",
-      "order": 3,
-      "title": "Of Resonance and Consent",
-      "status": "planned",
-      "question": "How do admiration, habit, benefit, and fear recruit participation without establishing agreement?"
-    },
-    {
-      "id": "de-dissonantia",
-      "order": 4,
-      "title": "Of Dissonance",
-      "status": "planned",
-      "question": "Who is called noisy, and what forms of warning or refusal does that label suppress?"
-    },
-    {
-      "id": "de-responsione",
-      "order": 5,
-      "title": "Of Response and Responsibility",
-      "status": "planned",
-      "question": "Who must answer for design, use, amplification, benefit, and repair?"
-    },
-    {
-      "id": "responsorium",
-      "order": 6,
-      "title": "Responsory",
-      "status": "planned",
-      "question": "What can a reader answer without being granted innocence by the answer?"
+      "title": "Of Effectiveness: provisional draft",
+      "status": "provisional-draft-pending-review",
+      "question": "Can functional success alter the moral status of an act without changing what the act does to others?",
+      "path": "books/01_de-efficacia/manuscript/reading-edition.md"
     }
   ],
   "source_ids": [
@@ -100,10 +101,22 @@
     "S06",
     "S06b",
     "S06c",
+    "S06d",
     "S07a",
     "S07b",
     "S07c",
     "S07d",
-    "S07e"
-  ]
+    "S07e",
+    "S07f"
+  ],
+  "publication_requirements": {
+    "source_verification": "pending-publication-gate-only",
+    "independent_readership": "pending-publication-gate-only",
+    "technical_validation": "pending-publication-gate-only",
+    "latin_review": "pending-before-binding-only",
+    "publication": "explicit-approval-required",
+    "generated_apparatus": "provisional-experiments-allowed",
+    "binding": "provisional-experiments-allowed"
+  },
+  "sequencing_decision": "ADR-019 with 2026-12-22 author review addendum"
 }

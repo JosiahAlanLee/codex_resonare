@@ -308,3 +308,36 @@ Pending.
 **Reason:** The bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass are specific technical claims that have not received qualified independent review. Functional elegance cannot establish technical plausibility, and technical review cannot settle the philosophical or authorial questions by itself.  
 **Resulting action:** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to this existing register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. O-006 permits no new review apparatus meanwhile.  
 **Remaining gate:** No author dispositions remain open. Required independent reader, Latin, technical, and source reviews remain incomplete. This disposition does not itself complete technical review or waive the Book I, binding, or generated-apparatus gates.
+
+## PR 3 evidence
+
+**2026-12-21.** This supplements the original entries. See the [source register](../SOURCES.md) and [PR 3 discussion](https://github.com/JosiahAlanLee/codex_resonare/pull/3).
+
+- O-005. GPT via Codex located the exchange in a timed machine transcription of the Acast copy. The local checksums identify working files. No listening check has occurred. Direct quotation remains blocked.
+- S06d and S07f. GPT via Codex inspected selected Arendt serial passages and compared two Dungeon passages on Owl Eyes with the Gutenberg Taylor text. Mistral reported blocked access to Arendt and checked a different Taylor witness. Independent confirmation remains open.
+- O-006 and O-007. The author requested circulation of the two Vell pieces for Mistral's response. Mistral read commits 5882797 and 1dda820 and accepted the revised pieces for circulation as review prompts. Neither model qualifies as an independent reader.
+- O-009. In addition to the existing questions, check the stop cord, pay clock, restart authority, early closure and store keys, recall for the returns count and opening both leaves of the bridge gate. These are questions for qualified reviewers. No technical finding or Latin review is recorded here.
+
+## Provisional manuscript revision evidence
+
+**2026-12-22.** Mistral revised the provisional prologue and Book I starting from head `3df80333f4a842f9d38025884b6816c590ce1a7b`. This is a model editorial record under ADR-019, not independent reading, source verification, technical validation, Latin review, or corroboration.
+
+- O-003 and O-004. The revision names Nessa Ward, gives her a separate request and written objection, and removes an unmarked crossing of the closed gate from the prologue. Mara now refuses the key because it would transfer an operating decision while the council retained closure authority. Nessa wins an earlier hearing and a separate record, but paid relief, stop authority, and pump-watch coverage remain unresolved, and her sister's lost place remains unrepaired. No replacement book sequence is approved.
+- O-009. The manuscripts now also propose refusal of Mara's requested crossing, paid relief, pump-watch coverage, a pedestrian-gate trial, stamped authorization, and a measured six-minute delay. These are fictional details for qualified review, not technical findings.
+- O-005, O-007, and O-008. No listening check, independent reader recruitment or review, and competent Latin review occurred during this revision. The quotation policy remains unchanged.
+- Preservation. The original bridge alternative, its author self-objection, and the two separate Vell review prompts remain unchanged. No new author disposition is inferred. Generated apparatus and binding remain paused.
+
+## Author vetting review evidence
+
+**2026-12-22.** The author individually reviewed ADR-001 through ADR-019. Current dispositions are recorded in the [decision addendum](../DECISIONS.md), and routine outline changes are recorded in the [editable working outline](../OUTLINE.md). This appendix does not rewrite any earlier entry or accepted disposition.
+
+- O-001. The bridge is a working anchor provisional pending review. Anchor changes require explicit author approval.
+- O-002, O-003, and O-004. Passion as one axis, explicit self-objection, and open conflict are working literary positions rather than blanket vetted constraints. The original bridge self-objection remains preserved.
+- O-005. ADR-004's testimony safeguard is vetted. ADR-014's transcription-first rule is a working preference only; quotation-policy changes require explicit author approval. No listening check or new quotation verification occurred.
+- O-006. The architecture timebox is a working scope preference. Routine outline edits need no ADR or objection disposition. The two Vell review prompts remain preserved and are not candidate prologues or chapters.
+- O-007 and O-009. Independent readership and qualified technical review are publication gates only. No recruitment, review, or technical validation occurred during this vetting.
+- O-008. Competent Latin review is required before binding only. Working titles and outline entries may change before binding. No Latin review occurred.
+- ADR-006 and ADR-007. Append-only objection history and the distinction between source inspection and computational verification are vetted safeguards. Model readings remain non-corroboration.
+- ADR-019. Its limited prologue and Book I authorization remains. Provisional generated-apparatus and binding experiments are allowed as a narrow exception. They do not authorize publication, close reviews, validate claims, or become canon.
+
+Source verification, independent readership, and technical validation remain publication gates only. Competent Latin review remains required before binding only. Publication requires explicit author approval. No independent reader, source, technical, or Latin review occurred during this vetting review.

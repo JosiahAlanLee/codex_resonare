@@ -1,8 +1,10 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.9 author decision addenda  
+**Version:** 0.4.0 author review addendum<br>
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
+**Status:** Editable outline; bridge anchor and provisional drafts pending review
+
+**Current authority note, 2026-12-22:** The [ADR review addendum](DECISIONS.md) and [working outline](OUTLINE.md) govern the current workflow. Earlier selections and acceptances below are historical context, not blanket current vetting. The bridge anchor is provisional; source, independent-reader, and technical reviews are publication-only; Latin review is required before binding only. Provisional generated-apparatus and binding experiments are allowed as a narrow exception to ADR-019, without publication or review closure.
 
 ## Question
 
@@ -14,19 +16,19 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 *Resonare* is used as a verb in the working concept: to sound again, to echo, to respond. The title therefore names an activity rather than a thing called resonance. A bell sounds. An institution answers. A crowd imitates. An objector makes noise. An author revises. None of these responses is automatically consent, and none is automatically innocent. This working interpretation does not replace the competent Latin review required by O-008.
 
-## Executive summary
+## Executive summary and historical decision context
 
 1. **The third book needs a new question, not another acoustic treatise.** *Speculorum* already contains a tuner, a choirmaster, and *Cista Resonantiae*. *Intervallorum* already asks when voice and exit can alter a relation. *Resonare* moves from the physics of resonance and the mechanics of correction to the ethics of amplification, attraction, imitation, and recruited participation.
 
 2. **The author selected The Bridge That Held.** It makes an evacuation bridge the only permitted route before a safety test closes it. *The Bell That Worked* remains an unselected alternative. The [phase 1 comparison](ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation and accepted O-001 with bridge revision.
 
-3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer. Under O-005, direct manuscript quotation requires transcription of the official recording with timestamps and immediate context. That transcription has not yet occurred, and current wording remains secondary.
+3. **Thiel is one documented interlocutor, not the thesis.** His reported distinction between moral evil and functional badness gives the book a contemporary challenge. It does not license a diagnosis of his personality, a simple villain, or a final authorial answer. Under O-005, direct manuscript quotation requires transcription of the official recording with timestamps and immediate context. A timed machine pass awaits verification by ear, and current wording remains secondary.
 
-4. **Passion is a separate axis, not a necessary condition for harm.** The author accepted O-002 on that basis. The inspected reports document Thiel's competence argument, not a claim about his inner emotional life. Passion belongs to the fictional bridge engineer and to questions about craft and devotion. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Selected Faust passages have been inspected, while translation collation, wider context, and later Arendt primary reading remain open.
+4. **Passion is a separate axis, not a necessary condition for harm.** The author accepted O-002 on that basis. The inspected reports document Thiel's competence argument, not a claim about his inner emotional life. Passion belongs to the fictional bridge engineer and to questions about craft and devotion. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility. Selected Faust passages have been inspected, while further translation checks, wider context, and independent checking of S06d remain open.
 
 5. **The author accepted O-004: open conflict must be preserved.** Local disagreements in the drafts are not proof that the five-book sequence avoids predetermined conclusions. Characters must be able to win local arguments, change the sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer. Real people appear only through cited testimony, and no character exists solely to deliver the author's conclusion.
 
-6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Only dated disposition records and status alignment may continue meanwhile. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
+6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Dated records and status updates may continue. The [PR 3 addendum](DECISIONS.md) covers circulation and correction of the two Vell review prompts only. New architecture and generated work remain paused. After the required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
 
 7. **The author accepted O-007: recruit and record independent readers.** No independent or affected reader has reviewed the drafts, and no recruitment has occurred. Recruitment must include plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Their independence, experience, conflicts, and responses must be recorded in the existing register when review occurs. Model agreement is not corroboration.
 
@@ -46,10 +48,10 @@ This proposal uses five kinds of evidence:
 
 The limits matter:
 
-- I located the official Thiel recording on YouTube but did not listen to the audio or retrieve the transcript text. Exact wording still rests on secondary transcription. Under O-005, the official recording must be transcribed with timestamps and immediate context before any direct manuscript quotation. That transcription has not yet occurred.
+- The [source register](SOURCES.md) records a timed machine pass on the Acast audio. The YouTube transcript was not retrieved. Verify the speakers and wording by ear before quoting under O-005.
 - Snopes blocked direct automated reading. Its search preview was inspected, but it is not treated as a directly opened source.
-- Hannah Arendt's *Eichmann in Jerusalem* has been inspected only through Penguin's authorized introduction and opening chapter, plus the publisher's secondary reader guide. The later primary passages on thoughtlessness, bureaucracy, and responsibility remain required.
-- Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. The Part I Dungeon translation requires collation before quotation, and Thiel's reported account is not a substitute for the texts.
+- S06d adds selected passages from the English serial to the Penguin sample and guide. Independent checking and any revised-edition claims remain pending.
+- Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. S07f compares two Dungeon passages with Taylor. Check other wording separately.
 - The earlier books were read for literary and philosophical design. Their mathematical, historical, and operational claims were not independently reverified for this proposal.
 - The new drafts' acoustic and engineering details have not received qualified independent technical review, and no technical reviewer recruitment has occurred under O-009. Review must record which details are defensible, require revision, or should be removed. Technical review does not settle philosophical or authorial questions.
 - No competent Latin review or reviewer recruitment has occurred under O-008. Competent Latin review is required before binding, with English working titles meanwhile.
@@ -65,9 +67,9 @@ The limits matter:
 
 The distinction is not that the earlier books ignore other people. *Intervallorum* is deeply concerned with them. The distinction is the new center of gravity. *Intervallorum* asks whether a warning can become effective correction. *Resonare* asks what happens when an act is already effective and the dangerous question is how its effectiveness recruits other people's admiration, habit, fear, benefit, imitation, and silence.
 
-## 2. Narrative anchor selection
+## 2. Narrative anchor history and provisional status
 
-Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. Its revision remains planned.
+Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. The 2026-12-22 review makes the bridge a **working anchor provisional pending review**; anchor changes require explicit approval. The original alternative remains preserved. A [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md) now exist under ADR-019 and remain pending review.
 
 ### Candidate A, not selected: The Bell That Worked
 
@@ -87,9 +89,9 @@ The phase 0 specimen was only a tonal sketch. The complete alternative draft now
 - The bell's later uses must grow from identifiable design and institutional choices rather than from an unexplained corruption of a neutral object.
 - The ending must not reward Elian with a convenient conversion, punish Mara for speaking, or imply that destroying the bell repairs the past.
 
-### Candidate B, selected: The Bridge That Held
+### Candidate B, working anchor provisional pending review: The Bridge That Held
 
-Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md).
+Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md). The provisional revision does not close the technical or independent-review questions.
 
 ## 3. The philosophical problem
 
@@ -97,7 +99,7 @@ Elian's evacuation bridge genuinely saves eleven people and later becomes the on
 
 The official MD MEETS page dates the Thiel conversation to 24 September 2026 and places it within a broad discussion of AI, politics, and technological effectiveness. ([MD MEETS episode page](https://shows.acast.com/md-meets/episodes/peter-thiel-the-ai-crisis-europes-decline-the-battle-for-ame))
 
-IBTimes reports Thiel's distinction between evil as the moral antonym of good and bad as the functional antonym, followed by the claim that an evil actor may at least be competent and get something done. The same report records his clarification that it is better to be good than evil. These quotations are secondary transcriptions pending an audio check. Under O-005, no direct manuscript quotation is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded. That transcription has not yet occurred. ([IBTimes UK](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154))
+IBTimes reports Thiel's distinction between evil as the moral antonym of good and bad as the functional antonym, followed by the claim that an evil actor may at least be competent and get something done. The same report records his clarification that it is better to be good than evil. These quotations are secondary transcriptions pending an audio check. Under O-005, no direct manuscript quotation is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded. A timed machine pass awaits verification by ear. ([IBTimes UK](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154))
 
 The distinction deserves a serious response. Incompetence can cause real harm, and moral condemnation can become a way of avoiding operational questions. But functional success does not settle the good of an end, the distribution of costs, or the legitimacy of the means.
 
@@ -115,7 +117,7 @@ Selected Faust passages now complicate the reported comparison. Marlowe's Faustu
 
 ### 3.3 Evil: more than intensity and more than incompetence
 
-A codex about competent passionate evil must not imply that all evil is passionate, exceptional, or aesthetically impressive. Arendt's account of Eichmann is therefore a required challenge to the premise. Penguin's [authorized sample](https://cdn.penguin.co.uk/dam-assets/books/9780241552292/9780241552292-sample.pdf) provides a partial primary inspection of the introduction and opening chapter. Its [reader guide](https://www.penguinrandomhouse.com/books/320983/eichmann-in-jerusalem-by-hannah-arendt/readers-guide) supplies secondary discussion and page references for later themes, including thoughtlessness, perspective, obedience, and responsibility. The surrounding later primary passages have not yet been inspected, so Arendt is not treated as a mastered authority or reduced to a slogan.
+A codex about competent passionate evil must not imply that all evil is passionate, exceptional, or aesthetically impressive. Arendt's account of Eichmann is therefore a required challenge to the premise. Penguin's [authorized sample](https://cdn.penguin.co.uk/dam-assets/books/9780241552292/9780241552292-sample.pdf) provides a partial primary inspection of the introduction and opening chapter. Its [reader guide](https://www.penguinrandomhouse.com/books/320983/eichmann-in-jerusalem-by-hannah-arendt/readers-guide) supplies secondary discussion and page references for later themes, including thoughtlessness, perspective, obedience, and responsibility. See S06d for the later serial passages on stock phrases, transfer and responsibility. Independent confirmation remains pending.
 
 The working definition is deliberately provisional:
 
@@ -143,11 +145,11 @@ Ursula K. Le Guin's *The Ones Who Walk Away from Omelas* offers another necessar
 
 ### Documentary voices
 
-Thiel, Aristotle, Plato, Weil, Le Guin, Arendt, Marlowe, and Goethe appear only through identified texts, translations, and access notes. No real person is given invented dialogue. A fictional character may respond to a documented passage, but the response belongs to the character.
+Thiel, Aristotle, Plato, Weil, Le Guin, Arendt, Marlowe, and Goethe appear only through identified texts, translations, and access notes. No real person is given invented dialogue. A fictional character may respond to a documented passage, but the response belongs to the character. ADR-004's testimony safeguard is vetted. ADR-014's transcription-first rule is a working preference only, and quotation-policy changes require explicit author approval.
 
 ### Fictional company
 
-The author selected Candidate B, so Elian is a bridge engineer for the next revision. Candidate A roles remain documented for the unselected bell alternative. The shared dramatic functions below do not constitute a second anchor selection.
+Candidate B is the working anchor provisional pending review, so Elian is a bridge engineer in the current provisional revision. Candidate A roles remain documented for the unselected bell alternative. The shared dramatic functions below do not constitute a second anchor selection.
 
 | Character | Want | Blind spot | Capacity to surprise the author |
 |---|---|---|---|
@@ -162,7 +164,7 @@ Under O-004, a local dispute is not enough. The revision and any replacement seq
 
 ## 5. Original bell-centered sequence, not approved
 
-The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet.
+The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence or a required replacement plan. The bridge is a working anchor provisional pending review. Add, remove, rename, reorder, split, combine, or defer tentative entries in the [working outline](OUTLINE.md). Routine outline edits require no ADR, manifest edit, or objection disposition. `codex.json` indexes the two current manuscript parts only.
 
 | Part | Dramatic movement | Philosophical pressure | Later apparatus, if earned |
 |---|---|---|---|
@@ -174,9 +176,11 @@ The table below preserves the original bell-centered proposal for comparison. It
 | **Book V: Of Response and Responsibility** | Each party must answer for design, use, benefit, and repair | Responsibility without a single conductor | An open register with reasoned dispositions |
 | **Responsory** | A response occurs, but no final chord acquits the participants | The reader's answer and its limits | Public responses, never a hidden authoritative plaintext |
 
-The sequence remains provisional under O-004. Characters must be able to win local arguments and change the proposed order, and at least one substantive objection must remain without a neat authorial answer. Book III may need to move earlier if the drama cannot sustain the present order. No new plate, cipher, or canon should be commissioned to solve a structural problem in the prose.
+Open conflict remains a working literary requirement under ADR-013. Characters must be able to win local arguments and change the proposed order, and at least one substantive objection must remain without a neat authorial answer. Any entry may move, split, combine, or be removed in the working outline. Provisional apparatus experiments are allowed only under the narrow ADR-019 exception and must not substitute for structural work in the prose.
 
 ## 6. Formal principles
+
+These are historical formal principles, not blanket vetted constraints. The [2026-12-22 addendum](DECISIONS.md) records their current force. In particular, the hidden-ending rule is a working formal preference, while the append-only objection register is a vetted history safeguard. The outline remains editable and routine outline edits need no objection disposition.
 
 1. **One canonical source for each derived artifact.** A score, plate, or canon must identify the manuscript or data from which it derives, preventing the printed countervoice and generator from drifting apart.
 2. **A response score is not a moral calculator.** It records agents, intended effects, observed effects, responses, costs, and unknowns. It does not output guilt or innocence.
@@ -216,7 +220,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 | [Plato, Gorgias 475a-479e, Jowett translation](https://www.greekmythology.com/sources/plato/gorgias/475-479) | 4/5 for the accessed Greek and English passage | Page citation dated 2026-10-05; accessed 2026-12-21 |
 | [Marlowe, Doctor Faustus, Scene 1](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_1), [Scene 19](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_19), and [Scene 20](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_20) | 5/5 for the accessed 1628 quarto text; scene divisions editorial | Page revisions inspected 2026-12-21 |
 | [Goethe, Faust, Prologue in Heaven](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Prologue_in_heaven) and [Part II, Act V scenes V](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/V), [VI](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI), and [VII](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII) | 5/5 for the accessed Bayard Taylor translation; selected scenes only | Translation 1870-1871; page revisions inspected 2026-12-21 |
-| [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | 3/5 for the full scene; translator not identified on the page and collation required | Page update not stated; accessed 2026-12-21 |
+| [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | 3/5 for the full scene; translator not identified on the page and two passages compared with Taylor in S07f | Page update not stated; accessed 2026-12-21 |
 | [Arendt, Eichmann in Jerusalem, authorized Penguin sample](https://cdn.penguin.co.uk/dam-assets/books/9780241552292/9780241552292-sample.pdf) | 4/5 for the inspected introduction and opening chapter; later passages not included | Penguin Classics edition 2022; accessed 2026-12-21 |
 | [Penguin reader guide to Arendt](https://www.penguinrandomhouse.com/books/320983/eichmann-in-jerusalem-by-hannah-arendt/readers-guide) | 3/5 as publisher secondary discussion with page references | Page update not stated; accessed 2026-12-21 |
 
@@ -231,10 +235,15 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 7. Can the closing responsory include real reader responses without turning vulnerable readers into material?
 8. Who outside the author-and-model loop should review the philosophical, historical, labor, religious, technical, and Latin questions?
 
+**Current drafting note, 2026-12-22:** [ADR-019](DECISIONS.md) retains its limited authorization for the [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md). The [2026-12-22 addendum](DECISIONS.md) records the current force of all earlier ADRs and allows provisional generated-apparatus and binding experiments as a narrow exception. The [working outline](OUTLINE.md) is editable without an ADR. Experiments do not establish publication readiness, close reviews, validate claims, or become canon. Source, independent-reader, and technical reviews are publication-only; Latin review is required before binding only; publication requires explicit author approval.
+
 ## Recommended Next Steps
 
-1. **Author dispositions are complete.** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. New architecture remains stopped while required reviews and source checks are completed.
-2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
-3. **Obtain technical review.** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
-4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Write only after the gate.** After the required reviews and source checks, revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.
+1. **Edit the working outline directly.** Add, remove, rename, reorder, split, combine, or defer entries in [OUTLINE.md](OUTLINE.md). Routine edits need no ADR, manifest edit, or objection disposition.
+2. **Review working positions when ready.** Anchor, quotation-policy, review-requirement, and publication changes require explicit author approval and a dated addendum.
+3. **Obtain review evidence when seeking publication.** Source verification, independent readership, and technical validation are publication gates only. Competent Latin review is required before binding only. Record independence, expertise, conflicts, and responses in the append-only register.
+4. **Continue only authorized provisional work.** ADR-019's prologue and Book I authorization remains. Generated-apparatus and binding experiments must stay labeled provisional and must not be treated as publication approval, completed review, validated claims, or canon.
+
+## Document status
+
+This concept document preserves the earlier proposal and its decision history. Current workflow is governed by the [working outline](OUTLINE.md), [manifest](../codex.json), and [2026-12-22 ADR review addendum](DECISIONS.md). Earlier acceptances are historical context, not blanket current vetting. No independent reader, source, technical, or Latin review is complete, and publication still requires explicit author approval.

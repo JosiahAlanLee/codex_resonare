@@ -1,0 +1,13 @@
+{
+  "document": "books/01_de-efficacia/manuscript/reading-edition.md",
+  "status": "provisional-draft-pending-review",
+  "source_ids": [],
+  "quotation_status": "no-external-quotations",
+  "technical_status": "fictional-and-not-independently-validated",
+  "publication_requirements": [
+    "source-verification",
+    "independent-readership",
+    "technical-validation",
+    "latin-review"
+  ]
+}

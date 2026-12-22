@@ -145,3 +145,49 @@
 **Decision:** Accept O-009. Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to the existing objections register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
 **Consequences:** No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. All nine author dispositions are complete. Required independent reader, Latin, technical, and source reviews still block the revised prologue, Book I, binding, and generated apparatus.  
 **Revisit when:** Dated qualified technical review has been appended and its recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## 2026-12-21 | PR 3 scope and evidence addendum to ADR-014 through ADR-018
+
+The author requested a pull request circulating *The Last Crossing* and *The Price of Thursday* for Mistral to read. This limited authorization covers the two review prompts and corrections arising from review. The selected bridge draft, Book I and architecture remain paused under O-006. No new author disposition is inferred.
+
+The [evidence addendum](objections/register.md#pr-3-evidence) records the timed machine pass under O-005, the S06d and S07f inspections and the additional O-009 questions. Direct quotation still requires a listening check. Independent reader, language and technical reviews remain outstanding.
+
+## ADR-019: Author authorizes provisional bridge revision and Book I
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** ADR-015 through ADR-018 made the revised bridge prologue and Book I wait for source verification, independent readership, technical validation, and Latin review. The author now explicitly supersedes those sequencing restrictions. ADR-013's open-conflict requirement and ADR-014's quotation policy remain unchanged.  
+**Decision:** Proceed now with a provisional revised bridge prologue and a provisional Book I. This decision supersedes only the sequencing restrictions in ADR-015 through ADR-018 and the earlier PR 3 pause on those manuscripts. It does not close O-005 through O-009, approve generated apparatus, or authorize binding or publication.  
+**Consequences:** The new manuscripts must be labeled provisional. Source verification, independent readership, technical validation, and competent Latin review remain publication requirements. No incomplete review may be marked complete, and no unverified quotation or technical finding may be presented as established. The drafts remain subject to revision after review. Generated apparatus and binding remain paused unless separately authorized.  
+**Revisit when:** Dated review evidence requires changes to the drafts or publication policy, or the author explicitly changes the scope again.
+
+## 2026-12-22 | Author vetting review and editable-outline addendum
+
+This addendum records the author's current dispositions after individual review of ADR-001 through ADR-019 in the [PR 3 conversation](https://github.com/JosiahAlanLee/codex_resonare/pull/3). Earlier ADR text and objection dispositions remain unchanged as history. A working position may guide drafting but is not a vetted constraint.
+
+Routine edits to the [working outline](OUTLINE.md), including adding, removing, renaming, reordering, splitting, combining, or deferring tentative entries, require no ADR, manifest edit, or objection disposition. Changes to the anchor, quotation policy, review requirements, or publication require explicit author approval and a dated addendum. Objection history remains append-only; the outline remains editable.
+
+| ADR | Current disposition | Practical effect |
+|---|---|---|
+| ADR-001 | Working premise only | Standalone formal dialogue is a working premise, not a vetted constraint. |
+| ADR-002 | Working preference only | Thiel remains one possible interlocutor, not a governing thesis. |
+| ADR-003 | Working preference only | Literature before apparatus is a preference, not a complete-spine gate. |
+| ADR-004 | Vetted quotation safeguard | Real people appear through testimony rather than invented dialogue. |
+| ADR-005 | Working formal preference | No hidden authoritative ending is a preference, not a vetted publication gate. |
+| ADR-006 | Vetted history safeguard; outline editable | Objection history is append-only; routine outline edits are not. |
+| ADR-007 | Vetted evidence safeguard | Source inspection and computational verification remain separate. |
+| ADR-008 | Historical only | Repository initialization has no current outline force. |
+| ADR-009 | Superseded; historical only | The pre-selection alternative rule has no current outline force. |
+| ADR-010 | Anchor provisional pending review | The bridge is the working anchor; anchor changes require explicit approval. |
+| ADR-011 | Working philosophical premise | Passion as one axis is provisional, not a vetted constraint. |
+| ADR-012 | Working literary practice | Explicit self-objection is a practice, not a fixed plot requirement. |
+| ADR-013 | Working literary requirement | Open conflict supports changing the sequence rather than preserving a fixed one. |
+| ADR-014 | Working preference only | Transcription-first is a working preference; quotation-policy changes require explicit approval. |
+| ADR-015 | Working scope preference | The architecture timebox is not a vetted gate by itself. |
+| ADR-016 | Publication gate only | Independent and affected readership does not block drafting or outline edits. |
+| ADR-017 | Before binding only | Working titles and outline entries may change before binding. |
+| ADR-018 | Publication gate only | Qualified technical review does not block drafting or outline edits. |
+| ADR-019 | Limited drafting authorization retained; narrow experiment exception | The prologue and Book I authorization remains; source verification is publication-only; provisional experiments are allowed as below. |
+
+**Narrow exception to ADR-019:** provisional generated-apparatus and binding experiments are allowed. This exception does not authorize publication, mark any review complete, validate technical or Latin claims, or turn an experiment into canon. ADR-019's limited authorization for the provisional prologue and Book I remains unchanged.
+
+Source verification, independent readership, and technical validation are publication gates only. Competent Latin review is required before binding only. Publication requires explicit author approval. No independent reader, source, technical, or Latin review occurred during this vetting review.

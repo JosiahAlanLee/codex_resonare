@@ -1,39 +1,41 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2.9 author decision addenda  
+**Version:** 0.4.0 author review addendum<br>
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
+**Status:** Editable outline; provisional manuscripts and experiments; publication approval pending
 
 ## 1. Purpose
 
-The repository should make the work inspectable without allowing the inspection apparatus to become the work. The first architecture therefore prioritizes manuscript, sources, objections, and explicit decisions. Generated plates, audio, ciphers, and binding code are later phases.
+The repository makes the work inspectable without allowing the inspection apparatus to become the work. Manuscript, sources, objections, and explicit decisions remain primary. Generated plates, audio, ciphers, and binding may be explored only as labeled provisional experiments under the narrow ADR-019 exception. They are not publication evidence and do not prescribe an outline sequence.
 
 ## 2. Non-goals for the present phase
 
 - No complete book manifest presented as finished literature.
 - No generated artwork used as documentary evidence.
 - No audio or score presented as heard or independently reviewed.
-- No cipher whose plaintext supplies a hidden authoritative conclusion.
-- No PDF toolchain copied from an earlier codex before the new prose requires it.
+- No working preference presented as a vetted constraint.
+- No toolchain presented as required by a fixed phase sequence.
 - No operational or ethical claim validated merely because a test passes.
-- No direct feature work on `main` after the minimal initialization required by the empty repository.
+- No historical repository decision presented as current outline authority.
 
-## 3. Phase gates
+## 3. Workflow, not outline sequence
 
-| Phase | Required output | Gate to proceed |
-|---|---|---|
-| **0. Proposal** | Concept, architecture, source policy, decisions, manifest, initial objections | Author critique and disposition of O-001 through O-009 |
-| **1. Dramatic spine** | Two alternative prologues and a comparison, then one revised prologue and Book I after anchor selection and objection dispositions | Author selects an anchor and disposes objections; plain reading preserves conflict; Thiel audio and required sources checked |
-| **2. Remaining prose** | Books II to V and a realized responsory | Independent readers identify no character who exists only as a thesis |
-| **3. Response apparatus** | Versioned response scores and derived artifacts | Every artifact traces to one canonical source and states its limits |
-| **4. Material edition** | Plates, canons, optional cipher, binding | Visual, audio, cipher, and physical checks actually performed |
-| **5. Publication review** | Bound candidate and production record | Independent review, open objections disclosed, author decisions recorded |
+These workflow labels can overlap. They do not prescribe the order of outline entries.
 
-A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
+| Work | Current rule |
+|---|---|
+| Routine outline edit | Edit [OUTLINE.md](OUTLINE.md) directly. No ADR, manifest edit, or objection disposition is required. |
+| Existing manuscript drafting | ADR-019's limited authorization for the provisional prologue and Book I remains. |
+| Generated apparatus or binding | Provisional experiments are allowed as a narrow ADR-019 exception. Label them and keep them non-canonical. |
+| Anchor or quotation-policy change | Explicit author approval and a dated addendum are required. |
+| Review-requirement change | Explicit author approval and a dated addendum are required. |
+| Publication | Explicit author approval plus applicable source, readership, technical, and Latin review evidence is required. |
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-009. The author-disposition gate is complete, but required independent reader, Latin, technical, and source reviews remain pending. New architecture is stopped while those reviews and source checks are completed. The bridge draft carries a non-canonical self-objection, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. No transcription has yet occurred. O-007 requires independent and affected readers to be recruited and recorded, but no recruitment or review has occurred. Model agreement is not corroboration. O-008 requires competent Latin review before binding with English working titles meanwhile, but no Latin review or reviewer recruitment has occurred and no titles have changed. O-009 requires qualified independent technical review, but no technical review or reviewer recruitment has occurred and no details are validated. The revised canonical prologue, Book I, and generated apparatus have not started.
+Source verification, independent readership, and technical validation are publication gates only. Competent Latin review is required before binding only. No experiment closes a review or validates a technical or Latin claim.
 
-## 4. Proposed tree
+**Current artifact status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, objection addenda, two Vell review prompts, a [provisional revised bridge prologue](../books/00_prologus/manuscript/prologus.md), and a [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md) exist. The Vell prompts circulate solely as review prompts, not as candidate prologues or chapters. The original bridge alternative and its self-objection remain preserved. The revised manuscripts remain subject to review and revision.
+
+## 4. Current tree
 
 ```text
 README.md
@@ -41,6 +43,7 @@ codex.json
 .github/
   PULL_REQUEST_TEMPLATE.md
 docs/
+  OUTLINE.md
   CONCEPT.md
   ANCHOR-COMPARISON.md
   ARCHITECTURE.md
@@ -53,6 +56,8 @@ books/
     alternatives/
       bell.md
       bridge.md
+      the-last-crossing.md
+      the-price-of-thursday.md
     manuscript/
       prologus.md
     references.json
@@ -60,54 +65,31 @@ books/
     manuscript/
       reading-edition.md
     references.json
-  02_de-passione/
-    manuscript/
-      reading-edition.md
-    references.json
-  03_de-consensu/
-    manuscript/
-      reading-edition.md
-    references.json
-  04_de-dissonantia/
-    manuscript/
-      reading-edition.md
-    references.json
-  05_de-responsione/
-    manuscript/
-      reading-edition.md
-    references.json
-  06_responsorium/
-    manuscript/
-      responsorium.md
-    responses/
-      README.md
-scores/
-  response-score.json
-schemas/
-  response-score.schema.json
-src/
-  README.md
 tests/
   test_manifest.py
 ```
 
-Phase 0 contained only the proposal documents, manifest, test, and pull-request template. Phase 1 adds the two alternative prologues and anchor comparison. The rest of the tree records intended locations, not a claim that the canonical books or generators already exist.
+Future paths are created only when needed. Their names do not reserve a book number, impose an order, or approve an outline entry. The two Vell files remain preserved review prompts and are not manifest parts.
 
 ## 5. Manifest contract
 
-`codex.json` is the small machine-readable index for the proposal. It records:
+`codex.json` is the machine-readable index of the **two current manuscript parts only**. Future ideas belong in `docs/OUTLINE.md`, not in `parts`.
+
+It records:
 
 - Title, version, date, and status.
-- The standalone and formal-dialogue relationship.
-- The central question, selected narrative anchor, author selection record, two candidate paths, and revision status.
-- Explicit policies on manuscript priority, real-person dialogue, Thiel, endings, objections, and model review.
-- Ordered parts with stable IDs, status, and a question for each part.
+- The standalone and formal-dialogue relationship as working premises.
+- The central question, provisional anchor, two preserved candidate paths, and revision status.
+- Explicit policies paired with `policy_status`, distinguishing working preferences from vetted safeguards.
+- Existing parts with stable IDs, provisional status, questions, paths, and no fixed `order` fields.
+- The editable outline path, existing-manuscripts-only scope, explicit-approval categories, append-only objection history, and narrow experiment exception.
+- Publication-only review gates, the before-binding Latin gate, and explicit publication approval.
 
-Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-009 acceptances, the self-objection, the open-conflict disposition and ADR-013, the transcription-first disposition and ADR-014, the architecture timebox and ADR-015, the reader-recruitment disposition and ADR-016, the Latin-review disposition and ADR-017, the technical-review disposition and ADR-018, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest only after the required reviews, and may not silently reinterpret these policies.
+Current tests require unique IDs, existing manuscript paths, nonempty questions, explicit policy force, existing proposal and candidate documents, a provisional bridge anchor, preservation of the original objection statuses and nine appended acceptances, both Vell review prompts, the self-objection, ADR-013 through ADR-019, the dated author-review addendum, provisional prologue and Book I files, publication gates, the experiment exception, and exact agreement between manifest source IDs and the source register. Routine outline edits do not require a manifest edit or test change unless the workflow rules themselves change.
 
 ## 6. Response-score model
 
-A response score is introduced only in phase 3. Its purpose is to make relations inspectable, not to calculate morality. An illustrative fictional record would have this shape:
+A response-score prototype may be explored only as a labeled provisional generated-apparatus experiment under the narrow ADR-019 exception. It is not required for outline edits or manuscript drafting. Its purpose is to make relations inspectable, not to calculate morality. An illustrative fictional record would have this shape:
 
 ```json
 {
@@ -140,6 +122,7 @@ Required distinctions:
 - `consent_established` may be `false` or `unknown`; it may not be inferred from participation.
 - Costs and unknowns may remain empty only when the manuscript has actually considered them.
 - `domain` must distinguish fiction, historical report, empirical claim, and conceptual model.
+- No prototype is a moral calculator, independent evidence, completed technical review, publication approval, or canon by default.
 
 ## 7. Evidence and verification labels
 
@@ -179,20 +162,23 @@ The register is append-only. Each entry contains:
 
 An accepted objection requires a change or an explanation of why no change is appropriate. A deferred objection requires a reason and a review condition. A rejected objection requires engagement with the reasons, not merely disagreement. No entry is deleted to make the register look complete.
 
+Routine outline edits do not require an objection record or disposition. Objection history remains append-only even though [OUTLINE.md](OUTLINE.md) is editable. Model readings may inform a response but are not independent corroboration.
+
 ## 9. Validation plan
 
 Current standard-library Python tests cover:
 
-- Valid JSON and unique part IDs.
-- Contiguous part ordering.
-- Nonempty questions and planned status.
-- Explicit literature, attribution, ending, and review policies.
-- Presence of proposal documents and both alternative prologues.
-- A recorded bridge selection, two retained candidate files, and revision still marked planned.
+- Valid JSON, unique part IDs, existing manuscript paths, and no fixed part ordering.
+- Nonempty questions and provisional statuses for the two current manuscript parts.
+- Working-premises labels and explicit policy force.
+- Presence of proposal documents, the editable outline, both alternative prologues, and both Vell review prompts.
+- A provisional bridge anchor, two retained candidate files, and a provisional revision path.
+- Provisional prologue and Book I files, exactly one ADR-019 decision, publication-only review gates, the before-binding Latin gate, and the narrow experiment exception.
 - Exact agreement between manifest source IDs and the source register.
-- Unique objection IDs, preserved original statuses, exactly nine appended acceptances for O-001 through O-009, the bridge self-objection, the open-conflict disposition with ADR-013, the transcription-first disposition with ADR-014, the architecture timebox with ADR-015, the reader-recruitment disposition with ADR-016, the Latin-review disposition with ADR-017, and the technical-review disposition with ADR-018.
+- Unique objection IDs, preserved original statuses, exactly nine appended acceptances for O-001 through O-009, the bridge self-objection, the provisional manuscript revision record, and the author vetting evidence.
+- Every current disposition in the dated 2026-12-22 addendum.
 
-Phase 1 also checks relative links, JSON parsing, and scans for forbidden dash characters and forbidden repository URI schemes. These checks do not establish literary quality, source completeness, or technical plausibility.
+Repository checks also parse every JSON file, check relative Markdown links, and scan for forbidden dash characters and repository URI schemes. These checks do not establish literary quality, source completeness, technical plausibility, Latin correctness, or publication readiness.
 
 Later validation may add:
 
@@ -204,7 +190,7 @@ Later validation may add:
 
 ## 10. Review and delivery
 
-Feature work occurs on branches and pull requests. The empty repository required one minimal `main` initialization before a base branch existed. That exception is recorded in [DECISIONS.md](DECISIONS.md).
+Feature work occurs on branches and pull requests. The empty repository required one minimal `main` initialization before a base branch existed. That exception is historical under [DECISIONS.md](DECISIONS.md), not current outline authority.
 
 Pull requests must distinguish:
 
@@ -214,4 +200,4 @@ Pull requests must distinguish:
 - Objections opened or disposed.
 - Independent judgment still required.
 
-No pull request is merged by the drafting agent without explicit user instruction.
+Re-read the remote branch before pushing because concurrent edits may occur. Integrate those edits rather than overwriting them. Do not merge the pull request or mark a review complete without explicit authorization and dated evidence.
