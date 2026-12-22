@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.5 author decision addenda  
+**Version:** 0.2.6 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-005 accepted; O-006 through O-009 pending
+**Status:** Bridge selected; O-001 through O-006 accepted; O-007 through O-009 pending
 
 ## Question
 
@@ -26,7 +26,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 5. **The author accepted O-004: open conflict must be preserved.** Local disagreements in the drafts are not proof that the five-book sequence avoids predetermined conclusions. Characters must be able to win local arguments, change the sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer. Real people appear only through cited testimony, and no character exists solely to deliver the author's conclusion.
 
-6. **Apparatus comes after the dramatic spine.** Response scores, plates, canons, and registers may later make the argument performable. They may not substitute for characterization, source inspection, an authorial decision, or review by affected readers.
+6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Only dated disposition records may continue meanwhile. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
 
 ## Methodology and inspection limits
 
@@ -226,7 +226,7 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-005 are accepted. Record reasoned dispositions for O-006 through O-009 in the append-only register before Book I.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-006 are accepted. Record reasoned dispositions for O-007 through O-009 in the append-only register before Book I. New architecture remains stopped while these records are completed.
 2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.

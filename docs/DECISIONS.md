@@ -113,3 +113,11 @@
 **Decision:** Accept O-005. No direct manuscript quotation from the Thiel interview is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded in the source register. Secondary reporting may remain in the proposal only with an explicit secondary-transcription label.  
 **Consequences:** Neither current prologue quotes Thiel, and the concept's reported wording remains secondary. The required transcription has not yet been performed. O-006 through O-009 remain open, and Book I and generated apparatus remain gated.  
 **Revisit when:** The official recording has been transcribed and checked in context, or the author explicitly changes the quotation policy after source review.
+
+## ADR-015: Architecture is timeboxed at the author gate
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-006 warns that the concept and architecture proposal can become apparatus that substitutes for writing the book. The required two prologues, comparison, and available priority source inspections have been completed.  
+**Decision:** Accept O-006 and stop new architecture at the current author gate. Existing records may receive dated disposition addenda, but no new architectural or generated artifacts may be started. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.  
+**Consequences:** Further work on the remaining objections is limited to recording dispositions and aligning current status, not expanding the apparatus. Book I, response scores, plates, canons, ciphers, and binding code remain paused. O-007 through O-009 remain open.  
+**Revisit when:** The author explicitly changes the scope, or the completed dramatic spine and required reviews identify a specific architectural need that the author approves.
