@@ -51,6 +51,8 @@ The parable supplies the overarching structure for a nonfiction book. Each entry
 ## Research and evidence rules
 
 - **Record over motive:** For Thiel, Amodei, and other public figures, use recorded statements and documented behavior, not inferred motives, inner states, or personality. Take authoritarian statements at face value; do not use "benevolent urgency" or similar motive-language.
+- **Small-town reporting standard:** Verify who said or did what, when, where, and with what documented consequences. Attribute claims, distinguish verified fact, recorded allegation, and interpretation, and include contrary evidence.
+- **Science at publication:** Refresh the scientific literature through the actual publication date before publication and state the search cutoff explicitly.
 - **Primary texts before quotation:** Every new author placement is a reading question, not a vetted claim. Record primary-text inspection before manuscript quotation under ADR-004 and ADR-007.
 - **Synthesis is not evidence:** The uploaded AI synthesis remains a hypothesis log. Do not import its proposed core shift or four collisions as the book's thesis.
 - **Placement is not equal space:** Inclusion does not guarantee a chapter, quotation, or fixed word count. Authors appear only where they change a question.
@@ -71,3 +73,4 @@ Revision notes are optional. No note or ADR is required for routine outline edit
 
 - **2026-12-22:** The author approved adding Hirschman, Sontag, Scott, Girard, Milton, Amodei, Dworkin, Nabokov, Eco, and Mishima to the research bench. They remain unassigned and their claims remain unvetted. This routine outline edit changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
 - **2026-12-22:** The author directed a parable-led nonfiction structure. Replaced the flat author bench with seven parable and nonfiction pairings, integrated the existing and approved voices, separated the documentary record from interpretation, and deferred illustrations and generated apparatus. This supersedes the earlier note's unassigned placement while preserving its approval history. Canetti and Levi remain unadded. This routine outline edit changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
+- **2026-12-22:** The author specified a small-town newspaper reporting standard and required the scientific literature to be refreshed through the actual publication date. This routine outline edit adds evidence rules only; it changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
