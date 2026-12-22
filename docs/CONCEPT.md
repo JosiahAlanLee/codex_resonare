@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.7 author decision addenda  
-**Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-007 accepted; O-008 and O-009 pending
+**Version:** 0.2.8 author decision addenda  
+**Date:** 2026-12-22  
+**Status:** Bridge selected; O-001 through O-008 accepted; O-009 pending
 
 ## Question
 
@@ -12,7 +12,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 > **When a competent and passionate actor does harm effectively, what does the act awaken in other people, and who answers for the responses it recruits?**
 
-*Resonare* is read as a verb: to sound again, to echo, to respond. The title therefore names an activity rather than a thing called resonance. A bell sounds. An institution answers. A crowd imitates. An objector makes noise. An author revises. None of these responses is automatically consent, and none is automatically innocent.
+*Resonare* is used as a verb in the working concept: to sound again, to echo, to respond. The title therefore names an activity rather than a thing called resonance. A bell sounds. An institution answers. A crowd imitates. An objector makes noise. An author revises. None of these responses is automatically consent, and none is automatically innocent. This working interpretation does not replace the competent Latin review required by O-008.
 
 ## Executive summary
 
@@ -29,6 +29,8 @@ The proposed answer is a standalone work in formal dialogue with both books:
 6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Only dated disposition records and status alignment may continue meanwhile. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
 
 7. **The author accepted O-007: recruit and record independent readers.** No independent or affected reader has reviewed the drafts, and no recruitment has occurred. Recruitment must include plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Their independence, experience, conflicts, and responses must be recorded in the existing register when review occurs. Model agreement is not corroboration.
+
+8. **The author accepted O-008: review Latin before binding.** No competent Latin review or reviewer recruitment has occurred. *Resonare* is used as a verb, while some part titles use noun or ablative forms. Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. Record the reviewer's independence, expertise, conflicts, and recommendations in the existing register when review occurs.
 
 ## Methodology and inspection limits
 
@@ -48,6 +50,7 @@ The limits matter:
 - Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. The Part I Dungeon translation requires collation before quotation, and Thiel's reported account is not a substitute for the texts.
 - The earlier books were read for literary and philosophical design. Their mathematical, historical, and operational claims were not independently reverified for this proposal.
 - The new drafts' acoustic and engineering details have not received qualified technical review.
+- No competent Latin review or reviewer recruitment has occurred under O-008. Competent Latin review is required before binding, with English working titles meanwhile.
 - No independent or affected-reader review has yet occurred, and no recruitment has occurred under O-007. Recruitment and review must record independence, relevant experience, conflicts, and responses in the existing register. Model-generated objections and model agreement are error probes, not corroboration.
 
 ## 1. The place of the third codex
@@ -224,12 +227,12 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 5. At what point does admiration for effectiveness become legitimation, and what evidence could distinguish them in fiction?
 6. Should dissonance ever be treated as a good in itself, or only in relation to what it reveals or changes?
 7. Can the closing responsory include real reader responses without turning vulnerable readers into material?
-8. Who outside the author-and-model loop should review the philosophical, historical, labor, and religious comparisons?
+8. Who outside the author-and-model loop should review the philosophical, historical, labor, religious, technical, and Latin questions?
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-007 are accepted. Record reasoned dispositions for O-008 and O-009 in the append-only register before Book I. New architecture remains stopped while these records are completed.
+1. **Complete the remaining author disposition.** The bridge is selected and O-001 through O-008 are accepted. Record a reasoned disposition for O-009 in the append-only register before Book I. New architecture remains stopped while this record is completed.
 2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
-4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
-5. **Write only after the gate.** Revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.
+4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
+5. **Write only after the gate.** After the remaining disposition and required reviews, revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.

@@ -290,3 +290,12 @@ Pending.
 **Reason:** No independent or affected reader has reviewed the proposal or either draft. Agreement within the author-and-model loop is not corroboration and cannot establish literary success, ethical treatment, or technical plausibility.  
 **Resulting action:** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. When recruitment and review occur, append dated evidence to this existing register recording each reader's independence, relevant experience, conflicts, and responses. No recruitment or review has yet occurred under this disposition, and O-006 permits no new review apparatus meanwhile. Model agreement remains non-corroboration.  
 **Remaining gate:** O-008 and O-009 remain open. This disposition does not itself complete independent review or waive required source and technical inspection, the Book I gate, or the generated-apparatus gate.
+
+### O-008 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: review Latin before binding.  
+**Date:** 2026-12-22  
+**Reason:** The proposed Latin part titles have not received competent language review. *Resonare* is used as a verb, while some part titles use noun or ablative forms whose relation to the title needs checking. A literary interpretation of the title cannot establish that the grammar is sound.  
+**Resulting action:** Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. When review occurs, append dated evidence to this existing register recording the reviewer's independence, relevant Latin expertise, conflicts, and recommendations. No Latin review or reviewer recruitment has occurred under this disposition, and no titles are changed by this record. O-006 permits no new review apparatus meanwhile.  
+**Remaining gate:** O-009 remains open. This disposition does not itself complete Latin review or waive independent reader review, required source and technical inspection, the Book I gate, or the generated-apparatus gate.

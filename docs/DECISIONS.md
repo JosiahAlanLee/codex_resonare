@@ -129,3 +129,11 @@
 **Decision:** Accept O-007. Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. When recruitment and review occur, append dated evidence to the existing objections register recording each reader's independence, relevant experience, conflicts, and responses. O-006 permits no new review apparatus meanwhile.  
 **Consequences:** No recruitment or review has yet occurred under this disposition. Model agreement is not corroboration. O-008 and O-009 remain open, and Book I and generated apparatus remain paused.  
 **Revisit when:** Dated recruitment and review evidence has been appended, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## ADR-017: Review Latin titles before binding
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** O-008 warns that the proposed Latin part titles have not received competent language review. *Resonare* is used as a verb, while some part titles use noun or ablative forms whose relation to the title needs checking.  
+**Decision:** Accept O-008. Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. When review occurs, append dated evidence to the existing objections register recording the reviewer's independence, relevant Latin expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No Latin review or reviewer recruitment has occurred under this disposition, and no titles are changed by this record. O-009 is the only remaining author disposition. Book I and generated apparatus remain paused under the existing gates.  
+**Revisit when:** Dated competent Latin review has been appended and its title recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.

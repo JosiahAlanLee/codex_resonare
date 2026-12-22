@@ -93,7 +93,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(statuses), len(ids))
         self.assertTrue(all(status == "open" for status in statuses))
-        self.assertEqual(register.count("**Disposition status:** accepted"), 7)
+        self.assertEqual(register.count("**Disposition status:** accepted"), 8)
         self.assertIn(
             "**Author disposition:** Accepted with bridge revision.", register
         )
@@ -117,11 +117,15 @@ class ManifestTests(unittest.TestCase):
         self.assertIn(
             "**Author disposition:** Accepted: recruit and record readers.", register
         )
+        self.assertIn(
+            "**Author disposition:** Accepted: review Latin before binding.", register
+        )
         decisions = (ROOT / "docs/DECISIONS.md").read_text(encoding="utf-8")
         self.assertIn("## ADR-013: Preserve open conflict", decisions)
         self.assertIn("## ADR-014: Official Thiel transcription", decisions)
         self.assertIn("## ADR-015: Architecture is timeboxed", decisions)
         self.assertIn("## ADR-016: Recruit and record independent", decisions)
+        self.assertIn("## ADR-017: Review Latin titles", decisions)
         bridge = (ROOT / "books/00_prologus/alternatives/bridge.md").read_text(
             encoding="utf-8"
         )
