@@ -1,6 +1,6 @@
 # Source Policy and Inspection Register
 
-**Version:** 0.2 phase 1 source update  
+**Version:** 0.2.10 source review<br>
 **Date:** 2026-12-21
 
 ## 1. Policy
@@ -30,7 +30,7 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S07b | [Marlowe, Doctor Faustus, Scene 19](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_19) and [Scene 20](https://en.wikisource.org/wiki/The_Tragicall_History_of_the_Life_and_Death_of_Doctor_Faustus/Scene_20) | Despair, time, death, and the closing chorus | Both complete scenes inspected in the same 1628 text | Accessed primary text; scene divisions editorial |
 | S07c | [Goethe, Faust, Prologue in Heaven](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Prologue_in_heaven) | Aspiration, error, and the wager | Full scene inspected in Bayard Taylor's translation | Accessed translation; German nuance not independently examined |
 | S07d | [Goethe, Faust Part II, Act V scene V](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/V), [scene VI](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI), and [scene VII](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII) | Care, blindness, coerced labor, freedom, aspiration, grace, and intercession | All three complete scenes inspected in Bayard Taylor's translation | Accessed translation; selected scenes only |
-| S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. The page does not identify the translator, so wording must be collated before quotation | Accessed primary text; translation attribution limited |
+| S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. Translator unnamed here. See S07f for the two passages compared, and check any other wording before quotation | Accessed primary text; translation attribution limited |
 | S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Primary passages inspected |
 | S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | Selected translation passages collated |
 
@@ -38,17 +38,26 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 
 ### Thiel interview · S01 [C]
 
-The [MD MEETS feed](https://feeds.acast.com/public/shows/md-meets) supplied the [Acast recording](https://sphinx.acast.com/p/open/s/68d932ff2552b72c20bac667/e/6ab561094aee750ac7f5e33a/media.mp3). I checked a local faster-whisper small.en transcription of 09:00–22:30. These are approximate cues and paraphrases. Speaker changes are inferred from the exchange. The file runs 1:05:29.5, SHA-256 `4bad5dc3b37f0f050ea2c6cd9ef953b65142733dc547bedd78071e0e1c411a87`. Other deliveries may shift the clock.
+The [MD MEETS feed](https://feeds.acast.com/public/shows/md-meets) supplied the [Acast recording](https://sphinx.acast.com/p/open/s/68d932ff2552b72c20bac667/e/6ab561094aee750ac7f5e33a/media.mp3). On 2026-12-21 I retrieved the audio and checked a local faster-whisper 1.2.1 small.en transcription of 09:00 to 22:30. These are approximate cues and paraphrases. Speaker changes are inferred from the exchange. The file runs 1:05:29.5, SHA-256 `4bad5dc3b37f0f050ea2c6cd9ef953b65142733dc547bedd78071e0e1c411a87`. Other deliveries may shift the clock.
 
-- 13:12–13:49 — The interviewer asks whether AI is neutral. A knife can prepare dinner or kill someone. Where does responsibility lie?
-- 13:49–14:18 — Thiel distinguishes moral evil from poor performance. He compares a fuel-hungry Ferrari with a poorly performing East German car. The machine rendering of the latter name is uncertain. Check the Trabant reference by ear.
-- 14:18–14:38 — Thiel moves from the distinction to a suggestion that even an evil actor deserves some credit for getting something done.
-- 14:38–15:15 — In his reading of Marlowe and Goethe, the first Faust practices sham science and is damned. The second acquires knowledge by dubious means and is redeemed.
-- 15:15–15:54 — Thiel explicitly prefers good to evil, then Goethe to Marlowe. He wants more attention paid to incompetence. The interviewer turns the distinction back on him.
+- 13:12 to 13:49. The interviewer asks whether AI is neutral. A knife can prepare dinner or kill someone. Where does responsibility lie?
+- 13:49 to 14:18. Thiel distinguishes moral evil from poor performance. He compares a fuel-hungry Ferrari with a poorly performing East German car. The machine rendering of the latter name is uncertain. Check the Trabant reference by ear.
+- 14:18 to 14:38. Thiel moves from the distinction to a suggestion that even an evil actor deserves some credit for getting something done.
+- 14:38 to 15:15. In his reading of Marlowe and Goethe, the first Faust practices sham science and is damned. The second acquires knowledge by dubious means and is redeemed.
+- 15:15 to 15:54. Thiel explicitly prefers good to evil, then Goethe to Marlowe. He wants more attention paid to incompetence. The interviewer turns the distinction back on him.
+
+The local clip setting was `540,1350` in seconds. Decoder settings beyond the saved model and interval were not logged with the output. The working file `search.txt` has SHA-256 `6cf4e50438c588ba81c4f7cd80486885c60e216303a9f7d8a0d22493ef4339c2`. Its lines 38 through 63 span 792.5 to 953.9 seconds. Two short raw segments for comparison follow. The first ends the questioner’s turn and the second continues the qualification into another sentence.
+
+```text
+828.5 829.1  doing with it.
+915.6 921.5  redeemed. So I think it's better to be good than evil. I want to be very clear. But perhaps,
+```
 
 **O-005 remains open for quotation.** Listen through the question and qualification, verify the speakers and transcribe any proposed wording against that audio. The machine pass supplies locations only. S01b retains its secondary status.
 
 ### Arendt · S06d [T]
+
+For independent checking, find the paragraphs containing these short strings in the linked serial. I used “bragging is a common vice” and “police examiner” in I, “susceptibility to catchwords” and “last statement to the court” in II, and “funeral oratory” and “willing instrument” in V. Mistral reported access blocked. Independent confirmation remains open.
 
 - I, the discussion of boasting and police interviews. Arendt links repeated formulas to an inability to imagine another person's standpoint. Intelligence alone would miss the difficulty she describes.
 - II, the rules governing language and the later discussion of changing jobs. Read the official euphemisms alongside Eichmann's admission that others found ways to transfer.
@@ -57,6 +66,8 @@ The [MD MEETS feed](https://feeds.acast.com/public/shows/md-meets) supplied the 
 These passages support discussion of responsibility in the serial. Check the revised edition separately for any claim about its postscript or exact wording. Avoid direct equivalence between Eichmann and a fictional clerk.
 
 ### Dungeon · S07e and S07f [TR]
+
+In XXV compare “Here words and prayers are nothing worth” through “for the love of thee” and “Thou shalt live” through the final “Henry! Henry!” including stage directions. In the first passage Taylor prints curly apostrophes where Owl Eyes uses straight ones. In the second, disregard indentation and spacing in the directions.
 
 The words agree across the two English witnesses from Faust's offer to carry Margaret through her refusal of force, and again from his promise of life through the last call from inside. Apostrophe style and layout vary. Margaret appeals to God. Mephistopheles pronounces judgment, the voice above announces salvation, and Faust leaves with Mephistopheles. Keep those speakers distinct when discussing whose rescue counts.
 
@@ -73,6 +84,7 @@ This comparison covers only those stretches. The translator credit belongs to S0
 - Ask independent readers to describe what each character wants and where each argument succeeds before asking for a concept evaluation.
 - Keep English working titles until a Latin reader checks the title and proposed part titles together (O-008).
 - Obtain acoustic review for the bell's masking claim and engineering or emergency-coordination review for the bridge's load test, closures, and bypass.
+- For the Vell prompts, check how the cord stops the line and pay clock, who can restart them, who holds the early closure key and the store key, and how the guard opens both leaves of the gate for the model street. The leaves belong to the gate on the bridge.
 - Record reviewer independence, relevant experience, and conflicts. Model agreement is not independent corroboration.
 
 ## 4. Quotation rules

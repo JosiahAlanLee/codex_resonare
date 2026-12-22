@@ -1,6 +1,6 @@
 # The Last Crossing
 
-*Vell, the winter before the crack. A provisional companion scene for [The Bridge That Held](bridge.md).*
+*Vell, the winter before the crack. A review prompt for [The Bridge That Held](bridge.md).*
 
 The first time Nell pulled the red cord she was nine years old and standing on a box of buttons.
 
@@ -21,6 +21,10 @@ She brought him a pair of wet felt shoes. He turned them over, expecting to find
 "The ford's closed."
 
 "Yes. I had a good look at the notice on my way up the bank."
+
+"Did the guard see you?"
+
+"He held the lamp for me. I paid the fine this morning."
 
 She told him about the red cord. A woman could pull it at any time if she saw a fault. The foreman came at once and the clock in the pay office stopped until he set the work going again. They owed the works ten hours of running time a day. In her mother's day it had been nine. Nobody had ever pulled the cord about the extra hour. On Tuesday a split in a drive belt had cost them twenty-three minutes. The guard at the bridge had given them five.
 
@@ -104,7 +108,19 @@ She let her get as far as the corner.
 
 Then she pulled.
 
-It took the foreman a quarter of an hour to find the fault. He found the trayful of buttons in the waste five minutes later. The store had to account for every gross. He sent a boy up the hill to the house of the woman with the key. She had got as far as her own door. By half past six she was on her way back. The boy took the steps down to the bridge at a run. He passed Nell halfway across, shouting that he had a message for Mara.
+It took the foreman a quarter of an hour to find the fault. He found the trayful of buttons in the waste five minutes later. The store had to account for every gross. He sent a boy up the hill to the house of the woman with the key. She had got as far as her own door. By half past six she was on her way back.
+
+At twenty to seven the belt went round again. For seven minutes the woman next to Nell worked in her good black coat. She had put it on at six over a clean apron.
+
+"Will you still get there?" Nell asked.
+
+"I shall get there in time to wash up."
+
+She tucked her chin into the neck of her coat and pulled at the cloth.
+
+"Here. Give me a hand. I've got the lining caught in the tray."
+
+When the hooter went Nell's sister was still on the floor of the store counting halves into a saucer. Nell took the steps down to the bridge at a run.
 
 At the pump house Mara was waiting for her with a little girl asleep across her lap. One of the child's sleeves was wet to the elbow.
 
@@ -112,13 +128,11 @@ At the pump house Mara was waiting for her with a little girl asleep across her 
 
 Nell sat down on the step.
 
-"Where's my sister?"
+"How long has she been wet?"
 
-"At the works. They sent for her to go through the waste. She's got the key to the store."
+"Only a minute or two. I went down to the landing to look for your sister."
 
-"She'd gone home."
-
-"They sent a boy."
+"She's on her knees in the store counting buttons," Nell said.
 
 Mara eased the child over onto Nell's knees. She had pins and needles in both feet and for a while the two of them sat there rubbing a leg apiece.
 
@@ -130,9 +144,9 @@ Mara eased the child over onto Nell's knees. She had pins and needles in both fe
 
 "If I'd pulled when I found the first one she'd have had to stay. She was going to fetch the little one from you."
 
-"I could have kept her."
+"I could have kept the little one till you came off watch."
 
-"You had her down by the water."
+"You had my daughter down by the water."
 
 Mara stopped rubbing.
 

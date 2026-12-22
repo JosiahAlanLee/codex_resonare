@@ -1,6 +1,6 @@
 # The Price of Thursday
 
-*Vell, the morning after [The Last Crossing](the-last-crossing.md). A provisional companion scene.*
+*Vell, the morning after [The Last Crossing](the-last-crossing.md). A review prompt.*
 
 Ivo knew the boy. He had been paying him a penny a week since October to keep his place in the baths.
 
@@ -252,7 +252,7 @@ She folded it once and put it in her shoe.
 
 "Then he could go by himself."
 
-Then he sat down to write to the manager of the playhouse. It took him most of the afternoon to get a letter he liked. He told her that he had seen the street, that he had turned round and that he had been thinking about it ever since. He asked whether the boy might be allowed to try the lights on a Friday morning. He offered to pay for the use of the house for an hour out of his own pocket.
+When Bet had gone he sat down to write to the manager of the playhouse. It took him most of the afternoon to get a letter he liked. He told her that he had seen the street, that he had turned round and that he had been thinking about it ever since. He asked whether the boy might be allowed to try the lights on a Friday morning. He offered to pay for the use of the house for an hour out of his own pocket.
 
 He was quite pleased with the letter until he got to the foot of it and saw which paper he had used.
 
@@ -261,6 +261,20 @@ He had a sheet of his own in the drawer. It was good paper. He got it out and pu
 Across the top of the letter, in a fine black arch, stood the words OFFICE OF THE RATES.
 
 The playhouse owed three quarters of a year in rates.
+
+* * *
+
+On Thursday afternoon four men came to the office for their money. They had been told to report to the playhouse at six in the morning and to bring their hooks. One had brought his hook with him to the office.
+
+"I said I'd pay for the house," Ivo said.
+
+"She says you can have the house for nothing."
+
+The man laid the hook along the edge of the desk so that the point hung clear of the polish.
+
+"She'd like a receipt for it against the rates."
+
+Ivo got out his little purse. He had to go upstairs to borrow from the man who collected the dog tax.
 
 * * *
 
@@ -274,10 +288,14 @@ The fishermen were out on the piers. A boy came over the bridge carrying a stree
 
 Ivo stood up on the bottom rail for a better look. Behind the boy, walking backwards so that she could watch the windows, came Bet.
 
-He could just make out the square of white paper in her hand.
+At the far kerb Bet stopped. Kit went on another two paces before he put the street down. He came back for her.
+
+Ivo could see them very well when they passed under the lamp. Kit was taking coins out of his pocket one at a time and laying them on the square of white paper in her hand. Twice he tried to fold it up for her. Twice she held it flat.
 
 Somebody opened the door of the baths. A man behind him said, "Well, are you going in?"
 
-He could see the whole street now, travelling slowly uphill on the other bank. He had forgotten about the man.
+He had forgotten about the man.
 
 "Give him a minute," Ivo said.
+
+"Certainly," said the man behind him, and went in.

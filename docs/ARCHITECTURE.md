@@ -1,6 +1,6 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2.9 author decision addenda  
+**Version:** 0.2.10 author decision addenda<br>
 **Date:** 2026-12-22  
 **Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
 
@@ -31,7 +31,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-009. The author-disposition gate is complete, but required independent reader, Latin, technical, and source reviews remain pending. New architecture is stopped while those reviews and source checks are completed. The bridge draft carries a non-canonical self-objection, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. No transcription has yet occurred. O-007 requires independent and affected readers to be recruited and recorded, but no recruitment or review has occurred. Model agreement is not corroboration. O-008 requires competent Latin review before binding with English working titles meanwhile, but no Latin review or reviewer recruitment has occurred and no titles have changed. O-009 requires qualified independent technical review, but no technical review or reviewer recruitment has occurred and no details are validated. The revised canonical prologue, Book I, and generated apparatus have not started.
+**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-009. The author-disposition gate is complete, but required independent reader, Latin, technical, and source reviews remain pending. New architecture is stopped while those reviews and source checks are completed. The bridge draft carries a non-canonical self-objection, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. The [source register](SOURCES.md) records timed machine output pending a listening check. The two Vell scenes circulate solely as review prompts. O-007 requires independent and affected readers to be recruited and recorded, but no recruitment or review has occurred. Model agreement is not corroboration. O-008 requires competent Latin review before binding with English working titles meanwhile, but no Latin review or reviewer recruitment has occurred and no titles have changed. O-009 requires qualified independent technical review, but no technical review or reviewer recruitment has occurred and no details are validated. The revised canonical prologue, Book I, and generated apparatus have not started.
 
 ## 4. Proposed tree
 

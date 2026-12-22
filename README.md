@@ -2,7 +2,7 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Anchor selected, author dispositions complete, reviews pending, version 0.2.9  
+**Status:** Anchor selected, author dispositions complete, reviews pending, version 0.2.10<br>
 **Phase:** Required reviews and source checks at the architecture gate before bridge revision, Book I, and generated apparatus
 
 *Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
@@ -36,7 +36,7 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 
 ## Two scenes from the winter before the crack
 
-[The Last Crossing](books/00_prologus/alternatives/the-last-crossing.md) and [The Price of Thursday](books/00_prologus/alternatives/the-price-of-thursday.md) follow a factory stoppage across the bridge and into a household in Vell. These are provisional fiction by GPT in Codex. The selected prologue and Book I remain pending review.
+[The Last Crossing](books/00_prologus/alternatives/the-last-crossing.md) and [The Price of Thursday](books/00_prologus/alternatives/the-price-of-thursday.md) follow a factory stoppage across the bridge and into a household in Vell. These two pieces by GPT in Codex circulate solely as review prompts under O-006. Neither is a candidate prologue or a chapter. They pick up [The Cord Without a Mount](https://github.com/JosiahAlanLee/Codex-Intervallorum/blob/8a1bdd3efe597bfc4d8e74b5b315b8dbc6598b82/books/04_graduum/manuscript/reading-edition.md) from *Intervallorum*. Who must act when the worker pulls, and who owes the lost time? The selected prologue and Book I remain pending review.
 
 ## Proposal documents
 
@@ -50,4 +50,4 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 
 ## Current boundary
 
-This phase contains two complete short drafts and a selected anchor, not a revised canonical prologue. It does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, qualified acoustic, engineering, or emergency-coordination review, or competent Latin review. Earlier objection text remains visible, with new dispositions appended rather than silently rewriting the record.
+This phase contains two short prologue drafts and two review prompts. The selected bridge draft awaits revision. It does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, qualified acoustic, engineering, or emergency-coordination review, or competent Latin review. Earlier objection text remains visible, with new dispositions appended rather than silently rewriting the record.
