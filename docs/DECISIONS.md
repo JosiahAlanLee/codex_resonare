@@ -137,3 +137,11 @@
 **Decision:** Accept O-008. Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. When review occurs, append dated evidence to the existing objections register recording the reviewer's independence, relevant Latin expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
 **Consequences:** No Latin review or reviewer recruitment has occurred under this disposition, and no titles are changed by this record. O-009 is the only remaining author disposition. Book I and generated apparatus remain paused under the existing gates.  
 **Revisit when:** Dated competent Latin review has been appended and its title recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## ADR-018: Obtain qualified independent technical review
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** O-009 identifies unreviewed technical claims in the bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass. Functional elegance cannot establish plausibility, and technical review cannot settle philosophical or authorial questions by itself.  
+**Decision:** Accept O-009. Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to the existing objections register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. All nine author dispositions are complete. Required independent reader, Latin, technical, and source reviews still block the revised prologue, Book I, binding, and generated apparatus.  
+**Revisit when:** Dated qualified technical review has been appended and its recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.

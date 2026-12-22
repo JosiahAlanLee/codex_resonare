@@ -1,8 +1,8 @@
 # Repository and Artifact Architecture
 
-**Version:** 0.2.8 author decision addenda  
+**Version:** 0.2.9 author decision addenda  
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-008 accepted; O-009 pending
+**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
 
 ## 1. Purpose
 
@@ -31,7 +31,7 @@ The repository should make the work inspectable without allowing the inspection 
 
 A phase may return to an earlier phase. Passing a technical test does not waive a literary or ethical gate.
 
-**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-008. New architecture is stopped at this gate, and only dated disposition records and status alignment may continue. The bridge draft carries a non-canonical self-objection, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. No transcription has yet occurred. O-007 requires independent and affected readers to be recruited and recorded, but no recruitment or review has occurred. Model agreement is not corroboration. O-008 requires competent Latin review before binding with English working titles meanwhile, but no Latin review or reviewer recruitment has occurred and no titles have changed. O-009 remains open. The revised canonical prologue, Book I, and generated apparatus have not started.
+**Current phase 1 status:** Both alternative prologues, the [anchor comparison](ANCHOR-COMPARISON.md), priority source updates, and objection addenda exist. The author selected the bridge and accepted O-001 through O-009. The author-disposition gate is complete, but required independent reader, Latin, technical, and source reviews remain pending. New architecture is stopped while those reviews and source checks are completed. The bridge draft carries a non-canonical self-objection, the sequence must preserve open conflict, and official Thiel transcription is required before direct quotation. No transcription has yet occurred. O-007 requires independent and affected readers to be recruited and recorded, but no recruitment or review has occurred. Model agreement is not corroboration. O-008 requires competent Latin review before binding with English working titles meanwhile, but no Latin review or reviewer recruitment has occurred and no titles have changed. O-009 requires qualified independent technical review, but no technical review or reviewer recruitment has occurred and no details are validated. The revised canonical prologue, Book I, and generated apparatus have not started.
 
 ## 4. Proposed tree
 
@@ -103,7 +103,7 @@ Phase 0 contained only the proposal documents, manifest, test, and pull-request 
 - Explicit policies on manuscript priority, real-person dialogue, Thiel, endings, objections, and model review.
 - Ordered parts with stable IDs, status, and a question for each part.
 
-Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-008 acceptances, the self-objection, the open-conflict disposition and ADR-013, the transcription-first disposition and ADR-014, the architecture timebox and ADR-015, the reader-recruitment disposition and ADR-016, the Latin-review disposition and ADR-017, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest only after the author gate and required reviews, and may not silently reinterpret these policies.
+Current tests require unique IDs, contiguous ordering, nonempty questions, planned status, the commissioned relationship, existing proposal and candidate documents, a recorded bridge selection with revision still planned, preservation of the original objection statuses, the appended O-001 through O-009 acceptances, the self-objection, the open-conflict disposition and ADR-013, the transcription-first disposition and ADR-014, the architecture timebox and ADR-015, the reader-recruitment disposition and ADR-016, the Latin-review disposition and ADR-017, the technical-review disposition and ADR-018, and exact agreement between manifest source IDs and the source register. Later phases may extend the manifest only after the required reviews, and may not silently reinterpret these policies.
 
 ## 6. Response-score model
 
@@ -190,7 +190,7 @@ Current standard-library Python tests cover:
 - Presence of proposal documents and both alternative prologues.
 - A recorded bridge selection, two retained candidate files, and revision still marked planned.
 - Exact agreement between manifest source IDs and the source register.
-- Unique objection IDs, preserved original statuses, exactly eight appended acceptances for O-001 through O-008, the bridge self-objection, the open-conflict disposition with ADR-013, the transcription-first disposition with ADR-014, the architecture timebox with ADR-015, the reader-recruitment disposition with ADR-016, and the Latin-review disposition with ADR-017.
+- Unique objection IDs, preserved original statuses, exactly nine appended acceptances for O-001 through O-009, the bridge self-objection, the open-conflict disposition with ADR-013, the transcription-first disposition with ADR-014, the architecture timebox with ADR-015, the reader-recruitment disposition with ADR-016, the Latin-review disposition with ADR-017, and the technical-review disposition with ADR-018.
 
 Phase 1 also checks relative links, JSON parsing, and scans for forbidden dash characters and forbidden repository URI schemes. These checks do not establish literary quality, source completeness, or technical plausibility.
 

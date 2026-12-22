@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.8 author decision addenda  
+**Version:** 0.2.9 author decision addenda  
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-008 accepted; O-009 pending
+**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
 
 ## Question
 
@@ -32,6 +32,8 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 8. **The author accepted O-008: review Latin before binding.** No competent Latin review or reviewer recruitment has occurred. *Resonare* is used as a verb, while some part titles use noun or ablative forms. Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. Record the reviewer's independence, expertise, conflicts, and recommendations in the existing register when review occurs.
 
+9. **The author accepted O-009: obtain qualified independent technical review.** All nine author dispositions are complete, but required reviews remain pending. Obtain acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, together with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
+
 ## Methodology and inspection limits
 
 This proposal uses five kinds of evidence:
@@ -49,7 +51,7 @@ The limits matter:
 - Hannah Arendt's *Eichmann in Jerusalem* has been inspected only through Penguin's authorized introduction and opening chapter, plus the publisher's secondary reader guide. The later primary passages on thoughtlessness, bureaucracy, and responsibility remain required.
 - Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. The Part I Dungeon translation requires collation before quotation, and Thiel's reported account is not a substitute for the texts.
 - The earlier books were read for literary and philosophical design. Their mathematical, historical, and operational claims were not independently reverified for this proposal.
-- The new drafts' acoustic and engineering details have not received qualified technical review.
+- The new drafts' acoustic and engineering details have not received qualified independent technical review, and no technical reviewer recruitment has occurred under O-009. Review must record which details are defensible, require revision, or should be removed. Technical review does not settle philosophical or authorial questions.
 - No competent Latin review or reviewer recruitment has occurred under O-008. Competent Latin review is required before binding, with English working titles meanwhile.
 - No independent or affected-reader review has yet occurred, and no recruitment has occurred under O-007. Recruitment and review must record independence, relevant experience, conflicts, and responses in the existing register. Model-generated objections and model agreement are error probes, not corroboration.
 
@@ -231,8 +233,8 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author disposition.** The bridge is selected and O-001 through O-008 are accepted. Record a reasoned disposition for O-009 in the append-only register before Book I. New architecture remains stopped while this record is completed.
+1. **Author dispositions are complete.** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. New architecture remains stopped while required reviews and source checks are completed.
 2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
-3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
+3. **Obtain technical review.** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Write only after the gate.** After the remaining disposition and required reviews, revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.
+5. **Write only after the gate.** After the required reviews and source checks, revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.

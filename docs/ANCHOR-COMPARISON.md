@@ -1,8 +1,8 @@
 # Anchor Comparison: Bell and Bridge
 
-**Version:** 0.1.8 comparison with author decision addenda  
+**Version:** 0.1.9 comparison with author decision addenda  
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-008 accepted; O-009 pending
+**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
 
 ## Drafts under comparison
 
@@ -87,7 +87,7 @@ The authorized sample and publisher guide are enough to require caution, not eno
 - **O-006:** Accepted on 2026-12-21 with new architecture stopped at this gate. The two prologues, comparison, and available priority inspections are complete. Only dated disposition records may continue; no new architectural or generated artifacts may be started. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.
 - **O-007:** Accepted on 2026-12-21 with independent and affected readers to be recruited and recorded. No recruitment or review has occurred. Future dated evidence must record independence, relevant experience, conflicts, and responses in the existing register. Model agreement is not corroboration.
 - **O-008:** Accepted on 2026-12-22 with competent Latin review required before binding and English working titles meanwhile. No Latin review or reviewer recruitment has occurred, and no titles have changed. Future dated evidence must record reviewer independence, relevant Latin expertise, conflicts, and recommendations in the existing register.
-- **O-009:** New technical objection recorded for the acoustic and engineering specifics. Open.
+- **O-009:** Accepted on 2026-12-22 with qualified independent technical review required. Obtain acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred, and no details are validated. Technical review does not settle philosophical or authorial questions.
 
 ## Open questions
 
@@ -101,11 +101,11 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Next steps
 
-1. **Remaining author gate:** The bridge is selected and O-001 through O-008 are accepted. Record a reasoned disposition for O-009 in the append-only register before Book I. New architecture remains stopped while this record is completed.
+1. **Author disposition gate complete:** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. New architecture remains stopped while required reviews and source checks are completed.
 2. **Plain reading:** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to summarize what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
-3. **Technical reading:** Obtain engineering or emergency-coordination review for the selected bridge. Obtain acoustic review for the bell only if that alternative is revived. Revise unsupported specifics.
+3. **Technical reading:** Obtain qualified independent acoustic review of the bell's masking of three pump signals and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
 4. **Source completion:** Transcribe the official Thiel passage with timestamps and immediate context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Literature first:** After the remaining disposition and required reviews, revise the selected bridge prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
+5. **Literature first:** After the required reviews and source checks, revise the selected bridge prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
 
 ## Source Notes
 
@@ -139,3 +139,7 @@ The bell remains an unselected alternative. The bridge draft is not yet a revise
 ## Author Decision Addendum, 2026-12-22
 
 The author accepted **O-008 with competent Latin review required before binding**. *Resonare* is used as a verb, while some part titles use noun or ablative forms whose relation to the title needs checking. English working titles remain in use meanwhile, and no titles are changed by this record. No Latin review or reviewer recruitment has occurred. When review occurs, dated evidence must record the reviewer's independence, relevant Latin expertise, conflicts, and recommendations in the existing register. O-009 is the only remaining author disposition. Only dated disposition records and status alignment may continue meanwhile, and no new architectural or generated artifacts may be started. After that disposition and the required reviews, the next substantive work is the revised bridge prologue and then Book I. Book I and generated apparatus remain paused.
+
+## Author Decision Addendum for O-009, 2026-12-22
+
+The author accepted **O-009 with qualified independent technical review required**. The bell's masking of three pump signals requires acoustic review, while the bridge's crack, load test, closure rules, and removed bypass require engineering or emergency-coordination review. Review must record which details are defensible, require revision, or should be removed, together with reviewer independence, relevant expertise, conflicts, and recommendations in the existing register. No technical review or reviewer recruitment has occurred, and no technical details are changed or validated by this record. Technical review does not settle philosophical or authorial questions. All nine author dispositions are now complete. Required independent reader, Latin, technical, and source reviews remain pending. New architecture remains stopped while those reviews and source checks are completed. After they are complete, the next substantive work is the revised bridge prologue and then Book I. Book I, binding, and generated apparatus remain paused.

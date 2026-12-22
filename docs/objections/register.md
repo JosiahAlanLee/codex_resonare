@@ -299,3 +299,12 @@ Pending.
 **Reason:** The proposed Latin part titles have not received competent language review. *Resonare* is used as a verb, while some part titles use noun or ablative forms whose relation to the title needs checking. A literary interpretation of the title cannot establish that the grammar is sound.  
 **Resulting action:** Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. When review occurs, append dated evidence to this existing register recording the reviewer's independence, relevant Latin expertise, conflicts, and recommendations. No Latin review or reviewer recruitment has occurred under this disposition, and no titles are changed by this record. O-006 permits no new review apparatus meanwhile.  
 **Remaining gate:** O-009 remains open. This disposition does not itself complete Latin review or waive independent reader review, required source and technical inspection, the Book I gate, or the generated-apparatus gate.
+
+### O-009 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: obtain qualified independent review.  
+**Date:** 2026-12-22  
+**Reason:** The bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass are specific technical claims that have not received qualified independent review. Functional elegance cannot establish technical plausibility, and technical review cannot settle the philosophical or authorial questions by itself.  
+**Resulting action:** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to this existing register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. O-006 permits no new review apparatus meanwhile.  
+**Remaining gate:** No author dispositions remain open. Required independent reader, Latin, technical, and source reviews remain incomplete. This disposition does not itself complete technical review or waive the Book I, binding, or generated-apparatus gates.
