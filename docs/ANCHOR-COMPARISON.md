@@ -1,8 +1,10 @@
 # Anchor Comparison: Bell and Bridge
 
-**Version:** 0.1.10 comparison with author decision addenda<br>
+**Version:** 0.3.0 comparison with author decision addenda<br>
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
+**Status:** Provisional revision and Book I authorized by ADR-019; publication reviews pending
+
+**Current drafting status, 2026-12-22:** The original alternatives and historical addenda remain unchanged. [ADR-019](DECISIONS.md) authorizes the [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md). Generated apparatus and binding remain paused. Source verification, independent readership, technical validation, and Latin review remain publication requirements.
 
 ## Drafts under comparison
 
@@ -79,12 +81,12 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Objections affected by this phase
 
-- **O-001:** Accepted with bridge revision on 2026-12-21. The bridge is selected and its revision remains planned.
+- **O-001:** Accepted with bridge revision on 2026-12-21. The original bridge alternative is preserved, and a provisional revision now exists under ADR-019. Independent and technical review remain pending.
 - **O-002:** Accepted on 2026-12-21. Passion is one axis, not a necessary condition for harm. Arendt inspection remains partial, and the selected serial passages await independent review.
 - **O-003:** Accepted on 2026-12-21. A non-canonical author self-objection is now appended to the selected bridge draft. Independent and affected-reader review remains absent and required.
 - **O-004:** Accepted on 2026-12-21 with open conflict preserved as a requirement. Mara rejects Sera, Elian refuses certification, and the council retains a safety case, but these local disputes are not proof that the five-book sequence will preserve disagreement. The sequence remains provisional, and characters must be able to win local arguments, change it, and leave at least one substantive objection unresolved.
 - **O-005:** Accepted on 2026-12-21 with official transcription required first. The machine pass awaits a listening check.
-- **O-006:** Accepted on 2026-12-21 with new architecture stopped at this gate. The two prologues, comparison, and available priority inspections are complete. Dated records and status updates may continue. The [PR 3 addendum](DECISIONS.md) covers circulation and correction of the two Vell review prompts only. New architecture and generated work remain paused. After the required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.
+- **O-006:** Accepted on 2026-12-21 with new architecture stopped at this gate. The historical sequencing restrictions remain recorded below. [ADR-019](DECISIONS.md) now supersedes ADR-015 through ADR-018 for the provisional bridge revision and Book I only. Generated apparatus and binding remain paused, and the publication requirements remain open.
 - **O-007:** Accepted on 2026-12-21 with independent and affected readers to be recruited and recorded. No recruitment or review has occurred. Future dated evidence must record independence, relevant experience, conflicts, and responses in the existing register. Model agreement is not corroboration.
 - **O-008:** Accepted on 2026-12-22 with competent Latin review required before binding and English working titles meanwhile. No Latin review or reviewer recruitment has occurred, and no titles have changed. Future dated evidence must record reviewer independence, relevant Latin expertise, conflicts, and recommendations in the existing register.
 - **O-009:** Accepted on 2026-12-22 with qualified independent technical review required. Obtain acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred, and no details are validated. Technical review does not settle philosophical or authorial questions.
@@ -101,11 +103,11 @@ The authorized sample and publisher guide are enough to require caution, not eno
 
 ## Next steps
 
-1. **Author disposition gate complete:** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. New architecture remains stopped while required reviews and source checks are completed.
+1. **Author disposition gate complete:** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. ADR-019 governs the current provisional drafting scope. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. Generated apparatus and binding remain paused.
 2. **Plain reading:** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to summarize what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
 3. **Technical reading:** Obtain qualified independent acoustic review of the bell's masking of three pump signals and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
 4. **Source completion:** Verify the timed interview by ear, seek independent confirmation of S06d and check any Dungeon quotation beyond S07f. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Literature first:** After the required reviews and source checks, revise the selected bridge prologue and draft Book I. Do not commission plates, canons, ciphers, or binding code to solve a structural problem.
+5. **Literature first:** Continue the provisional bridge revision and Book I under ADR-019, using dated reviews to revise them. Do not commission plates, canons, ciphers, or binding code to solve a structural problem. Publication still requires the outstanding source, reader, technical, and Latin reviews.
 
 ## Source Notes
 

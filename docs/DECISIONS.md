@@ -151,3 +151,11 @@
 The author requested a pull request circulating *The Last Crossing* and *The Price of Thursday* for Mistral to read. This limited authorization covers the two review prompts and corrections arising from review. The selected bridge draft, Book I and architecture remain paused under O-006. No new author disposition is inferred.
 
 The [evidence addendum](objections/register.md#pr-3-evidence) records the timed machine pass under O-005, the S06d and S07f inspections and the additional O-009 questions. Direct quotation still requires a listening check. Independent reader, language and technical reviews remain outstanding.
+
+## ADR-019: Author authorizes provisional bridge revision and Book I
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** ADR-015 through ADR-018 made the revised bridge prologue and Book I wait for source verification, independent readership, technical validation, and Latin review. The author now explicitly supersedes those sequencing restrictions. ADR-013's open-conflict requirement and ADR-014's quotation policy remain unchanged.  
+**Decision:** Proceed now with a provisional revised bridge prologue and a provisional Book I. This decision supersedes only the sequencing restrictions in ADR-015 through ADR-018 and the earlier PR 3 pause on those manuscripts. It does not close O-005 through O-009, approve generated apparatus, or authorize binding or publication.  
+**Consequences:** The new manuscripts must be labeled provisional. Source verification, independent readership, technical validation, and competent Latin review remain publication requirements. No incomplete review may be marked complete, and no unverified quotation or technical finding may be presented as established. The drafts remain subject to revision after review. Generated apparatus and binding remain paused unless separately authorized.  
+**Revisit when:** Dated review evidence requires changes to the drafts or publication policy, or the author explicitly changes the scope again.

@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.10 author decision addenda<br>
+**Version:** 0.3.0 author decision addenda<br>
 **Date:** 2026-12-22  
-**Status:** Bridge selected; O-001 through O-009 accepted; required reviews pending
+**Status:** Provisional drafting authorized by ADR-019; publication reviews pending
 
 ## Question
 
@@ -67,7 +67,7 @@ The distinction is not that the earlier books ignore other people. *Intervalloru
 
 ## 2. Narrative anchor selection
 
-Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. Its revision remains planned.
+Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. The original alternative remains preserved. A [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md) now exist under ADR-019 and remain pending review.
 
 ### Candidate A, not selected: The Bell That Worked
 
@@ -89,7 +89,7 @@ The phase 0 specimen was only a tonal sketch. The complete alternative draft now
 
 ### Candidate B, selected: The Bridge That Held
 
-Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md).
+Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md). The provisional revision does not close the technical or independent-review questions.
 
 ## 3. The philosophical problem
 
@@ -162,7 +162,7 @@ Under O-004, a local dispute is not enough. The revision and any replacement seq
 
 ## 5. Original bell-centered sequence, not approved
 
-The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet.
+The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet; the provisional Book I does not change that.
 
 | Part | Dramatic movement | Philosophical pressure | Later apparatus, if earned |
 |---|---|---|---|
@@ -231,10 +231,12 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 7. Can the closing responsory include real reader responses without turning vulnerable readers into material?
 8. Who outside the author-and-model loop should review the philosophical, historical, labor, religious, technical, and Latin questions?
 
+**Current drafting note, 2026-12-22:** [ADR-019](DECISIONS.md) supersedes the sequencing restrictions in ADR-015 through ADR-018 for the provisional bridge revision and Book I. The [revised prologue](../books/00_prologus/manuscript/prologus.md) and [Book I](../books/01_de-efficacia/manuscript/reading-edition.md) are provisional. Generated apparatus and binding remain paused, and all publication requirements remain open.
+
 ## Recommended Next Steps
 
-1. **Author dispositions are complete.** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur. New architecture remains stopped while required reviews and source checks are completed.
+1. **Author dispositions are complete.** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. ADR-019 now governs provisional drafting; generated apparatus and binding remain paused. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur.
 2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
 3. **Obtain technical review.** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
 4. **Complete the source checks.** Verify the timed interview by ear, seek independent confirmation of S06d and check any Dungeon quotation beyond S07f. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Write only after the gate.** After the required reviews and source checks, revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.
+5. **Continue provisional writing under ADR-019.** Revise the bridge prologue and Book I in response to dated reviews. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading and the publication requirements are addressed.

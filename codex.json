@@ -1,8 +1,8 @@
 {
   "title": "Codex Resonare",
   "description": "An attempt to grapple with the existence of competent passionate evil.",
-  "version": "0.2.10",
-  "status": "anchor-selected-reviews-pending",
+  "version": "0.3.0",
+  "status": "provisional-drafts-publication-reviews-pending",
   "date": "2026-12-22",
   "standalone": true,
   "relationship_to_previous_codices": "formal-dialogue",
@@ -12,7 +12,9 @@
     "status": "selected-by-author",
     "date": "2026-12-21",
     "path": "books/00_prologus/alternatives/bridge.md",
-    "revision_status": "planned"
+    "revision_status": "provisional-draft-pending-review",
+    "revision_path": "books/00_prologus/manuscript/prologus.md",
+    "publication_status": "reviews-pending"
   },
   "anchor_recommendation": "The Bridge That Held, recommended by comparison and selected by the author on 2026-12-21",
   "narrative_anchor_candidates": [
@@ -24,7 +26,8 @@
     {
       "title": "The Bridge That Held",
       "path": "books/00_prologus/alternatives/bridge.md",
-      "status": "selected-by-author-revision-pending"
+      "status": "selected-by-author-provisional-revision-pending-review",
+      "revision_path": "books/00_prologus/manuscript/prologus.md"
     }
   ],
   "policies": {
@@ -39,16 +42,18 @@
     {
       "id": "prologus",
       "order": 0,
-      "title": "The Bridge That Held: revision pending",
-      "status": "planned",
-      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?"
+      "title": "The Bridge That Held: provisional revision",
+      "status": "provisional-draft-pending-review",
+      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?",
+      "path": "books/00_prologus/manuscript/prologus.md"
     },
     {
       "id": "de-efficacia",
       "order": 1,
-      "title": "Of Effectiveness",
-      "status": "planned",
-      "question": "Can functional success alter the moral status of an act without changing what the act does to others?"
+      "title": "Of Effectiveness: provisional draft",
+      "status": "provisional-draft-pending-review",
+      "question": "Can functional success alter the moral status of an act without changing what the act does to others?",
+      "path": "books/01_de-efficacia/manuscript/reading-edition.md"
     },
     {
       "id": "de-passione",
@@ -107,5 +112,14 @@
     "S07d",
     "S07e",
     "S07f"
-  ]
+  ],
+  "publication_requirements": {
+    "source_verification": "pending",
+    "independent_readership": "pending",
+    "technical_validation": "pending",
+    "latin_review": "pending",
+    "generated_apparatus": "paused",
+    "binding": "paused"
+  },
+  "sequencing_decision": "ADR-019"
 }

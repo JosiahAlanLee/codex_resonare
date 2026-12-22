@@ -23,7 +23,10 @@ class ManifestTests(unittest.TestCase):
         for part in self.manifest["parts"]:
             with self.subTest(part=part["id"]):
                 self.assertTrue(part["question"].strip())
-                self.assertEqual(part["status"], "planned")
+                self.assertIn(
+                    part["status"],
+                    {"planned", "provisional-draft-pending-review"},
+                )
 
     def test_commissioned_relationship_is_preserved(self):
         self.assertTrue(self.manifest["standalone"])
@@ -59,7 +62,11 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(self.manifest["narrative_anchor"], "The Bridge That Held")
         selection = self.manifest["anchor_selection"]
         self.assertEqual(selection["status"], "selected-by-author")
-        self.assertEqual(selection["revision_status"], "planned")
+        self.assertEqual(
+            selection["revision_status"], "provisional-draft-pending-review"
+        )
+        self.assertEqual(selection["publication_status"], "reviews-pending")
+        self.assertTrue((ROOT / selection["revision_path"]).is_file())
         candidates = self.manifest["narrative_anchor_candidates"]
         self.assertEqual(len(candidates), 2)
         for candidate in candidates:
@@ -68,7 +75,7 @@ class ManifestTests(unittest.TestCase):
         by_title = {candidate["title"]: candidate for candidate in candidates}
         self.assertEqual(
             by_title["The Bridge That Held"]["status"],
-            "selected-by-author-revision-pending",
+            "selected-by-author-provisional-revision-pending-review",
         )
         self.assertEqual(
             by_title["The Bell That Worked"]["status"],
@@ -80,6 +87,49 @@ class ManifestTests(unittest.TestCase):
         registered = set(re.findall(r"^\| (S\d{2}[a-z]?) \|", register, re.MULTILINE))
         self.assertEqual(set(self.manifest["source_ids"]), registered)
         self.assertEqual(len(self.manifest["source_ids"]), len(registered))
+
+    def test_provisional_manuscripts_keep_publication_reviews_open(self):
+        selection = self.manifest["anchor_selection"]
+        parts = {part["id"]: part for part in self.manifest["parts"]}
+        manuscript_paths = [
+            ROOT / selection["revision_path"],
+            ROOT / parts["de-efficacia"]["path"],
+        ]
+        for path in manuscript_paths:
+            with self.subTest(path=path):
+                self.assertTrue(path.is_file())
+                text = path.read_text(encoding="utf-8")
+                self.assertIn("provisional", text.lower())
+                self.assertIn("not reviewed or approved for publication", text)
+                self.assertIn("Publication requirements", text)
+        for part_id in ("prologus", "de-efficacia"):
+            self.assertEqual(
+                parts[part_id]["status"], "provisional-draft-pending-review"
+            )
+        requirements = self.manifest["publication_requirements"]
+        for key in (
+            "source_verification",
+            "independent_readership",
+            "technical_validation",
+            "latin_review",
+        ):
+            self.assertEqual(requirements[key], "pending")
+        self.assertEqual(requirements["generated_apparatus"], "paused")
+        self.assertEqual(requirements["binding"], "paused")
+        self.assertEqual(self.manifest["sequencing_decision"], "ADR-019")
+        decisions = (ROOT / "docs/DECISIONS.md").read_text(encoding="utf-8")
+        self.assertEqual(decisions.count("## ADR-019:"), 1)
+        self.assertIn(
+            "supersedes only the sequencing restrictions in ADR-015 through ADR-018",
+            decisions,
+        )
+        for relative in (
+            "books/00_prologus/references.json",
+            "books/01_de-efficacia/references.json",
+        ):
+            reference = json.loads((ROOT / relative).read_text(encoding="utf-8"))
+            self.assertEqual(reference["status"], "provisional-draft-pending-review")
+            self.assertEqual(reference["source_ids"], [])
 
     def test_objection_history_and_dispositions_are_preserved(self):
         register = (ROOT / "docs/objections/register.md").read_text(
