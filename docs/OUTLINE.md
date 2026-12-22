@@ -68,6 +68,7 @@ The parable supplies the overarching structure for a nonfiction book. Each entry
 The approved author placements now appear in the working entries above. Add other new ideas here without assigning a book number or requesting approval. Useful fields are a working title, status, dramatic question, possible connections, and uncertainties. Entries may remain unassigned, be moved into the working entries, combined, or removed.
 
 - **Kissinger documentary ledger: destructive effects and respectable power** (`idea`). [Source inspections and working interpretation](SOURCES.md#6-kissinger-documentary-ledger-2026-12-22).
+  - [The order of the questions](SOURCES.md#the-order-of-the-questions) tries the exchange of 6 and 7 December 1972 against the narrator’s own readiness to assign credit.
   - **Question:** How can documented destructiveness coexist with continuing elite respectability?
   - **Possible connections:** Compare stated aims, authorized means, observed effects, affected parties, contrary evidence, and later legitimation in Vietnam, Cambodia, Chile, and China. Connect this ledger to `de-efficacia` or `de-consensu` only if the record changes those inquiries.
   - **Boundary:** No clinical diagnosis, motive inference, sole-cause claim, or direct equivalence with AI figures. Respectability is an institutional outcome to investigate, not evidence of innocence. Any future AI comparison requires named people, separate primary records, and explicit disanalogies.

@@ -47,6 +47,8 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S19 | [Nobel Prize, Henry Kissinger facts](https://www.nobelprize.org/prizes/peace/1973/kissinger/facts/?version=meter) | The 1973 prize and its immediate controversy | Full official prize-background page inspected | Inspected secondary official background |
 | S20 | [Reuters via The Asahi Shimbun, Kissinger obituary](https://www.asahi.com/ajw/articles/15070826) | Later consulting, media and official access, plus criticism and legal constraints | Full article inspected | Inspected secondary reporting |
 | S21 | [Council on Foreign Relations, The Humbling of Henry Kissinger](https://www.cfr.org/articles/humbling-henry-kissinger) | Contrary evidence about his influence and later advice | Full expert-commentary article inspected; not a primary record | Inspected secondary commentary |
+| S22 | [FRUS IX, 145, Nixon to Kissinger, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) | Responsibility for a break and the order of questions | GPT via Codex inspected the published message on the proposed tactics and the reply reproduced in note 3, 22 December 2026. No original cables inspected | Primary transcription and reproduced reply |
+| S23 | [FRUS IX, 147, Kissinger to Nixon, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d147) | The negotiator's account of the next session | GPT via Codex inspected section 1 and the closing schedule in the published transcription, 22 December 2026. No independent account of the session inspected | Selected primary passages |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -162,6 +164,34 @@ These labels describe evidence handling. They do not rank the truth or moral wor
 - **[S] Institutional legitimation:** S19 records the 1973 Nobel Peace Prize, Le Duc Tho's refusal, and two committee resignations. S20 records Kissinger's later consulting, boards, books, media commentary, White House meetings, Senate testimony, and July 2023 meeting with Xi Jinping. S20 also records critics calling him a war criminal and legal efforts that constrained travel.
 - **[S] Contrary evidence:** S21 argues that the peerless elder-statesman image overstates the record, citing colleagues who saw him as a burden, later advice that was ignored, and schemes that failed.
 - **[I] Author's proposed interpretation:** Documented destructiveness and continuing respectability can coexist. Their persistence is evidence about institutions as much as about the individual. Respectability neither proves innocence nor establishes that every supporter approved of every episode.
+
+### The order of the questions
+
+*Unassigned prose trial for Of Effectiveness and Of Resonance and Consent. The documentary passages below draw on the American correspondence. The reading that follows is my own.*
+
+**[T] Paris and Washington, 6 and 7 December 1972**
+
+After five hours of talks in Paris, Henry Kissinger sent Richard Nixon a list of the least he thought the United States could accept. Toward the end of the message he offered to bring the negotiations to a standstill. He knew a way to do it. He could insist on a provision implying the withdrawal of North Vietnamese troops from the South. He was sure Lê Đức Thọ would refuse. Kissinger also described how good the American negotiating record would look in the event of that refusal. If talks broke down, he proposed resuming heavy bombing in pursuit of a narrower bargain, American withdrawal in exchange for prisoners. He asked Nixon which course to take. [S09, sections 2 to 6](https://history.state.gov/historicaldocuments/frus1969-76v09/d144).
+
+Nixon began his reply by praising Kissinger's skill and dedication. He rejected the proposed way of breaking off the talks. He wanted the withdrawal question asked, wanted the answers on record, and wanted room for another meeting. If the talks broke down, he wanted responsibility for the break to rest visibly with the other side. [S22](https://history.state.gov/historicaldocuments/frus1969-76v09/d145).
+
+Kissinger told Nixon he would change the order. Give the other side the package first. Save the questions for a rejection. Opening with them, he warned, might bring the session to an immediate standstill. In his report that evening he said Thọ had rejected the package outright. Then, going over nine disputed changes, Thọ had accepted six. They had an appointment for three the next afternoon. [S22, note 3](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) and [S23, section 1 and closing lines](https://history.state.gov/historicaldocuments/frus1969-76v09/d147).
+
+**[I]**
+
+I would have made a very good case against Kissinger by stopping on the sixth of December. I had a man offering to arrange a failure and anticipating the credit his government could get for trying. I had even found, a few lines away, the proposal to resume bombing.
+
+It cost me one more day's correspondence to lose the use of that ending.
+
+I keep coming back to the six. A refusal that looked comprehensive could still be taken apart at the table. Somebody had to know enough about the work to stay in his chair and go over the pieces. I find myself giving Kissinger credit for this. On reading his account a second time I see that the man he says went over the pieces was Thọ.
+
+There is a small difficulty here for a book about the making of respectable men. I have spent two days of the negotiations in the company of one man, by which I mean I have read a few pages of his mail. I know how long he sat, which instructions he wanted altered, what difficulty he anticipated with his employer and how neatly he proposed to get round it. I have begun to enjoy watching him work. The other negotiator has had to get into this book by being mentioned in a letter home.
+
+Suppose we give Kissinger every bit of the credit due him for keeping a negotiation alive. What shall we do with his equally precise knowledge of how to kill it? Both services were available to the same employer on the same afternoon. The employer could decline one of them and begin his answer with a compliment.
+
+At the bridge we gave Ivo a second sheet of paper. We could put anything we liked on it. Here I owe the reader an account of how I came by the first one.
+
+*Reporting still to do.* Seek the Vietnamese negotiating record for 7 December, including how Thọ counted the disputed changes. Follow the bombing proposal separately through orders, operations and accounts from people on the ground. These messages establish an option offered and a tactic rejected. They cannot establish which later actions followed from the exchange. Nixon's praise within a working relationship leaves the later decisions of prize committees, editors and clients to be explained on their own evidence.
 
 ### Comparison boundary and open reporting questions
 
