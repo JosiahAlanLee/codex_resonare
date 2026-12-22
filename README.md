@@ -2,7 +2,7 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Provisional bridge revision and Book I drafted, publication reviews pending, version 0.3.0<br>
+**Status:** Provisional bridge revision and Book I under revision, publication reviews pending, version 0.3.1<br>
 **Phase:** Provisional dramatic spine authorized by ADR-019; source, reader, technical, and Latin reviews remain publication requirements
 
 *Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
@@ -43,7 +43,7 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - [The Bridge That Held, revised prologue](books/00_prologus/manuscript/prologus.md), provisional and pending review.
 - [Book I: Of Effectiveness](books/01_de-efficacia/manuscript/reading-edition.md), provisional and pending review.
 
-ADR-019 authorizes drafting, not publication. Source verification, independent readership, technical validation, and competent Latin review remain required before publication. No incomplete review is marked complete.
+ADR-019 authorizes drafting, not publication. A further model editorial revision on 2026-12-22 is recorded in the [objections register](docs/objections/register.md#provisional-manuscript-revision-evidence); it is not independent review. Source verification, independent readership, technical validation, and competent Latin review remain required before publication. No incomplete review is marked complete.
 
 ## Proposal documents
 

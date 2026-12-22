@@ -317,3 +317,12 @@ Pending.
 - S06d and S07f. GPT via Codex inspected selected Arendt serial passages and compared two Dungeon passages on Owl Eyes with the Gutenberg Taylor text. Mistral reported blocked access to Arendt and checked a different Taylor witness. Independent confirmation remains open.
 - O-006 and O-007. The author requested circulation of the two Vell pieces for Mistral's response. Mistral read commits 5882797 and 1dda820 and accepted the revised pieces for circulation as review prompts. Neither model qualifies as an independent reader.
 - O-009. In addition to the existing questions, check the stop cord, pay clock, restart authority, early closure and store keys, recall for the returns count and opening both leaves of the bridge gate. These are questions for qualified reviewers. No technical finding or Latin review is recorded here.
+
+## Provisional manuscript revision evidence
+
+**2026-12-22.** Mistral revised the provisional prologue and Book I starting from head `3df80333f4a842f9d38025884b6816c590ce1a7b`. This is a model editorial record under ADR-019, not independent reading, source verification, technical validation, Latin review, or corroboration.
+
+- O-003 and O-004. The revision names Nessa Ward, gives her a separate request and written objection, and removes an unmarked crossing of the closed gate from the prologue. Mara now refuses the key because it would transfer an operating decision while the council retained closure authority. Nessa wins an earlier hearing and a separate record, but paid relief, stop authority, and pump-watch coverage remain unresolved, and her sister's lost place remains unrepaired. No replacement book sequence is approved.
+- O-009. The manuscripts now also propose refusal of Mara's requested crossing, paid relief, pump-watch coverage, a pedestrian-gate trial, stamped authorization, and a measured six-minute delay. These are fictional details for qualified review, not technical findings.
+- O-005, O-007, and O-008. No listening check, independent reader recruitment or review, and competent Latin review occurred during this revision. The quotation policy remains unchanged.
+- Preservation. The original bridge alternative, its author self-objection, and the two separate Vell review prompts remain unchanged. No new author disposition is inferred. Generated apparatus and binding remain paused.

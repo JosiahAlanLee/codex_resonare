@@ -28,6 +28,10 @@ Ivo looked down at the pages in his hand. "The addendum is not part of the test 
 
 He did not read it. Mara took the pages from his table and read the first entry herself. A crossing refused at the downstream gate. A pump inspection deferred. A shift moved to a woman who had already worked a double watch.
 
+"That is my crossing," Nessa Ward called from the back. "Read the next line."
+
+Ivo looked at the council member beside him. Then he opened the addendum and read Nessa's name, her sister's name, and the hour for which no crossing had been authorized. When he finished, he placed the pages beside the test report rather than beneath it.
+
 A council member called from the steps, "We closed the bridge because an untested arch could kill more people than a delayed pump."
 
 "Yes," Mara said.
@@ -38,11 +42,15 @@ The answer surprised him. She had not come to dispute that an arch could fail. S
 
 "I agree that you had to decide something. I do not agree that the decision was complete."
 
-Elian came down from the steps with a rolled drawing under his arm. He had been awake most of the night. The drawing showed a pedestrian gate beside the eastern arch, a plain clock at the gatehouse, and two key holders whose names would be entered before each opening.
+Nessa folded the child's coat more tightly over her arm. "Your report says no injury to the test crew. My sister lost her place at seven. Both are true."
+
+No one on the steps answered her.
+
+Elian came down with a rolled drawing under his arm. He had been awake most of the night. The drawing showed a pedestrian gate beside the eastern arch, a plain clock at the gatehouse, and two key holders whose names would be entered before each opening.
 
 "A separate crossing for the pump crews," he said. "The clock can record every delay. We can see who waited and for how long."
 
-"Who may open the gate?"
+"Who may open the gate?" Mara asked.
 
 "The named key holders."
 
@@ -50,13 +58,17 @@ Elian came down from the steps with a rolled drawing under his arm. He had been 
 
 "The clock is not an authority. It records."
 
-"Who pays the attendant?"
+"Who pays the attendant?" Nessa asked. "Will she be on the council payroll or the factory's?"
 
 Elian looked at the drawing. "That is an operating question."
 
-"It is the question your drawing will have to answer every day."
+"It is the question your drawing will have to answer every day," Mara said.
 
 He did not defend himself at once. That was one of the things Mara found most difficult about him. He could hear an objection without immediately turning it into an attack.
+
+"I can draw the gate," he said at last. "I cannot draw who ought to open it."
+
+"You drew the lock," Nessa said.
 
 Sera Quill stood beside him with the older plan. The maintenance walkway was still visible beneath her thumb.
 
@@ -72,27 +84,15 @@ Sera's mouth tightened. "Perhaps I want it to confess before I do."
 
 Mara had no answer that would make Sera's shame useful to her. She had her own revisions to account for. She had supported the bridge because it brought medicine and inspectors. She had called the pump crews' adaptation good management when it meant that women from the works could cover her watches.
 
-Ivo opened the addendum at last. He read the refused crossings and the deferred inspections. He read the shift tickets and the hours entered by the woman with the child's coat. When he finished, he placed the pages beside the test report rather than beneath it.
-
 The council argued until the light changed. It agreed to publish both accounts. It agreed to name a crossing officer before the next closure. It did not agree that the first closure had been unjust, and it did not surrender the authority to close the bridge when the engineer advised it.
 
-Mara had won something. The win was real, and it was not enough.
-
-Ivo still called the workers' statements unsworn. Mara objected to the label. He changed it to statements received, then kept the distinction between what the council had proved and what the workers had reported.
-
-"You are protecting your record," she said.
-
-"I am protecting the difference between a record and a verdict."
-
-"Whose verdict?"
-
-He did not answer. He had spent nineteen years learning how to make a decision defensible. He was beginning to see that a defensible decision could still require somebody else to carry what the record left out.
+Mara had won something. The win was real, and it was not enough. Ivo was not asked to read the next report.
 
 Before the next closure, Mara proposed a temporary schedule. Two closure windows each week would be announced in advance. The pump crews could plan around them, and the crossing officer would hear requests at a fixed hour.
 
 It was a better arrangement for Mara's pumps. It was predictable, and predictability made her crew safer. She signed it because she believed a limited agreement was better than another morning of arbitrary refusal.
 
-The factory delegate read the schedule before she signed the attendance book.
+Nessa Ward, now speaking as the factory delegate, read the schedule before the attendance book reached her.
 
 "Your first window ends at six," she said. "My shift ends at six. The childcare handover is at six."
 
@@ -100,38 +100,44 @@ The factory delegate read the schedule before she signed the attendance book.
 
 "At the fixed hour. After my shift has already moved."
 
-Mara looked at the columns she had ruled. She had made a plan for her own pumps and called it a settlement. She had not asked who would cover the hours between the factory gate and the childcare handover.
+Nessa unfolded a second sheet. She had copied the factory's shift changes for the month and the hours her sister could mind the child.
 
-"I will add your hours to the record," she said.
+"Move the hearing to half past five," she said. "My foreman can release me then. He cannot release me at six."
 
-"Will that move the window?"
+Mara looked at the pump roster. "At half past five my crew is changing the intake screens."
 
-"No."
+"Then one of us has to move."
 
-"Then I will sign as objecting."
+"Yes."
 
-Mara did not ask her to sign as consenting. She added the objection beside her own name.
+Nessa waited for Mara to pretend otherwise. Mara did not.
 
-The council adopted Elian's drawing for a trial. The pedestrian gate was narrower than the cart gate, and the clock was easier to read than the old shift board. At the next closure, the white hand moved when the guard turned the key. It measured the delay with great precision.
+"I can move the pump watch," Mara said. "It will cost my crew an hour."
 
-The factory delegate came to the gate with the child's coat over her arm. The crossing officer waited for Ivo's stamped authorization. Elian watched the white hand and said, "Now we can see the cost."
+"Who pays for the hour?"
+
+Mara had no answer.
+
+Nessa did not sign Mara's schedule. She signed her own request for an earlier hearing and asked Ivo to attach it separately. Ivo did. The council accepted the earlier hearing but rejected Mara's plan to move the pump watch without paid relief. It did not say who would cover the watch.
+
+The council adopted Elian's drawing for a trial. It left the attendant's pay and the authority to stop the clock to the crossing officer.
+
+At the next closure, the white hand moved when the guard turned the key. It measured the delay with great precision.
+
+Nessa came to the gate with the child's coat over her arm. The crossing officer waited for Ivo's stamped authorization. Elian watched the white hand and said, "Now we can see the cost."
 
 "We can see the delay," Mara said.
 
-The bridge held while the cart passed. The crowd on the upstream bank cheered again. Mara did not ask them to stop. She had seen what the bridge could carry, and she had used it herself.
+Nessa took the pencil from Ivo's table. On the page where the first crossing had been left blank, she wrote: "My sister lost her place at seven."
 
-She looked at the key holders, the clock, and the two pages in Ivo's hand. One page recorded a successful trial. The other recorded a woman waiting with a child's coat.
+At six minutes past six, the stamped authorization arrived. The guard opened the pedestrian gate. Nessa crossed with the child's coat over her arm.
 
-"Who may stop the clock?" Mara asked.
-
-Elian looked at the key. Ivo looked at the page. The guard looked at the woman with the coat.
-
-No one answered before the next cart came through.
+Behind her, the white hand stopped. No one asked her to withdraw what she had written.
 
 * * *
 
 ## Provisional editorial note
 
-This chapter tests whether functional success can become moral legitimation without turning that pressure into a final authorial verdict. Elian's design is genuinely useful, the council has a defensible safety problem, and Mara benefits from the bridge while also making a compromise that shifts costs to others. None of these facts settles the conflict.
+This chapter tests whether functional success can become moral legitimation without turning that pressure into a final authorial verdict. Elian's design is genuinely useful, the council has a defensible safety problem, and Mara benefits from the bridge while also making a compromise that shifts costs to others. Nessa wins an earlier hearing and a separate place in the record, but paid relief and stop authority remain unresolved, and her sister's lost place remains unrepaired. Her request changes the immediate plan rather than merely illustrating effectiveness; questions of accommodation and consent therefore arise in Book I. This drafting event does not approve a replacement sequence for the later books.
 
-The chapter does not close O-003, O-004, O-005, O-007, O-008, or O-009. Independent and affected readers must be able to reject Mara's compromise, Elian's design, or the chapter's emphasis. The gate, clock, keys, closure schedule, and load test are fictional proposals requiring qualified technical review. No external source is quoted as verified evidence in this draft.
+The chapter does not close O-003, O-004, O-005, O-007, O-008, or O-009. Independent and affected readers must be able to reject Mara's compromise, Elian's design, Nessa's request, or the chapter's emphasis. The gate, clock, keys, closure schedule, paid relief, stamped authorization, and load test are fictional proposals requiring qualified technical review. No external source is quoted as verified evidence in this draft.

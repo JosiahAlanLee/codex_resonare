@@ -13,6 +13,8 @@ Eleven crossed before the water covered the ford.
 
 Mara Venn was the last. She was not fleeing her own house. She had gone below the levee to close the intake before the pump house filled, and now she carried the crew's signed record in her coat. Ivo Pell added her name to the list of the saved because Elian insisted, then added a separate line for the work she had done.
 
+Her house stood above the lower road, close enough that she could hear the first pump from bed. She had taken the job for those rooms and for the pension attached to them. She was good at the work, and she liked the inspector's praise more than she usually admitted.
+
 By the third winter, the council had closed the ford and the old footbridge. The new bridge was the only permitted route between the factory, the upper settlement, and the pumps. Emergency carts could cross it. Workers could reach their shifts before the causeway flooded. Mara supported both closures. She had seen a cart overturn on the ford, and she told the pump crews to use the bridge even when the old road looked shorter.
 
 The bridge also brought her medicine, mail, and the inspector who had twice praised her pump records. She used her pass every day. She did not want the bridge destroyed. That was part of the difficulty.
@@ -49,7 +51,7 @@ Sera said they should open the downstream gate that night.
 
 Sera had no answer that Mara could use.
 
-Mara ordered her own crew out of the pump house. She hated the order because it meant admitting that her warning could endanger the people she meant to protect. Then she went back alone.
+Mara ordered her own crew out of the pump house. She hated the order because it meant admitting that her warning could endanger the people she meant to protect. She asked to go back alone. The council refused, and she did not cross. Her crew brought her the signed pump record before they left.
 
 Elian offered to carry the pump parts himself as soon as the test ended. Mara told him that she believed he would. She also told him that belief was not a plan for the intake.
 
@@ -69,38 +71,48 @@ A woman from the works came in while he was writing. She had her child's coat ov
 
 "If the gate opens at six," she said, "I can get to the works. If it opens at seven, my sister loses her place."
 
+Ivo asked her name. "Nessa Ward," she said. "My sister has the child today. If you write the hour, write hers too."
+
 Ivo's pencil stopped.
 
-Mara did not tell her that the bridge would open at six. Neither Elian nor the council had given her that authority. She wrote down the woman's name and the hour, and asked Ivo to do the same.
+Mara did not tell Nessa that the bridge would open at six. Neither Elian nor the council had given her that authority. She wrote down both names and the hour, and asked Ivo to do the same.
 
-The council would not promise a crossing. It would promise a record. Mara accepted the record because she needed the test to finish and because she believed an untested arch could hurt more people than a closed gate. She also knew that the promise moved the cost onto the woman with the coat, onto her sister, and onto the pump crew she had just sent away.
+The council would not promise a crossing. It would promise a record. Mara accepted the record because she needed the test to finish and because she believed an untested arch could hurt more people than a closed gate. She also knew that the promise moved the cost onto Nessa, onto her sister, and onto the pump crew she had just sent away.
 
-She did not call that consent.
+Nessa signed beneath her own entry. Mara signed as a witness.
 
 At dawn, the calibrated carts came onto the bridge. The guard opened both leaves for them. The arch did not fail. Ivo wrote down the result, and for a moment the sentence seemed large enough to cover the page.
 
-On the downstream side, Mara waited with the pump record. The woman from the works stood behind her with the child's coat. Elian came up the steps with a key in his hand.
+On the downstream side, Mara waited with the pump record. Nessa stood behind her with the child's coat. Elian came up the steps with a key in his hand.
 
 "Then you can open it when I am not here," he said.
 
 Mara looked at the key, then at the shift ticket.
 
-"If I take it," she said, "you will call my crossing your design."
+"If I take it, the council will ask me who crossed."
 
-"I will call it your decision."
+"You will have to say."
 
-"That is not the same thing."
+"And if I refuse the next cart?"
+
+Elian did not answer.
+
+"You are giving me the lock," she said. "You are keeping the order."
 
 She did not take it.
 
 Ivo opened a fresh page. "What shall I write?"
 
-"Write that the bridge held," Mara said. "Write who was waiting."
+"Write that the test passed," Mara said. "Write that no pedestrian crossing was authorized."
 
-The guard opened both leaves for the next cart. The woman with the coat stepped forward. Ivo did not look up.
+The guard opened both leaves for the next cart. Nessa stepped forward, then stopped when he held out his hand.
+
+"Cart crossing," he said.
+
+At seven, Nessa asked Ivo what she should tell her sister. He turned the page around. Both names and the hour were there. The space for the crossing was blank.
 
 * * *
 
 ## Provisional editorial note
 
-This revision attempts to answer the self-objection attached to the alternative draft by giving Mara a choice with costs, preserving Elian's genuine skill without converting him neatly, and making the record contestable. It does not establish that the prose actually permits resistance. Independent and affected readers must test that question under O-003 and O-004. The gate, key, load test, and closure arrangements remain fictional proposals requiring qualified technical review under O-009.
+This revision attempts to answer the self-objection attached to the alternative draft by giving Mara a choice with costs, preserving Elian's genuine skill without converting him neatly, and making the record contestable. Nessa Ward now has a name, a relationship, and an objection that does not depend on Mara speaking for her. Mara refuses the key because it would transfer an operating decision to her while the council retained the authority to close the bridge. These choices do not establish that the prose permits resistance. Independent and affected readers must test that question under O-003 and O-004. The gate, key, load test, refusal of Mara's requested crossing, and closure arrangements remain fictional proposals requiring qualified technical review under O-009.
