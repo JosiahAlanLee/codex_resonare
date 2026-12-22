@@ -123,7 +123,9 @@
     "S20",
     "S21",
     "S22",
-    "S23"
+    "S23",
+    "S24",
+    "S25"
   ],
   "publication_requirements": {
     "source_verification": "pending-publication-gate-only",

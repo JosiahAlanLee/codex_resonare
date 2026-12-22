@@ -48,7 +48,9 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S20 | [Reuters via The Asahi Shimbun, Kissinger obituary](https://www.asahi.com/ajw/articles/15070826) | Later consulting, media and official access, plus criticism and legal constraints | Full article inspected | Inspected secondary reporting |
 | S21 | [Council on Foreign Relations, The Humbling of Henry Kissinger](https://www.cfr.org/articles/humbling-henry-kissinger) | Contrary evidence about his influence and later advice | Full expert-commentary article inspected; not a primary record | Inspected secondary commentary |
 | S22 | [FRUS IX, 145, Nixon to Kissinger, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) | Responsibility for a break, the order of questions, and bombing if no settlement | GPT via Codex inspected the published message on the proposed tactics and the reply reproduced in note 3, 22 December 2026. No original cables inspected | Primary transcription and reproduced reply |
-| S23 | [FRUS IX, 147, Kissinger to Nixon, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d147) | The negotiator's account of the next session | GPT via Codex inspected section 1 and the closing schedule in the published transcription, 22 December 2026. No independent account of the session inspected | Selected primary passages |
+| S23 | [FRUS IX, 147, Kissinger to Nixon, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d147) | The negotiator's account of the next session | GPT via Codex inspected section 1 and the closing schedule in the published transcription, 22 December 2026. For the meeting record and a Vietnamese account see S25 and S24 | Selected primary passages |
+| S24 | [Lưu Văn Lợi and Nguyễn Anh Vũ, *Các cuộc thương lượng Lê Đức Thọ - Kissinger tại Paris*, chapter 10](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) | Thọ's count of the nine changes | GPT via Codex inspected the Vietnamese text of the 7 December passage in the Việt Nam Thư Quán online edition on 22 December 2026. S25 lists Lợi as a delegation member present. The English rendering below is mine | Retrospective participant account. Original Vietnamese minutes and print edition unchecked |
+| S25 | [FRUS XLII, 35, Memorandum of Conversation, Paris, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v42/d35) | The nine changes, five counterproposals and dispute over reciprocity | GPT via Codex inspected the participant list and the exchange on pp. 988 to 996 on 22 December 2026. This is the published American record in English | Selected primary passages. No verbatim Vietnamese record inferred |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -167,7 +169,7 @@ These labels describe evidence handling. They do not rank the truth or moral wor
 
 ### The order of the questions
 
-*Unassigned prose trial for Of Effectiveness and Of Resonance and Consent. The documentary passages below draw on the American correspondence. The reading that follows is my own.*
+*Unassigned prose trial for Of Effectiveness and Of Resonance and Consent. The first reading follows the American correspondence. The second adds a Vietnamese participant account and the American meeting record. The reading that follows is my own.*
 
 **[T] Paris and Washington, 6 and 7 December 1972**
 
@@ -175,7 +177,7 @@ After five hours of talks in Paris, Henry Kissinger sent Richard Nixon a list of
 
 Nixon began his reply by praising Kissinger's skill and dedication. He rejected the proposed way of breaking off the talks. He wanted the withdrawal question asked, wanted the answers on record, and wanted room for another meeting. If the talks broke down, he wanted responsibility for the break to rest visibly with the other side. He nevertheless said that if the meeting ended without a settlement, the United States would begin very heavy bombing in the North, without a dramatic television announcement. [S22](https://history.state.gov/historicaldocuments/frus1969-76v09/d145).
 
-Kissinger told Nixon he would change the order. Give the other side the package first. Save the questions for a rejection. Opening with them, he warned, might bring the session to an immediate standstill. In his report that evening he said Thọ had rejected the American minimum position in every respect. Thọ then reviewed nine substantive concessions that Hanoi had accepted the previous week and withdrawn earlier that week, and he accepted six of them. They had an appointment for three the next afternoon. [S22, note 3](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) and [S23, section 1 and closing lines](https://history.state.gov/historicaldocuments/frus1969-76v09/d147).
+Kissinger told Nixon he would change the order. Give the other side the package first. Save the questions for a rejection. Opening with them, he warned, might bring the session to an immediate standstill. In his report that evening he said Thọ had rejected the American minimum position in every respect. In Kissinger’s telling, Thọ then reviewed nine substantive concessions that Hanoi had accepted the previous week and withdrawn earlier that week, and accepted six of them. They had an appointment for three the next afternoon. [S22, note 3](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) and [S23, section 1 and closing lines](https://history.state.gov/historicaldocuments/frus1969-76v09/d147).
 
 **[I]**
 
@@ -191,7 +193,33 @@ Suppose we give Kissinger every bit of the credit due him for keeping a negotiat
 
 At the bridge we gave Ivo a second sheet of paper. We could put anything we liked on it. Here I owe the reader an account of how I came by the first one.
 
-*Reporting still to do.* Seek the Vietnamese negotiating record for 7 December, including how Thọ counted the nine concessions. Follow the bombing option and Nixon's stated decision separately through orders, operations and accounts from people on the ground. These messages establish options offered, a stalemate tactic rejected, and a bombing course stated for the event of no settlement. They cannot establish which later actions followed from the exchange. Nixon's praise within a working relationship leaves the later decisions of prize committees, editors and clients to be explained on their own evidence.
+* * *
+
+**[I] A second reading**
+
+I went looking for the other man's account of the six concessions.
+
+He had already made them.
+
+I knew that. I had just written it down. I had given the first occasion a subordinate clause and the second one the whole weight of the afternoon.
+
+In the Vietnamese account by Lưu Văn Lợi and Nguyễn Anh Vũ there is a small word I had managed to do without. *Vẫn*. Still.
+
+Thọ was still willing to keep six of the changes as agreed. He wanted to amend two. On the ninth he wanted the language of October back. Lợi was in the room. [S24, the account of 7 December](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) and [S25, attendance and discussion](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+
+Thọ had a count of his own going in the other direction. His side had put forward five proposals. By his reckoning the Americans had met him halfway on one. He was prepared to allow that Kissinger had made an effort. It depended on which two pieces of paper you laid side by side. Compare the American demands of Monday with those of Thursday and there was the effort, plain enough. Now lay Thursday's paper beside the agreement you thought you had in October. [S25, pp. 989 to 994](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+
+I had been sufficiently suspicious of the American record to wonder whether I had credited the wrong man with the afternoon's progress. It had escaped me to ask whether there had been an afternoon's progress.
+
+There is a difference between obtaining a concession and obtaining it again. There is a considerable professional advantage in being permitted to report both occasions.
+
+I should like to know how many times the bridge has saved the same eleven people.
+
+* * *
+
+**Reading note [S, T, I].** S24 attributes “chúng tôi vẫn đồng ý giữ nguyên 6 vấn đề” to Thọ. I translate this as “we still agree to keep six points unchanged.” In S25 Kissinger asks Thọ to enumerate the nine and the six, then restates the six as changes that can stand. The half concession concerns civilian personnel associated with military activities. Thọ's arithmetic is his argument about fairness. Neither account settles whether restoring an earlier position was itself a diplomatic achievement. The observation about professional advantage is the narrator's inference.
+
+*Reporting still to do.* Seek the Vietnamese delegation's contemporaneous minutes or report to Hanoi for 7 December and check the retrospective account against them. Follow the bombing option and Nixon's stated decision separately through orders, operations and accounts from people on the ground. These messages establish options offered, a stalemate tactic rejected, and a bombing course stated for the event of no settlement. They cannot establish which later actions followed from the exchange. Nixon's praise within a working relationship leaves the later decisions of prize committees, editors and clients to be explained on their own evidence.
 
 ### Comparison boundary and open reporting questions
 
