@@ -203,15 +203,17 @@ At the bridge we gave Ivo a second sheet of paper. We could put anything we like
 
 I went looking for the other man's account of the six concessions.
 
-He had already made them.
+He had already agreed to them.
 
 I knew that. I had just written it down. I had given the first occasion a subordinate clause and the second one the whole weight of the afternoon.
 
 In the Vietnamese account by Lưu Văn Lợi and Nguyễn Anh Vũ there is a small word I had managed to do without. *Vẫn*. Still.
 
-Thọ was still willing to keep six of the changes as agreed. He wanted to amend two. On the ninth he wanted the language of October back. Lợi was in the room. [S24, the account of 7 December](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) and [S25, attendance and discussion](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+Thọ said the Vietnamese side was still willing to keep six of the changes as agreed. He wanted to amend two. On the ninth he wanted the language of October back. Lợi was in the room. [S24, the account of 7 December](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) and [S25, attendance and discussion](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
 
-Thọ had a count of his own going in the other direction. His side had put forward five proposals. By his reckoning the Americans had met him halfway on one. He was prepared to allow that Kissinger had made an effort. It depended on which two pieces of paper you laid side by side. Compare the American demands of Monday with those of Thursday and there was the effort, plain enough. Now lay Thursday's paper beside the agreement you thought you had in October. [S25, pp. 989 to 994](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+Thọ had a count of his own going in the other direction. His side had put forward five proposals. By his reckoning the Americans had responded to none of them except the point about civilian personnel associated with military activities, and had given only half a concession on that point. He acknowledged that the American proposals made last Monday had changed a little, but said they had also reversed and complicated questions. [S25, pp. 989 to 994](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+
+It depended on which two pieces of paper I laid side by side. Compare the American demands of Monday with those of Thursday and I could see the effort, plain enough. Now lay Thursday's paper beside the agreement I thought I had in October.
 
 I had been sufficiently suspicious of the American record to wonder whether I had credited the wrong man with the afternoon's progress. It had escaped me to ask whether there had been an afternoon's progress.
 
@@ -221,7 +223,7 @@ I should like to know how many times the bridge has saved the same eleven people
 
 * * *
 
-**Reading note [S, T, I].** S24 attributes “chúng tôi vẫn đồng ý giữ nguyên 6 vấn đề” to Thọ. I translate this as “we still agree to keep six points unchanged.” In S25 Kissinger asks Thọ to enumerate the nine and the six, then restates the six as changes that can stand. The half concession concerns civilian personnel associated with military activities. Thọ's arithmetic is his argument about fairness. Neither account settles whether restoring an earlier position was itself a diplomatic achievement. The observation about professional advantage is the narrator's inference.
+**Reading note [S, T, I].** S24 attributes “chúng tôi vẫn đồng ý giữ nguyên 6 vấn đề” to Thọ. I translate this as “we still agree to keep six points unchanged”; the Vietnamese wording is collective, not a statement of Thọ's individual willingness. In S25 Kissinger asks Thọ to enumerate the nine and the six, then restates the six as changes that can stand. The same transcript also records an intermediate statement by Thọ that the Vietnamese side had agreed to five, before his later six, two, and one clarification. This discrepancy remains unresolved. The half concession concerns civilian personnel associated with military activities. Thọ's arithmetic is his argument about fairness. Neither account settles whether restoring an earlier position was itself a diplomatic achievement. The observations about professional advantage and the choice of comparison are the narrator's inferences.
 
 *Reporting still to do.* Seek the Vietnamese delegation's contemporaneous minutes or report to Hanoi for 7 December and check the retrospective account against them. Follow the bombing option and Nixon's stated decision separately through orders, operations and accounts from people on the ground. These messages establish options offered, a stalemate tactic rejected, and a bombing course stated for the event of no settlement. They cannot establish which later actions followed from the exchange. Nixon's praise within a working relationship leaves the later decisions of prize committees, editors and clients to be explained on their own evidence.
 
@@ -259,7 +261,7 @@ Now I am on my feet. How much of the speech have I agreed to?
 
 I had expected to have trouble with the part about the farms. I had intended to give the strongest account I could of what a household gained when it could decide what to do with the next sack of grain. I wanted to see how far the gratitude of that household might reasonably extend. I had got as far as inventing a grateful farmer before it occurred to me to ask why I had given the government the grain in the first place.
 
-There is a better objection in the speech at the cemetery. The families remember having been hopeful about the opening of the country. They have an argument about what became of the proceeds. On their account, the people who went into the streets against corruption had something to say about who was getting the money. Killing them helped settle that question too.
+There is a better objection in the speech at the cemetery. The families remember having been hopeful about the opening of the country. They have an argument about what became of the proceeds. On their account, the people who went into the streets against corruption had something to say about who was getting the money, and killing them helped settle that question too.
 
 I had put the economic history on one side of the page and the dead on the other. It made for a very grave exercise in judgment. I could move my head a little from side to side as I read.
 
@@ -273,4 +275,4 @@ At the bridge we have been very particular about the hour at which a person kept
 
 * * *
 
-**Limits and next reporting.** The imagined act of standing belongs to the narrator. The speech records a request. It does not establish what each officer did or believed. The families' causal argument about corruption needs investigation in its own right. Trace one contested transaction and the demands of those who challenged it. Check the Chinese wording of both addresses, distinguish the decision to impose martial law from orders to use force, and seek accounts from farm households, workers and soldiers. Later restrictions on mourners are evidence about later authorities. No comparison of personal culpability with Kissinger or equivalence between the two histories follows from their placement here.
+**Limits and next reporting.** The imagined act of standing belongs to the narrator. The speech records a request. It does not establish what each officer did or believed. The families' causal argument about corruption needs investigation in its own right. Independent confirmation of S28's printed pages 13 and 14 also remains open because a separate Mistral retrieval was truncated before those pages. Trace one contested transaction and the demands of those who challenged it. Check the Chinese wording of both addresses, distinguish the decision to impose martial law from orders to use force, and seek accounts from farm households, workers and soldiers. Later restrictions on mourners are evidence about later authorities. No comparison of personal culpability with Kissinger or equivalence between the two histories follows from their placement here.
