@@ -13,7 +13,7 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 
 | ID | Source | Intended use | Encounter and limit | Status |
 |---|---|---|---|---|
-| S01 | [MD MEETS: Peter Thiel episode](https://shows.acast.com/md-meets/episodes/peter-thiel-the-ai-crisis-europes-decline-the-battle-for-ame) | Date, context, official recording location | Official page inspected; audio not heard | Open for audio transcription |
+| S01 | [MD MEETS: Peter Thiel episode](https://shows.acast.com/md-meets/episodes/peter-thiel-the-ai-crisis-europes-decline-the-battle-for-ame) | Date, context, official recording location | Official page and podcast audio retrieved. See timed notes below | Machine transcription, wording unchecked |
 | S01b | [IBTimes UK report](https://www.ibtimes.co.uk/peter-thiel-evil-kind-good-competent-comments-1823154) | Secondary transcription of the competence argument and clarification | Full report inspected; not the recording | Secondary only |
 | S01c | [Snopes fact-check](https://www.snopes.com/fact-check/peter-thiel-evil-bad-quote/) | Independent attribution context | Search preview inspected; direct page blocked | Limited access |
 | S01d | [Official YouTube recording](https://www.youtube.com/watch?v=B7yl7fEHeKM) | Locate the recording, chapters, and transcript control | Official page inspected, including publication date and chapter list. Audio not heard and transcript text not retrieved | Open for audio and transcript inspection |
@@ -31,32 +31,47 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S07c | [Goethe, Faust, Prologue in Heaven](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Prologue_in_heaven) | Aspiration, error, and the wager | Full scene inspected in Bayard Taylor's translation | Accessed translation; German nuance not independently examined |
 | S07d | [Goethe, Faust Part II, Act V scene V](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/V), [scene VI](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI), and [scene VII](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII) | Care, blindness, coerced labor, freedom, aspiration, grace, and intercession | All three complete scenes inspected in Bayard Taylor's translation | Accessed translation; selected scenes only |
 | S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. The page does not identify the translator, so wording must be collated before quotation | Accessed primary text; translation attribution limited |
+| S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Primary passages inspected |
+| S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | Selected translation passages collated |
 
-## 3. Remaining inspections and reviews
+## 3. Inspections on 2026-12-21 and remaining reviews
 
-### Priority 1: Thiel audio and transcript
+### Thiel interview · S01 [C]
 
-- The official recording has been located, but the relevant passage has not been heard or transcribed from it.
-- Record the exact timestamp, speaker, wording, and immediate context. Secondary reporting places the competence passage near 13:40, but that timestamp is not yet verified against the recording.
-- Preserve the host's question, the Ferrari and Trabant example, the Faust comparison, and the clarification that good is better than evil.
-- Do not infer Thiel's emotions or general character from the passage. Do not promote the official page's transcript control into evidence that the transcript was read.
+The [MD MEETS feed](https://feeds.acast.com/public/shows/md-meets) supplied the [Acast recording](https://sphinx.acast.com/p/open/s/68d932ff2552b72c20bac667/e/6ab561094aee750ac7f5e33a/media.mp3). I checked a local faster-whisper small.en transcription of 09:00–22:30. These are approximate cues and paraphrases. Speaker changes are inferred from the exchange. The file runs 1:05:29.5, SHA-256 `4bad5dc3b37f0f050ea2c6cd9ef953b65142733dc547bedd78071e0e1c411a87`. Other deliveries may shift the clock.
 
-### Priority 2: Arendt
+- 13:12–13:49 — The interviewer asks whether AI is neutral. A knife can prepare dinner or kill someone. Where does responsibility lie?
+- 13:49–14:18 — Thiel distinguishes moral evil from poor performance. He compares a fuel-hungry Ferrari with a poorly performing East German car. The machine rendering of the latter name is uncertain. Check the Trabant reference by ear.
+- 14:18–14:38 — Thiel moves from the distinction to a suggestion that even an evil actor deserves some credit for getting something done.
+- 14:38–15:15 — In his reading of Marlowe and Goethe, the first Faust practices sham science and is damned. The second acquires knowledge by dubious means and is redeemed.
+- 15:15–15:54 — Thiel explicitly prefers good to evil, then Goethe to Marlowe. He wants more attention paid to incompetence. The interviewer turns the distinction back on him.
 
-- Inspect the later primary passages relevant to thoughtlessness, bureaucracy, and responsibility in an identified edition. The authorized sample and publisher guide do not contain the required surrounding passages.
-- Record the edition and translation and collate any quotation against that copy.
-- Do not reduce the book to a slogan or use Eichmann as a direct equivalent for a fictional clerk.
+**O-005 remains open for quotation.** Listen through the question and qualification, verify the speakers and transcribe any proposed wording against that audio. The machine pass supplies locations only. S01b retains its secondary status.
 
-### Priority 3: Translation collation and wider context
+### Arendt · S06d [T]
 
-- Collate the Faust Part I Dungeon wording against an identified translation before quotation.
+- I, the discussion of boasting and police interviews. Arendt links repeated formulas to an inability to imagine another person's standpoint. Intelligence alone would miss the difficulty she describes.
+- II, the rules governing language and the later discussion of changing jobs. Read the official euphemisms alongside Eichmann's admission that others found ways to transfer.
+- V, the execution and the closing address. Arendt hears funeral formulas even at the gallows. In her proposed judgment she sets motives aside to ask what policy the defendant helped carry out. The closing address is Arendt's own reconstruction of what the judges might have said.
+
+These passages support discussion of responsibility in the serial. Check the revised edition separately for any claim about its postscript or exact wording. Avoid direct equivalence between Eichmann and a fictional clerk.
+
+### Dungeon · S07e and S07f [TR]
+
+The words agree across the two English witnesses from Faust's offer to carry Margaret through her refusal of force, and again from his promise of life through the last call from inside. Apostrophe style and layout vary. Margaret appeals to God. Mephistopheles pronounces judgment, the voice above announces salvation, and Faust leaves with Mephistopheles. Keep those speakers distinct when discussing whose rescue counts.
+
+This comparison covers only those stretches. The translator credit belongs to S07f. German nuance remains unchecked.
+
+### Wider context
+
 - Read additional Faust context if a manuscript claim would depend on more than the inspected scenes.
 - Keep *Gorgias* 475a-479e beside 483a-486e so that neither Socrates nor Callicles becomes the automatic authorial winner.
 - Record translation choices that affect passion, pleasure, good, and effectiveness.
 
-### Priority 4: Independent literary and technical review
+### Independent literary, language and technical review
 
 - Ask independent readers to describe what each character wants and where each argument succeeds before asking for a concept evaluation.
+- Keep English working titles until a Latin reader checks the title and proposed part titles together (O-008).
 - Obtain acoustic review for the bell's masking claim and engineering or emergency-coordination review for the bridge's load test, closures, and bypass.
 - Record reviewer independence, relevant experience, and conflicts. Model agreement is not independent corroboration.
 
