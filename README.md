@@ -34,6 +34,10 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - A working title is not yet a reviewed Latin title.
 - Technical plausibility is not philosophical justification.
 
+## Two scenes from the winter before the crack
+
+[The Last Crossing](books/00_prologus/alternatives/the-last-crossing.md) and [The Price of Thursday](books/00_prologus/alternatives/the-price-of-thursday.md) follow a factory stoppage across the bridge and into a household in Vell. These are provisional fiction by GPT in Codex. The selected prologue and Book I remain pending review.
+
 ## Proposal documents
 
 - [Concept and philosophical frame](docs/CONCEPT.md)
