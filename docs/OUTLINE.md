@@ -33,6 +33,23 @@ Entries appear in a suggested reading order, not a binding sequence. Status valu
 
 Add new ideas here without assigning a book number or requesting approval. Useful fields are a working title, status, dramatic question, possible connections, and uncertainties. Entries may remain unassigned, be moved into the working entries, combined, or removed.
 
+### Author-approved research voices, unassigned
+
+The author approved these ten voices for inclusion on 2026-12-22. They may inform the parables, the non-fiction, or both. Every entry remains an unassigned `idea`: inclusion does not vet a claim, assign a part, approve a quotation, or make a real person a fictional speaker. Primary-text inspection must be recorded before manuscript quotation under ADR-004 and ADR-007.
+
+- **Albert O. Hirschman, *Exit, Voice, and Loyalty***. Possible connection: distinguish exit, voice, and loyalty when crossing, objection, and remaining become costly.
+- **Susan Sontag, *Regarding the Pain of Others***. Possible connection: ask whether beauty, distance, or spectatorship makes suffering easier to consume, including within this book.
+- **James C. Scott, *Domination and the Arts of Resistance***. Possible connection: distinguish public compliance from hidden refusal through foot-dragging, avoidance, sarcasm, and other disguised responses.
+- **René Girard, *Violence and the Sacred***. Possible connection: test whether imitation, rivalry, and scapegoating can recruit participation or purchase temporary unity without consent.
+- **John Milton, *Paradise Lost***. Possible connection: examine craft, pride, and necessity as alibis for competent harm without denying genuine skill or early good.
+- **Dario Amodei, candidate essays including *Machines of Loving Grace* and *The Adolescence of Technology***. Possible connection: test benevolent urgency, asymmetric stewardship, and why legibility is not consent.
+- **Andrea Dworkin, *Scapegoat***. Possible connection: examine survival urgency, sovereign counter-force, and reproduced scapegoats without making the downstream settlement automatically pure; any historical comparison needs explicit disanalogies.
+- **Vladimir Nabokov, *Lolita* and *Pale Fire***. Possible connection: examine aesthetic framing, unreliable commentary, and reader complicity without treating pleasure as innocence.
+- **Umberto Eco, *Ur-Fascism*, *The Name of the Rose*, and *Foucault's Pendulum***. Possible connection: examine authoritarian resonance without a coherent philosophy, laughter as disruption, and interpretive patterns that escape their author's irony.
+- **Yukio Mishima, candidate texts including *Sun and Steel*, *The Temple of the Golden Pavilion*, and the Ichigaya *Geki* manifesto**. Possible connection: distinguish words from action and immediate refusal from delayed resonance; verified texts, translations, and disanalogies remain necessary.
+
 ## Revision notes
 
 Revision notes are optional. No note or ADR is required for routine outline edits. Add a dated note only when it helps future reading.
+
+- **2026-12-22:** The author approved adding Hirschman, Sontag, Scott, Girard, Milton, Amodei, Dworkin, Nabokov, Eco, and Mishima to the research bench. They remain unassigned and their claims remain unvetted. This routine outline edit changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
