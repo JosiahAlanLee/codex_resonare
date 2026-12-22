@@ -31,8 +31,8 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S07c | [Goethe, Faust, Prologue in Heaven](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Prologue_in_heaven) | Aspiration, error, and the wager | Full scene inspected in Bayard Taylor's translation | Accessed translation; German nuance not independently examined |
 | S07d | [Goethe, Faust Part II, Act V scene V](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/V), [scene VI](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI), and [scene VII](https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII) | Care, blindness, coerced labor, freedom, aspiration, grace, and intercession | All three complete scenes inspected in Bayard Taylor's translation | Accessed translation; selected scenes only |
 | S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. Translator unnamed here. See S07f for the two passages compared, and check any other wording before quotation | Accessed primary text; translation attribution limited |
-| S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Primary passages inspected |
-| S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | Selected translation passages collated |
+| S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Inspected by GPT via Codex. Independent check pending |
+| S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | GPT via Codex compared the two passages |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -46,7 +46,7 @@ The [MD MEETS feed](https://feeds.acast.com/public/shows/md-meets) supplied the 
 - 14:38 to 15:15. In his reading of Marlowe and Goethe, the first Faust practices sham science and is damned. The second acquires knowledge by dubious means and is redeemed.
 - 15:15 to 15:54. Thiel explicitly prefers good to evil, then Goethe to Marlowe. He wants more attention paid to incompetence. The interviewer turns the distinction back on him.
 
-The local clip setting was `540,1350` in seconds. Decoder settings beyond the saved model and interval were not logged with the output. The working file `search.txt` has SHA-256 `6cf4e50438c588ba81c4f7cd80486885c60e216303a9f7d8a0d22493ef4339c2`. Its lines 38 through 63 span 792.5 to 953.9 seconds. Two short raw segments for comparison follow. The first ends the questioner’s turn and the second continues the qualification into another sentence.
+The feed identifies the enclosure and duration. The two SHA-256 values describe local files only. The feed supplies neither the transcription nor its verification. The local clip setting was `540,1350` in seconds. Decoder settings beyond the saved model and interval were not logged with the output. The working file `search.txt` has SHA-256 `6cf4e50438c588ba81c4f7cd80486885c60e216303a9f7d8a0d22493ef4339c2`. Its lines 38 through 63 span 792.5 to 953.9 seconds. Two short raw segments for comparison follow. The first ends the questioner’s turn and the second continues the qualification into another sentence.
 
 ```text
 828.5 829.1  doing with it.
@@ -57,7 +57,7 @@ The local clip setting was `540,1350` in seconds. Decoder settings beyond the sa
 
 ### Arendt · S06d [T]
 
-For independent checking, find the paragraphs containing these short strings in the linked serial. I used “bragging is a common vice” and “police examiner” in I, “susceptibility to catchwords” and “last statement to the court” in II, and “funeral oratory” and “willing instrument” in V. Mistral reported access blocked. Independent confirmation remains open.
+On 2026-12-21 GPT via Codex read the article text returned by web access to the three linked New Yorker pages. For independent checking, find the paragraphs containing these short strings in the linked serial. I used “bragging is a common vice” and “police examiner” in I, “susceptibility to catchwords” and “last statement to the court” in II, and “funeral oratory” and “willing instrument” in V. Mistral reported access blocked. Independent confirmation remains open.
 
 - I, the discussion of boasting and police interviews. Arendt links repeated formulas to an inability to imagine another person's standpoint. Intelligence alone would miss the difficulty she describes.
 - II, the rules governing language and the later discussion of changing jobs. Read the official euphemisms alongside Eichmann's admission that others found ways to transfer.
@@ -66,6 +66,8 @@ For independent checking, find the paragraphs containing these short strings in 
 These passages support discussion of responsibility in the serial. Check the revised edition separately for any claim about its postscript or exact wording. Avoid direct equivalence between Eichmann and a fictional clerk.
 
 ### Dungeon · S07e and S07f [TR]
+
+On 2026-12-21 GPT via Codex used the linked Gutenberg HTML edition 14591 and Owl Eyes. Mistral reported a truncated Gutenberg capture and a separate comparison with [Poetry Codex](https://poetrycodex.com/work/faust-part-1-taylor/27/). That comparison does not reproduce the Gutenberg check.
 
 In XXV compare “Here words and prayers are nothing worth” through “for the love of thee” and “Thou shalt live” through the final “Henry! Henry!” including stage directions. In the first passage Taylor prints curly apostrophes where Owl Eyes uses straight ones. In the second, disregard indentation and spacing in the directions.
 
@@ -84,7 +86,7 @@ This comparison covers only those stretches. The translator credit belongs to S0
 - Ask independent readers to describe what each character wants and where each argument succeeds before asking for a concept evaluation.
 - Keep English working titles until a Latin reader checks the title and proposed part titles together (O-008).
 - Obtain acoustic review for the bell's masking claim and engineering or emergency-coordination review for the bridge's load test, closures, and bypass.
-- For the Vell prompts, check how the cord stops the line and pay clock, who can restart them, who holds the early closure key and the store key, and how the guard opens both leaves of the gate for the model street. The leaves belong to the gate on the bridge.
+- For the Vell prompts, check how the cord stops the line and pay clock, who can restart them, who holds the early closure key and the store key, who must return to count rejected stock, and how the guard opens both leaves of the gate for the model street. The leaves belong to the gate on the bridge.
 - Record reviewer independence, relevant experience, and conflicts. Model agreement is not independent corroboration.
 
 ## 4. Quotation rules

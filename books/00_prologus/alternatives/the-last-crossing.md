@@ -108,7 +108,11 @@ She let her get as far as the corner.
 
 Then she pulled.
 
-It took the foreman a quarter of an hour to find the fault. He found the trayful of buttons in the waste five minutes later. The store had to account for every gross. He sent a boy up the hill to the house of the woman with the key. She had got as far as her own door. By half past six she was on her way back.
+It took the foreman a quarter of an hour to find the fault. He found the trayful of buttons in the waste five minutes later. He dipped a hand into the bin and brought up a dozen sound ones.
+
+"Who's got the key to the returns book?"
+
+Nell told him. He sent a boy up the hill to her sister's house. She had got as far as her own door. By half past six she was on her way back.
 
 At twenty to seven the belt went round again. For seven minutes the woman next to Nell worked in her good black coat. She had put it on at six over a clean apron.
 
@@ -142,7 +146,15 @@ Mara eased the child over onto Nell's knees. She had pins and needles in both fe
 
 "Why didn't you?"
 
-"If I'd pulled when I found the first one she'd have had to stay. She was going to fetch the little one from you."
+"If I'd pulled when I found the first one she'd have had to stay and issue the parts."
+
+"You let her get away first."
+
+"Yes."
+
+"Then why throw the good ones in?"
+
+"I thought he'd take my word for the count," Nell said. "He always has."
 
 "I could have kept the little one till you came off watch."
 

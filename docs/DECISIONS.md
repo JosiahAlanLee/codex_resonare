@@ -145,3 +145,9 @@
 **Decision:** Accept O-009. Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to the existing objections register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
 **Consequences:** No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. All nine author dispositions are complete. Required independent reader, Latin, technical, and source reviews still block the revised prologue, Book I, binding, and generated apparatus.  
 **Revisit when:** Dated qualified technical review has been appended and its recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## 2026-12-21 | PR 3 scope and evidence addendum to ADR-014 through ADR-018
+
+The author requested a pull request circulating *The Last Crossing* and *The Price of Thursday* for Mistral to read. This limited authorization covers the two review prompts and corrections arising from review. The selected bridge draft, Book I and architecture remain paused under O-006. No new author disposition is inferred.
+
+The [evidence addendum](objections/register.md#pr-3-evidence) records the timed machine pass under O-005, the S06d and S07f inspections and the additional O-009 questions. Direct quotation still requires a listening check. Independent reader, language and technical reviews remain outstanding.

@@ -308,3 +308,12 @@ Pending.
 **Reason:** The bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass are specific technical claims that have not received qualified independent review. Functional elegance cannot establish technical plausibility, and technical review cannot settle the philosophical or authorial questions by itself.  
 **Resulting action:** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to this existing register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. O-006 permits no new review apparatus meanwhile.  
 **Remaining gate:** No author dispositions remain open. Required independent reader, Latin, technical, and source reviews remain incomplete. This disposition does not itself complete technical review or waive the Book I, binding, or generated-apparatus gates.
+
+## PR 3 evidence
+
+**2026-12-21.** This supplements the original entries. See the [source register](../SOURCES.md) and [PR 3 discussion](https://github.com/JosiahAlanLee/codex_resonare/pull/3).
+
+- O-005. GPT via Codex located the exchange in a timed machine transcription of the Acast copy. The local checksums identify working files. No listening check has occurred. Direct quotation remains blocked.
+- S06d and S07f. GPT via Codex inspected selected Arendt serial passages and compared two Dungeon passages on Owl Eyes with the Gutenberg Taylor text. Mistral reported blocked access to Arendt and checked a different Taylor witness. Independent confirmation remains open.
+- O-006 and O-007. The author requested circulation of the two Vell pieces for Mistral's response. Mistral read commits 5882797 and 1dda820 and accepted the revised pieces for circulation as review prompts. Neither model qualifies as an independent reader.
+- O-009. In addition to the existing questions, check the stop cord, pay clock, restart authority, early closure and store keys, recall for the returns count and opening both leaves of the bridge gate. These are questions for qualified reviewers. No technical finding or Latin review is recorded here.
