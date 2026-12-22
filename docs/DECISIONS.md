@@ -65,3 +65,83 @@
 **Decision:** Create one minimal README commit on `main`, then place all substantive proposal work on `feature/concept-architecture` and open a draft pull request.  
 **Consequences:** `main` contains only repository identity and status before review. No manuscript or architecture is merged without the pull-request process.  
 **Revisit when:** The repository has an established base branch and review history.
+
+## ADR-009: Alternative anchors remain distinct until author selection
+
+**Status:** Superseded by ADR-010 on 2026-12-21  
+**Context:** The bell candidate repeats acoustic material already present in the earlier codices and in *Omelas*. The bridge candidate gives response a non-acoustic material form and gives Mara greater independent agency.  
+**Decision:** Preserve two complete short alternatives without combining them. The phase 1 comparison recommends *The Bridge That Held* for the next plain-reading revision, but neither candidate becomes canonical until the author selects one and records reasoned objection dispositions.  
+**Consequences at the comparison stage:** The manifest named the anchor as pending. Character roles, the five-book sequence, and technical review requirements remained candidate-dependent. No Book I or generated apparatus could treat the recommendation as approval.  
+**Revisit when:** The author selects the bell, selects the bridge, or commissions another alternative.
+
+## ADR-010: Bridge selected and O-001 accepted with revision
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** The phase 1 comparison recommended *The Bridge That Held* because it is more distinct from the earlier codices, gives response a material non-acoustic form, and gives Mara greater independent agency. The author selected the bridge and then accepted O-001 with bridge revision.  
+**Decision:** *The Bridge That Held* is the selected narrative anchor. *The Bell That Worked* remains an unselected alternative. O-001 is accepted on the strength of the completed comparison and the author's selection, with the bridge revision required to preserve its distinctive dramatic work.  
+**Consequences at the O-001 decision:** The manifest named the bridge while its revision remained planned. The original bell-centered sequence was not approved. O-002 through O-009 remained open, and Book I and generated apparatus remained gated.  
+**Revisit when:** Plain reading or technical review shows that the bridge revision does not preserve its distinctive conflict, or the author explicitly changes the anchor.
+
+## ADR-011: Passion is one axis, not a necessary condition for harm
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-002 warns that competent passionate evil may exclude bureaucratic, ordinary, thoughtless, or unpassionate participation. Arendt inspection remains partial, with an authorized introduction and opening chapter plus a secondary publisher guide.  
+**Decision:** Accept O-002. Passion is one axis of attention, craft, devotion, and commitment, not a necessary condition for harm. Bureaucratic routine, accommodation, and benefit remain possible forms of responsibility.  
+**Consequences at the O-002 decision:** The bridge revision was required not to make intensity a prerequisite for culpability or participation. Later primary Arendt passages remained required before Book III could be fixed. O-003 through O-009 remained open, and Book I and generated apparatus remained gated.  
+**Revisit when:** The required Arendt primary reading or independent philosophical review materially challenges this framework.
+
+## ADR-012: Add an explicit self-objection to the book's beauty
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-003 warns that resonance may aestheticize harm and turn affected people into instruments in someone else's score. The selected bridge draft rewards admiration for redundancy, technical care, and the old drawing.  
+**Decision:** Accept O-003 and add a labeled non-canonical author self-objection to the bridge draft. The note challenges tragic elegance, Mara's instrumentalization, and any reading of the final drawing as an authorial reward.  
+**Consequences:** The revision must dramatize resistance rather than rely on the appended note. Mara needs a life beyond Elian's education, and readers must be able to refuse the bridge without punishment. Independent and affected-reader review remains required. O-004 through O-009 remain open.  
+**Revisit when:** Independent readers show that the prose still rewards coercion or denies Mara independent judgment.
+
+## ADR-013: Preserve open conflict against predetermined conclusions
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-004 warns that the five-book sequence may reproduce *Speculorum*'s pattern in which characters illustrate a predetermined conclusion. The current drafts contain local disagreements, but those scenes do not establish that the sequence preserves open conflict.  
+**Decision:** Accept O-004. The sequence remains provisional. Characters must be able to win local arguments, change the proposed sequence, and preserve at least one dramatic or philosophical objection that the author cannot answer neatly.  
+**Consequences:** The bridge revision and independent plain reading must test whether conflict can alter the book rather than merely decorate its conclusion. No character may exist solely to deliver the author's thesis. O-005 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** Independent plain reading shows that characters exist only to illustrate the conclusion, or the author explicitly approves a replacement sequence after its conflict has been tested.
+
+## ADR-014: Official Thiel transcription precedes direct quotation
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-005 warns that exact Thiel wording rests on secondary reporting. The official recording was located, but its audio and transcript text were not inspected.  
+**Decision:** Accept O-005. No direct manuscript quotation from the Thiel interview is permitted until the official recording has been transcribed with timestamps and immediate context and the inspection has been recorded in the source register. Secondary reporting may remain in the proposal only with an explicit secondary-transcription label.  
+**Consequences:** Neither current prologue quotes Thiel, and the concept's reported wording remains secondary. The required transcription has not yet been performed. O-006 through O-009 remain open, and Book I and generated apparatus remain gated.  
+**Revisit when:** The official recording has been transcribed and checked in context, or the author explicitly changes the quotation policy after source review.
+
+## ADR-015: Architecture is timeboxed at the author gate
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-006 warns that the concept and architecture proposal can become apparatus that substitutes for writing the book. The required two prologues, comparison, and available priority source inspections have been completed.  
+**Decision:** Accept O-006 and stop new architecture at the current author gate. Existing records may receive dated disposition addenda, but no new architectural or generated artifacts may be started. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.  
+**Consequences:** Further work on the remaining objections is limited to recording dispositions and aligning current status, not expanding the apparatus. Book I, response scores, plates, canons, ciphers, and binding code remain paused. O-007 through O-009 remain open.  
+**Revisit when:** The author explicitly changes the scope, or the completed dramatic spine and required reviews identify a specific architectural need that the author approves.
+
+## ADR-016: Recruit and record independent and affected readers
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-007 warns that no independent or affected reader has reviewed the proposal or either draft. Agreement within the author-and-model loop cannot establish literary success, ethical treatment, or technical plausibility.  
+**Decision:** Accept O-007. Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. When recruitment and review occur, append dated evidence to the existing objections register recording each reader's independence, relevant experience, conflicts, and responses. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No recruitment or review has yet occurred under this disposition. Model agreement is not corroboration. O-008 and O-009 remain open, and Book I and generated apparatus remain paused.  
+**Revisit when:** Dated recruitment and review evidence has been appended, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## ADR-017: Review Latin titles before binding
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** O-008 warns that the proposed Latin part titles have not received competent language review. *Resonare* is used as a verb, while some part titles use noun or ablative forms whose relation to the title needs checking.  
+**Decision:** Accept O-008. Obtain competent Latin review before using the titles in a bound manuscript and keep English working titles meanwhile. When review occurs, append dated evidence to the existing objections register recording the reviewer's independence, relevant Latin expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No Latin review or reviewer recruitment has occurred under this disposition, and no titles are changed by this record. O-009 is the only remaining author disposition. Book I and generated apparatus remain paused under the existing gates.  
+**Revisit when:** Dated competent Latin review has been appended and its title recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.
+
+## ADR-018: Obtain qualified independent technical review
+
+**Status:** Accepted by the author on 2026-12-22  
+**Context:** O-009 identifies unreviewed technical claims in the bell's masking of three pump signals and the bridge's crack, load test, closure rules, and removed bypass. Functional elegance cannot establish plausibility, and technical review cannot settle philosophical or authorial questions by itself.  
+**Decision:** Accept O-009. Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed. When review occurs, append dated evidence to the existing objections register recording each reviewer's independence, relevant expertise, conflicts, and recommendations. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No technical review or reviewer recruitment has occurred under this disposition, and no technical details are changed or validated by this record. All nine author dispositions are complete. Required independent reader, Latin, technical, and source reviews still block the revised prologue, Book I, binding, and generated apparatus.  
+**Revisit when:** Dated qualified technical review has been appended and its recommendations have received author dispositions, or the author explicitly changes the review policy after relevant conflicts are disclosed.

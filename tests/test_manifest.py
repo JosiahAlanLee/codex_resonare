@@ -49,12 +49,39 @@ class ManifestTests(unittest.TestCase):
             "docs/ARCHITECTURE.md",
             "docs/SOURCES.md",
             "docs/DECISIONS.md",
+            "docs/ANCHOR-COMPARISON.md",
             "docs/objections/register.md",
         ):
             with self.subTest(document=relative):
                 self.assertTrue((ROOT / relative).is_file())
 
-    def test_objection_ids_are_unique_and_open(self):
+    def test_anchor_selection_and_candidates_are_recorded(self):
+        self.assertEqual(self.manifest["narrative_anchor"], "The Bridge That Held")
+        selection = self.manifest["anchor_selection"]
+        self.assertEqual(selection["status"], "selected-by-author")
+        self.assertEqual(selection["revision_status"], "planned")
+        candidates = self.manifest["narrative_anchor_candidates"]
+        self.assertEqual(len(candidates), 2)
+        for candidate in candidates:
+            with self.subTest(candidate=candidate["title"]):
+                self.assertTrue((ROOT / candidate["path"]).is_file())
+        by_title = {candidate["title"]: candidate for candidate in candidates}
+        self.assertEqual(
+            by_title["The Bridge That Held"]["status"],
+            "selected-by-author-revision-pending",
+        )
+        self.assertEqual(
+            by_title["The Bell That Worked"]["status"],
+            "complete-short-alternative-draft-not-selected",
+        )
+
+    def test_manifest_source_ids_match_source_register(self):
+        register = (ROOT / "docs/SOURCES.md").read_text(encoding="utf-8")
+        registered = set(re.findall(r"^\| (S\d{2}[a-z]?) \|", register, re.MULTILINE))
+        self.assertEqual(set(self.manifest["source_ids"]), registered)
+        self.assertEqual(len(self.manifest["source_ids"]), len(registered))
+
+    def test_objection_history_and_dispositions_are_preserved(self):
         register = (ROOT / "docs/objections/register.md").read_text(
             encoding="utf-8"
         )
@@ -66,6 +93,50 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(statuses), len(ids))
         self.assertTrue(all(status == "open" for status in statuses))
+        self.assertEqual(register.count("**Disposition status:** accepted"), 9)
+        self.assertIn(
+            "**Author disposition:** Accepted with bridge revision.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: passion is one axis.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: add self-objection.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: preserve open conflict.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: transcribe with timestamps first.",
+            register,
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: stop architecture at this gate.",
+            register,
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: recruit and record readers.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: review Latin before binding.", register
+        )
+        self.assertIn(
+            "**Author disposition:** Accepted: obtain qualified independent review.",
+            register,
+        )
+        self.assertIn("**Remaining gate:** No author dispositions remain open.", register)
+        decisions = (ROOT / "docs/DECISIONS.md").read_text(encoding="utf-8")
+        self.assertIn("## ADR-013: Preserve open conflict", decisions)
+        self.assertIn("## ADR-014: Official Thiel transcription", decisions)
+        self.assertIn("## ADR-015: Architecture is timeboxed", decisions)
+        self.assertIn("## ADR-016: Recruit and record independent", decisions)
+        self.assertIn("## ADR-017: Review Latin titles", decisions)
+        self.assertIn("## ADR-018: Obtain qualified independent technical review", decisions)
+        bridge = (ROOT / "books/00_prologus/alternatives/bridge.md").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("## Author Self-Objection to This Draft", bridge)
+        self.assertIn("Non-canonical note added under O-003", bridge)
 
 
 if __name__ == "__main__":

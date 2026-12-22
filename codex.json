@@ -1,13 +1,32 @@
 {
   "title": "Codex Resonare",
   "description": "An attempt to grapple with the existence of competent passionate evil.",
-  "version": "0.1.0",
-  "status": "concept-proposal",
-  "date": "2026-12-21",
+  "version": "0.2.9",
+  "status": "anchor-selected-reviews-pending",
+  "date": "2026-12-22",
   "standalone": true,
   "relationship_to_previous_codices": "formal-dialogue",
   "central_question": "When a competent and passionate actor does harm effectively, what does the act awaken in other people, and who answers for the responses it recruits?",
-  "narrative_anchor": "The Bell That Worked",
+  "narrative_anchor": "The Bridge That Held",
+  "anchor_selection": {
+    "status": "selected-by-author",
+    "date": "2026-12-21",
+    "path": "books/00_prologus/alternatives/bridge.md",
+    "revision_status": "planned"
+  },
+  "anchor_recommendation": "The Bridge That Held, recommended by comparison and selected by the author on 2026-12-21",
+  "narrative_anchor_candidates": [
+    {
+      "title": "The Bell That Worked",
+      "path": "books/00_prologus/alternatives/bell.md",
+      "status": "complete-short-alternative-draft-not-selected"
+    },
+    {
+      "title": "The Bridge That Held",
+      "path": "books/00_prologus/alternatives/bridge.md",
+      "status": "selected-by-author-revision-pending"
+    }
+  ],
   "policies": {
     "manuscript_first": true,
     "real_people_as_fictional_speakers": false,
@@ -20,9 +39,9 @@
     {
       "id": "prologus",
       "order": 0,
-      "title": "The Bell That Worked",
+      "title": "The Bridge That Held: revision pending",
       "status": "planned",
-      "question": "What changes when a warning that saves lives becomes an instrument of coordination and command?"
+      "question": "What changes when a bridge that saves lives becomes the only permitted route, and who may cross while safety is being proved?"
     },
     {
       "id": "de-efficacia",
@@ -69,11 +88,22 @@
   ],
   "source_ids": [
     "S01",
+    "S01b",
+    "S01c",
+    "S01d",
     "S02",
     "S03",
+    "S03b",
+    "S03c",
     "S04",
     "S05",
     "S06",
-    "S07"
+    "S06b",
+    "S06c",
+    "S07a",
+    "S07b",
+    "S07c",
+    "S07d",
+    "S07e"
   ]
 }
