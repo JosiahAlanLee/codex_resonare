@@ -125,7 +125,11 @@
     "S22",
     "S23",
     "S24",
-    "S25"
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29"
   ],
   "publication_requirements": {
     "source_verification": "pending-publication-gate-only",

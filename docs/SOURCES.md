@@ -51,6 +51,10 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S23 | [FRUS IX, 147, Kissinger to Nixon, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d147) | The negotiator's account of the next session | GPT via Codex inspected section 1 and the closing schedule in the published transcription, 22 December 2026. For the meeting record and a Vietnamese account see S25 and S24 | Selected primary passages |
 | S24 | [Lưu Văn Lợi and Nguyễn Anh Vũ, *Các cuộc thương lượng Lê Đức Thọ - Kissinger tại Paris*, chapter 10](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) | Thọ's count of the nine changes | GPT via Codex inspected the Vietnamese text of the 7 December passage in the Việt Nam Thư Quán online edition on 22 December 2026. S25 lists Lợi as a delegation member present. The English rendering below is mine | Retrospective participant account. Original Vietnamese minutes and print edition unchecked |
 | S25 | [FRUS XLII, 35, Memorandum of Conversation, Paris, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v42/d35) | The nine changes, five counterproposals and dispute over reciprocity | GPT via Codex inspected the participant list and the exchange on pp. 988 to 996 on 22 December 2026. This is the published American record in English | Selected primary passages. No verbatim Vietnamese record inferred |
+| S26 | [Deng Xiaoping, address to officers commanding the troops enforcing martial law in Beijing, 9 June 1989](https://www.marxists.org/reference/archive/deng-xiaoping/1989/5.htm) | Tribute, political test, reform and public support | Opening through the discussion of reform inspected in the Marxists Internet Archive English text. Translator unidentified. Check Chinese text and delivery before publication | Published speech in translation |
+| S27 | [Human Rights Watch, Tiananmen Injustice Fuels Repression 30 Years On, 30 May 2019](https://www.hrw.org/news/2019/05/30/china-tiananmen-injustice-fuels-repression-30-years) | Killings, attacks on convoys and documentation by relatives | Historical summary and discussion of the Tiananmen Mothers inspected. No casualty estimate adopted | Secondary rights reporting |
+| S28 | [World Bank and Development Research Center of the State Council, Four Decades of Poverty Reduction in China, p. 14](https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf#page=34) | Household contracts and output, 1978 to 1984 | Printed pp. 13 to 14 inspected. The range summarizes other studies. Their estimates have not been independently replicated | Secondary economic synthesis |
+| S29 | [Human Rights in China, memorial at Wan’an Cemetery, 6 June 2025](https://news.hrichina.org/p/exclusive-tiananmen-mothers-threatened) | Tiananmen Mothers' memorial address read by You Weijie and reported restrictions | Inspected the English memorial text and accompanying report separately. No independent verification of the video, medical details or police instructions | Reproduced memorial address and secondary reporting |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -228,3 +232,45 @@ I should like to know how many times the bridge has saved the same eleven people
 - No NPD, ASPD, psychopathy, hidden motive, or inner state is inferred. No real person becomes a fictional speaker.
 - Ask who conferred status, through which awards, clients, platforms, and invitations; what those institutions counted as success; which affected people were excluded; and what evidence would falsify the proposed interpretation.
 - Obtain the underlying primary documents before any manuscript quotation. Refresh historical and scientific research through the actual publication date and state the cutoff.
+
+## 7. Deng Xiaoping and the political test
+
+*Unassigned case study, 22 December 2026. GPT via Codex inspected the four sources above on that date. The first reading concerns a public argument Deng made after the killings. Responsibility for particular orders requires a separate record.*
+
+### How much of the speech
+
+**[S]** In late 1978 an experiment in Anhui allowed farm households to keep or sell what they produced beyond a contracted quota. The economic history in [S28, p. 14](https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf#page=34) attributes between thirty and fifty per cent of the increase in Chinese agricultural output from 1978 to 1984 to the change in how households contracted to farm. The estimate concerns a share of the increase. It gives no one man's share of the credit.
+
+**[S]** On 3 and 4 June 1989 the Chinese military fired on civilians, killing peaceful demonstrators and bystanders. In Beijing, some residents attacked military convoys and set vehicles alight in response. [S27](https://www.hrw.org/news/2019/05/30/china-tiananmen-injustice-fuels-repression-30-years).
+
+**[TR]** On 9 June Deng addressed senior officers commanding the troops enforcing martial law in Beijing. He mourned the dead of the army, armed police and public security police and asked those present to stand in silence. He argued that the losses suffered by the forces would help the public understand their methods. Of the army he said, in the English text, “In short, this was a test and you passed it.” He went on to defend economic reform, citing improvements in living standards and acknowledging inflation. [S26, opening tribute, political assessment and discussion of reform](https://www.marxists.org/reference/archive/deng-xiaoping/1989/5.htm).
+
+**[T, S]** In June 2025 You Weijie read a memorial address for the Tiananmen Mothers at Yuan Li's grave in Beijing. The address names eight people buried at Wan’an Cemetery. It also recalls the hopes families had invested in economic opening and argues that suppressing protest helped corruption flourish. Human Rights in China reports that police restricted attendance. [S29, report and reproduced address](https://news.hrichina.org/p/exclusive-tiananmen-mothers-threatened).
+
+**[I]**
+
+I know what I would have done when Deng asked the room to stand.
+
+I would have stood.
+
+I can supply a number of reasons for this, some of them quite creditable. The one I would like to have entered in the minutes is that a young soldier had died and I was sorry. I should find it very difficult to remain seated while the men who had served with him got to their feet. I should find it harder still if I thought they had done something terrible.
+
+Now I am on my feet. How much of the speech have I agreed to?
+
+I had expected to have trouble with the part about the farms. I had intended to give the strongest account I could of what a household gained when it could decide what to do with the next sack of grain. I wanted to see how far the gratitude of that household might reasonably extend. I had got as far as inventing a grateful farmer before it occurred to me to ask why I had given the government the grain in the first place.
+
+There is a better objection in the speech at the cemetery. The families remember having been hopeful about the opening of the country. They have an argument about what became of the proceeds. On their account, the people who went into the streets against corruption had something to say about who was getting the money. Killing them helped settle that question too.
+
+I had put the economic history on one side of the page and the dead on the other. It made for a very grave exercise in judgment. I could move my head a little from side to side as I read.
+
+The families had put the dead in the economic history.
+
+There is an entry near the end of their address that I missed on the first reading. Wang Weiping, a recent medical graduate, was twenty-five when she was shot in the neck while helping the wounded, according to the account read at Wan’an. In the year since the previous memorial her father had died.
+
+I went back to the beginning of Deng’s speech. I would still stand for the soldier. I would like to know who could have asked the room to remain standing for Wang Weiping.
+
+At the bridge we have been very particular about the hour at which a person kept waiting can at last get across. We have made no provision for taking a name off the waiting list.
+
+* * *
+
+**Limits and next reporting.** The imagined act of standing belongs to the narrator. The speech records a request. It does not establish what each officer did or believed. The families' causal argument about corruption needs investigation in its own right. Trace one contested transaction and the demands of those who challenged it. Check the Chinese wording of both addresses, distinguish the decision to impose martial law from orders to use force, and seek accounts from farm households, workers and soldiers. Later restrictions on mourners are evidence about later authorities. No comparison of personal culpability with Kissinger or equivalence between the two histories follows from their placement here.

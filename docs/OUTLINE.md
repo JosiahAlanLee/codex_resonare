@@ -73,6 +73,8 @@ The approved author placements now appear in the working entries above. Add othe
   - **Possible connections:** Compare stated aims, authorized means, observed effects, affected parties, contrary evidence, and later legitimation in Vietnam, Cambodia, Chile, and China. Connect this ledger to `de-efficacia` or `de-consensu` only if the record changes those inquiries.
   - **Boundary:** No clinical diagnosis, motive inference, sole-cause claim, or direct equivalence with AI figures. Respectability is an institutional outcome to investigate, not evidence of innocence. Any future AI comparison requires named people, separate primary records, and explicit disanalogies.
 
+- **Deng Xiaoping and the political test** (`idea`). [How much of the speech](SOURCES.md#how-much-of-the-speech) places Deng's June 1989 address beside the Tiananmen Mothers' account of reform and loss. For *Of Resonance and Consent*, how much agreement can a speaker claim from a room that rises to mourn? For *Of Effectiveness*, who gets to say what became of the gains from reform?
+
 ## Revision notes
 
 Revision notes are optional. No note or ADR is required for routine outline edits. Add a dated note only when it helps future reading.
