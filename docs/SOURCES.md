@@ -1,7 +1,7 @@
 # Source Policy and Inspection Register
 
-**Version:** 0.2.10 source review<br>
-**Date:** 2026-12-21
+**Version:** 0.3.0 source review<br>
+**Date:** 2026-12-22
 
 ## 1. Policy
 
@@ -33,6 +33,28 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. Translator unnamed here. See S07f for the two passages compared, and check any other wording before quotation | Accessed primary text; translation attribution limited |
 | S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Inspected by GPT via Codex. Independent check pending |
 | S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | GPT via Codex compared the two passages |
+| S08 | [National Archives, Memorandum of Conversation at the Paris Peace Talks](https://docsteach.org/document/memorandum-conversation-paris-peace-talks/) | Kissinger's stated Vietnam negotiating aim on 6 December 1972 | Full archival description inspected. The linked document images failed to load, so the underlying memorandum was not independently inspected | Inspected secondary description; no primary quotation |
+| S09 | [FRUS, Kissinger message to Nixon, 6 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d144) | Private Vietnam negotiating assessment and warning about collapse | Full text returned by the Office of the Historian inspected, with its National Archives source note | Inspected primary transcription |
+| S10 | [FRUS, Vietnam editorial note, April 1975](https://history.state.gov/historicaldocuments/frus1969-76v10/d278) | Saigon evacuation and Kissinger's retrospective assessment | Full editorial note and reproduced press-conference excerpt inspected. The complete original press conference was not inspected | Inspected secondary note with reproduced excerpt |
+| S11 | [National Security Archive, Kissinger Chile memorandum, 5 November 1970](https://nsarchive.gwu.edu/document/20597-national-security-archive-doc-1-white-house) | Recorded recommendation concerning Allende | Document page and OCR description inspected. The underlying PDF was not opened | Inspected secondary document description |
+| S12 | [National Security Archive, Allende and Chile](https://nsarchive.gwu.edu/briefing-book/chile/2020-11-06/allende-inauguration-50th-anniversary) | Declassified Chile policy context and reproduced records | Substantial page text inspected; retrieval was truncated. Editors' commentary is distinguished from reproduced documents | Inspected secondary compilation, partial |
+| S13 | [FRUS, Washington Special Actions Group minutes, 14 September 1973](https://history.state.gov/historicaldocuments/frus1969-76v21/d353) | Coup knowledge, participants' denials, public messaging, and junta contacts | Full minutes text returned by the Office of the Historian inspected | Inspected primary transcription |
+| S14 | [FRUS, Documents on Chile volume press release](https://history.state.gov/historicaldocuments/frus1969-76ve16/pressrelease) | Coup, recognition, and human-rights documentation | Full official press release inspected. Individual underlying human-rights documents were not inspected for this ledger | Inspected secondary official overview |
+| S15 | [National Security Archive, The Kissinger Tapes](https://nsarchive.gwu.edu/briefing-book/chile-cold-war-henry-kissinger-indonesia-southern-cone-vietnam/2026-03-19/kissinger) | Cambodia telephone-call claim and source criticism | Substantial page text inspected. The underlying telephone transcript was not opened, and the Archive's editorial commentary is not treated as neutral | Inspected secondary compilation, partial |
+| S16 | [Taylor Owen and Ben Kiernan, Bombs Over Cambodia](https://gsp.yale.edu/sites/default/files/walrus_cambodiabombing_oct06.pdf?trk=public_post_comment-text) | Bombing-data summary and causal interpretation | Article text inspected. The underlying Air Force database and casualty estimates were not independently analyzed | Inspected secondary analysis |
+| S17 | [Office of the Historian, Rapprochement with China, 1972](https://history.state.gov/milestones/1969-1976/rapprochement-china%3B?itid=lk_inline_enhanced-template) | Strategic context, Kissinger's trips, Nixon's visit, and the Shanghai Communiqué | Full historical overview inspected. The page is a retired but still accessible official secondary overview | Inspected secondary overview |
+| S18 | [Office of the Historian, China Policy](https://history.state.gov/milestones/1977-1980/china-policy) | Liaison offices, 1979 normalization, Taiwan, and shared credit | Full historical overview inspected | Inspected secondary overview |
+| S19 | [Nobel Prize, Henry Kissinger facts](https://www.nobelprize.org/prizes/peace/1973/kissinger/facts/?version=meter) | The 1973 prize and its immediate controversy | Full official prize-background page inspected | Inspected secondary official background |
+| S20 | [Reuters via The Asahi Shimbun, Kissinger obituary](https://www.asahi.com/ajw/articles/15070826) | Later consulting, media and official access, plus criticism and legal constraints | Full article inspected | Inspected secondary reporting |
+| S21 | [Council on Foreign Relations, The Humbling of Henry Kissinger](https://www.cfr.org/articles/humbling-henry-kissinger) | Contrary evidence about his influence and later advice | Full expert-commentary article inspected; not a primary record | Inspected secondary commentary |
+| S22 | [FRUS IX, 145, Nixon to Kissinger, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) | Responsibility for a break, the order of questions, and bombing if no settlement | GPT via Codex inspected the published message on the proposed tactics and the reply reproduced in note 3, 22 December 2026. No original cables inspected | Primary transcription and reproduced reply |
+| S23 | [FRUS IX, 147, Kissinger to Nixon, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d147) | The negotiator's account of the next session | GPT via Codex inspected section 1 and the closing schedule in the published transcription, 22 December 2026. For the meeting record and a Vietnamese account see S25 and S24 | Selected primary passages |
+| S24 | [Lưu Văn Lợi and Nguyễn Anh Vũ, *Các cuộc thương lượng Lê Đức Thọ - Kissinger tại Paris*, chapter 10](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) | Thọ's count of the nine changes | GPT via Codex inspected the Vietnamese text of the 7 December passage in the Việt Nam Thư Quán online edition on 22 December 2026. S25 lists Lợi as a delegation member present. The English rendering below is mine | Retrospective participant account. Original Vietnamese minutes and print edition unchecked |
+| S25 | [FRUS XLII, 35, Memorandum of Conversation, Paris, 7 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v42/d35) | The nine changes, five counterproposals and dispute over reciprocity | GPT via Codex inspected the participant list and the exchange on pp. 988 to 996 on 22 December 2026. This is the published American record in English | Selected primary passages. No verbatim Vietnamese record inferred |
+| S26 | [Deng Xiaoping, address to officers commanding the troops enforcing martial law in Beijing, 9 June 1989](https://www.marxists.org/reference/archive/deng-xiaoping/1989/5.htm) | Tribute, political test, reform and public support | Opening through the discussion of reform inspected in the Marxists Internet Archive English text. Translator unidentified. Check Chinese text and delivery before publication | Published speech in translation |
+| S27 | [Human Rights Watch, Tiananmen Injustice Fuels Repression 30 Years On, 30 May 2019](https://www.hrw.org/news/2019/05/30/china-tiananmen-injustice-fuels-repression-30-years) | Killings, attacks on convoys and documentation by relatives | Historical summary and discussion of the Tiananmen Mothers inspected. No casualty estimate adopted | Secondary rights reporting |
+| S28 | [World Bank and Development Research Center of the State Council, Four Decades of Poverty Reduction in China, p. 14](https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf#page=34) | Household contracts and output, 1978 to 1984 | Printed pp. 13 to 14 inspected. The range summarizes other studies. Their estimates have not been independently replicated | Secondary economic synthesis |
+| S29 | [Human Rights in China, memorial at Wan’an Cemetery, 6 June 2025](https://news.hrichina.org/p/exclusive-tiananmen-mothers-threatened) | Tiananmen Mothers' memorial address read by You Weijie and reported restrictions | Inspected the English memorial text and accompanying report separately. No independent verification of the video, medical details or police instructions | Reproduced memorial address and secondary reporting |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -110,3 +132,147 @@ This comparison covers only those stretches. The translator credit belongs to S0
 - **[U]** Unverified or not inspected.
 
 These labels describe evidence handling. They do not rank the truth or moral worth of a claim.
+
+## 6. Kissinger documentary ledger, 2026-12-22
+
+**Status:** Unassigned `idea` and research note only. This is not a manuscript, clinical assessment, independent historical review, or publication approval.  
+**Question:** How can documented destructiveness coexist with continuing respectable power?  
+**Method:** Record stated aim, authorized means, observed result, affected parties, contrary evidence, and later legitimation separately. `[T]` marks an inspected textual transcription, `[S]` a secondary encounter, and `[I]` an interpretation.
+
+### Vietnam
+
+- **[S] Stated aim:** S08's archival description says Kissinger rejected a guarantee of victory for either Saigon or Hanoi and described an agreement allowing Vietnamese political forces to develop. The document images were not inspected, so this is not cleared for manuscript quotation.
+- **[T] Private warning:** In S09, Kissinger told Nixon on 6 December 1972 that the agreement might lack minimum trust, could break down, and would probably be rejected by Saigon even with modifications. This complicates any claim that he simply failed to foresee failure.
+- **[S] Observed result:** S10 records the April 1975 Saigon evacuation and reproduces Kissinger's acknowledgment that the war did not achieve the objectives of either those who began involvement or those who sought to end it.
+- **[I] Working interpretation:** The negotiating achievement diverged from the durable political result. The record does not assign sole causation to Kissinger, because Hanoi, Saigon, South Vietnamese political forces, and American domestic politics also affected the outcome.
+
+### Cambodia
+
+- **[S] Recorded claim:** S15 quotes Kissinger on 10 August 1973 saying "we saved American life" and describing North Vietnamese troops and a request from the Cambodian government. The underlying telcon was not inspected, so the quotation remains secondary.
+- **[S] Documented behavior and interpretation:** S16 reports extensive US bombing from 1965 through August 1973, with escalation under Nixon, and argues that civilian casualties aided Khmer Rouge recruitment. The underlying database was not independently analyzed.
+- **[I] Limit:** The bombing record does not by itself prove a definitive casualty total or that bombing alone caused the Khmer Rouge victory or genocide. The campaign began under Johnson, so all of it cannot be attributed to Kissinger.
+
+### Chile
+
+- **[S] Stated aim and means:** S11 records the 5 November 1970 recommendation to oppose Allende strongly and prevent consolidation. S12 reproduces a public posture described as "correct but cool" alongside economic, diplomatic, and covert pressure.
+- **[S] Observed result:** S14 identifies the September 1973 coup, the subsequent recognition of Pinochet's junta, and a document collection including human-rights violations after the coup.
+- **[T] Contrary evidence:** S13 records participants on 14 September saying the United States had nothing to do with the coup while also discussing public messaging and contacts with the new government. Those are participants' statements, not independent proof.
+- **[I] Affected parties and causal limit:** Further reporting should name Allende's supporters, detainees, and people subject to the dictatorship. The inspected record supports deliberate pressure but does not by itself prove that Kissinger ordered or controlled the coup.
+
+### China
+
+- **[S] Strategic context and result:** S17 identifies improved relations, reduced conflict, weaker Communist alliances, isolation of North Vietnam, and leverage against the Soviet Union as part of the strategic context. S17 and S18 record Kissinger's 1971 trips, Nixon's 1972 visit, the Shanghai Communiqué, liaison offices, and formal relations beginning on 1 January 1979 under Carter.
+- **[S] Contrary evidence:** S18 records continuing Taiwan disagreements and identifies Nixon, Kissinger, Mao, and Zhou as ready partners. S18 also records later disputes over the Taiwan Relations Act and other issues.
+- **[I] Working interpretation:** This is the clearest functional success on some objectives in the present ledger, but it is shared and incomplete rather than a solo achievement or blanket moral vindication.
+
+### Respectable power
+
+- **[S] Institutional legitimation:** S19 records the 1973 Nobel Peace Prize, Le Duc Tho's refusal, and two committee resignations. S20 records Kissinger's later consulting, boards, books, media commentary, White House meetings, Senate testimony, and July 2023 meeting with Xi Jinping. S20 also records critics calling him a war criminal and legal efforts that constrained travel.
+- **[S] Contrary evidence:** S21 argues that the peerless elder-statesman image overstates the record, citing colleagues who saw him as a burden, later advice that was ignored, and schemes that failed.
+- **[I] Author's proposed interpretation:** Documented destructiveness and continuing respectability can coexist. Their persistence is evidence about institutions as much as about the individual. Respectability neither proves innocence nor establishes that every supporter approved of every episode.
+
+### The order of the questions
+
+*Unassigned prose trial for Of Effectiveness and Of Resonance and Consent. The first reading follows the American correspondence. The second adds a Vietnamese participant account and the American meeting record. The reading that follows is my own.*
+
+**[T] Paris and Washington, 6 and 7 December 1972**
+
+After five hours of talks in Paris, Henry Kissinger sent Richard Nixon a list of the least he thought the United States could accept. Toward the end of the message he offered to bring the negotiations to a standstill. He knew a way to do it. He could insist on a provision implying the withdrawal of North Vietnamese troops from the South. He was sure Lê Đức Thọ would refuse. Kissinger also described how good the American negotiating record would look in the event of that refusal. If talks broke down, he proposed resuming heavy bombing in pursuit of a narrower bargain, American withdrawal in exchange for prisoners. He asked Nixon which course to take. [S09, sections 2 to 6](https://history.state.gov/historicaldocuments/frus1969-76v09/d144).
+
+Nixon began his reply by praising Kissinger's skill and dedication. He rejected the proposed way of breaking off the talks. He wanted the withdrawal question asked, wanted the answers on record, and wanted room for another meeting. If the talks broke down, he wanted responsibility for the break to rest visibly with the other side. He nevertheless said that if the meeting ended without a settlement, the United States would begin very heavy bombing in the North, without a dramatic television announcement. [S22](https://history.state.gov/historicaldocuments/frus1969-76v09/d145).
+
+Kissinger told Nixon he would change the order. Give the other side the package first. Save the questions for a rejection. Opening with them, he warned, might bring the session to an immediate standstill. In his report that evening he said Thọ had rejected the American minimum position in every respect. In Kissinger’s telling, Thọ then reviewed nine substantive concessions that Hanoi had accepted the previous week and withdrawn earlier that week, and accepted six of them. They had an appointment for three the next afternoon. [S22, note 3](https://history.state.gov/historicaldocuments/frus1969-76v09/d145) and [S23, section 1 and closing lines](https://history.state.gov/historicaldocuments/frus1969-76v09/d147).
+
+**[I]**
+
+I would have made a very good case against Kissinger by stopping on the sixth of December. I had a man offering to arrange a failure and anticipating the credit his government could get for trying. I had even found, a few lines away, the proposal to resume bombing.
+
+It cost me one more day's correspondence to lose the use of that ending.
+
+I keep coming back to the six. A refusal that looked comprehensive could still be taken apart at the table. Somebody had to know enough about the work to stay in his chair and go over the pieces. I find myself giving Kissinger credit for this. On reading his account a second time I see that the man he says went over the pieces was Thọ.
+
+There is a small difficulty here for a book about the making of respectable men. I have spent two days of the negotiations in the company of one man, by which I mean I have read a few pages of his mail. I know how long he sat, which instructions he wanted altered, what difficulty he anticipated with his employer and how neatly he proposed to get round it. I have begun to enjoy watching him work. The other negotiator has had to get into this book by being mentioned in a letter home.
+
+Suppose we give Kissinger every bit of the credit due him for keeping a negotiation alive. What shall we do with his equally precise knowledge of how to kill it? Both services were available to the same employer on the same afternoon. The employer rejected the stalemate tactic without rejecting bombing, and began his answer with a compliment.
+
+At the bridge we gave Ivo a second sheet of paper. We could put anything we liked on it. Here I owe the reader an account of how I came by the first one.
+
+* * *
+
+**[I] A second reading**
+
+I went looking for the other man's account of the six concessions.
+
+He had already agreed to them.
+
+I knew that. I had just written it down. I had given the first occasion a subordinate clause and the second one the whole weight of the afternoon.
+
+In the Vietnamese account by Lưu Văn Lợi and Nguyễn Anh Vũ there is a small word I had managed to do without. *Vẫn*. Still.
+
+Thọ said the Vietnamese side was still willing to keep six of the changes as agreed. He wanted to amend two. On the ninth he wanted the language of October back. Lợi was in the room. [S24, the account of 7 December](https://thuvien.vietnamthuquan.eu/TacPham/cac-cuoc-thuong-luong-le-duc-tho-kissinger-tai-paris-28654/chuong-10) and [S25, attendance and discussion](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+
+Thọ had a count of his own going in the other direction. His side had put forward five proposals. By his reckoning the Americans had responded to none of them except the point about civilian personnel associated with military activities, and had given only half a concession on that point. He acknowledged that the American proposals made last Monday had changed a little, but said they had also reversed and complicated questions. [S25, pp. 989 to 994](https://history.state.gov/historicaldocuments/frus1969-76v42/d35).
+
+It depended on which two pieces of paper I laid side by side. Compare the American demands of Monday with those of Thursday and I could see the effort, plain enough. Now lay Thursday's paper beside the agreement I thought I had in October.
+
+I had been sufficiently suspicious of the American record to wonder whether I had credited the wrong man with the afternoon's progress. It had escaped me to ask whether there had been an afternoon's progress.
+
+There is a difference between obtaining a concession and obtaining it again. There is a considerable professional advantage in being permitted to report both occasions.
+
+I should like to know how many times the bridge has saved the same eleven people.
+
+* * *
+
+**Reading note [S, T, I].** S24 attributes “chúng tôi vẫn đồng ý giữ nguyên 6 vấn đề” to Thọ. I translate this as “we still agree to keep six points unchanged”; the Vietnamese wording is collective, not a statement of Thọ's individual willingness. In S25 Kissinger asks Thọ to enumerate the nine and the six, then restates the six as changes that can stand. The same transcript also records an intermediate statement by Thọ that the Vietnamese side had agreed to five, before his later six, two, and one clarification. This discrepancy remains unresolved. The half concession concerns civilian personnel associated with military activities. Thọ's arithmetic is his argument about fairness. Neither account settles whether restoring an earlier position was itself a diplomatic achievement. The observations about professional advantage and the choice of comparison are the narrator's inferences.
+
+*Reporting still to do.* Seek the Vietnamese delegation's contemporaneous minutes or report to Hanoi for 7 December and check the retrospective account against them. Follow the bombing option and Nixon's stated decision separately through orders, operations and accounts from people on the ground. These messages establish options offered, a stalemate tactic rejected, and a bombing course stated for the event of no settlement. They cannot establish which later actions followed from the exchange. Nixon's praise within a working relationship leaves the later decisions of prize committees, editors and clients to be explained on their own evidence.
+
+### Comparison boundary and open reporting questions
+
+- The AI analogy remains a hypothesis, not a direct corollary. Effective altruism, neoconservatism, and AI leadership are not interchangeable categories, and no named AI figure is added by this ledger.
+- Any future comparison requires a named person, inspected statements, documented behavior, affected parties, contrary evidence, and explicit disanalogies, including the difference between state military power and corporate or technical power.
+- No NPD, ASPD, psychopathy, hidden motive, or inner state is inferred. No real person becomes a fictional speaker.
+- Ask who conferred status, through which awards, clients, platforms, and invitations; what those institutions counted as success; which affected people were excluded; and what evidence would falsify the proposed interpretation.
+- Obtain the underlying primary documents before any manuscript quotation. Refresh historical and scientific research through the actual publication date and state the cutoff.
+
+## 7. Deng Xiaoping and the political test
+
+*Unassigned case study, 22 December 2026. GPT via Codex inspected the four sources above on that date. The first reading concerns a public argument Deng made after the killings. Responsibility for particular orders requires a separate record.*
+
+### How much of the speech
+
+**[S]** In late 1978 an experiment in Anhui allowed farm households to keep or sell what they produced beyond a contracted quota. The economic history in [S28, p. 14](https://thedocs.worldbank.org/en/doc/bdadc16a4f5c1c88a839c0f905cde802-0070012022/original/Poverty-Synthesis-Report-final.pdf#page=34) attributes between thirty and fifty per cent of the increase in Chinese agricultural output from 1978 to 1984 to the change in how households contracted to farm. The estimate concerns a share of the increase. It gives no one man's share of the credit.
+
+**[S]** On 3 and 4 June 1989 the Chinese military fired on civilians, killing peaceful demonstrators and bystanders. In Beijing, some residents attacked military convoys and set vehicles alight in response. [S27](https://www.hrw.org/news/2019/05/30/china-tiananmen-injustice-fuels-repression-30-years).
+
+**[TR]** On 9 June Deng addressed senior officers commanding the troops enforcing martial law in Beijing. He mourned the dead of the army, armed police and public security police and asked those present to stand in silence. He argued that the losses suffered by the forces would help the public understand their methods. Of the army he said, in the English text, “In short, this was a test and you passed it.” He went on to defend economic reform, citing improvements in living standards and acknowledging inflation. [S26, opening tribute, political assessment and discussion of reform](https://www.marxists.org/reference/archive/deng-xiaoping/1989/5.htm).
+
+**[T, S]** In June 2025 You Weijie read a memorial address for the Tiananmen Mothers at Yuan Li's grave in Beijing. The address names eight people buried at Wan’an Cemetery. It also recalls the hopes families had invested in economic opening and argues that suppressing protest helped corruption flourish. Human Rights in China reports that police restricted attendance. [S29, report and reproduced address](https://news.hrichina.org/p/exclusive-tiananmen-mothers-threatened).
+
+**[I]**
+
+I know what I would have done when Deng asked the room to stand.
+
+I would have stood.
+
+I can supply a number of reasons for this, some of them quite creditable. The one I would like to have entered in the minutes is that a young soldier had died and I was sorry. I should find it very difficult to remain seated while the men who had served with him got to their feet. I should find it harder still if I thought they had done something terrible.
+
+Now I am on my feet. How much of the speech have I agreed to?
+
+I had expected to have trouble with the part about the farms. I had intended to give the strongest account I could of what a household gained when it could decide what to do with the next sack of grain. I wanted to see how far the gratitude of that household might reasonably extend. I had got as far as inventing a grateful farmer before it occurred to me to ask why I had given the government the grain in the first place.
+
+There is a better objection in the speech at the cemetery. The families remember having been hopeful about the opening of the country. They have an argument about what became of the proceeds. On their account, the people who went into the streets against corruption had something to say about who was getting the money, and killing them helped settle that question too.
+
+I had put the economic history on one side of the page and the dead on the other. It made for a very grave exercise in judgment. I could move my head a little from side to side as I read.
+
+The families had put the dead in the economic history.
+
+There is an entry near the end of their address that I missed on the first reading. Wang Weiping, a recent medical graduate, was twenty-five when she was shot in the neck while helping the wounded, according to the account read at Wan’an. In the year since the previous memorial her father had died.
+
+I went back to the beginning of Deng’s speech. I would still stand for the soldier. I would like to know who could have asked the room to remain standing for Wang Weiping.
+
+At the bridge we have been very particular about the hour at which a person kept waiting can at last get across. We have made no provision for taking a name off the waiting list.
+
+* * *
+
+**Limits and next reporting.** The imagined act of standing belongs to the narrator. The speech records a request. It does not establish what each officer did or believed. The families' causal argument about corruption needs investigation in its own right. Independent confirmation of S28's printed pages 13 and 14 also remains open because a separate Mistral retrieval was truncated before those pages. Trace one contested transaction and the demands of those who challenged it. Check the Chinese wording of both addresses, distinguish the decision to impose martial law from orders to use force, and seek accounts from farm households, workers and soldiers. Later restrictions on mourners are evidence about later authorities. No comparison of personal culpability with Kissinger or equivalence between the two histories follows from their placement here.

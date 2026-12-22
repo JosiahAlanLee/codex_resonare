@@ -67,6 +67,14 @@ The parable supplies the overarching structure for a nonfiction book. Each entry
 
 The approved author placements now appear in the working entries above. Add other new ideas here without assigning a book number or requesting approval. Useful fields are a working title, status, dramatic question, possible connections, and uncertainties. Entries may remain unassigned, be moved into the working entries, combined, or removed.
 
+- **Kissinger documentary ledger: destructive effects and respectable power** (`idea`). [Source inspections and working interpretation](SOURCES.md#6-kissinger-documentary-ledger-2026-12-22).
+  - [The order of the questions](SOURCES.md#the-order-of-the-questions) tries the exchange of 6 and 7 December 1972 against the narrator’s own readiness to assign credit. A second reading follows Thọ’s count and asks which earlier agreement the narrator used to measure progress.
+  - **Question:** How can documented destructiveness coexist with continuing elite respectability?
+  - **Possible connections:** Compare stated aims, authorized means, observed effects, affected parties, contrary evidence, and later legitimation in Vietnam, Cambodia, Chile, and China. Connect this ledger to `de-efficacia` or `de-consensu` only if the record changes those inquiries.
+  - **Boundary:** No clinical diagnosis, motive inference, sole-cause claim, or direct equivalence with AI figures. Respectability is an institutional outcome to investigate, not evidence of innocence. Any future AI comparison requires named people, separate primary records, and explicit disanalogies.
+
+- **Deng Xiaoping and the political test** (`idea`). [How much of the speech](SOURCES.md#how-much-of-the-speech) places Deng's June 1989 address beside the Tiananmen Mothers' account of reform and loss. For *Of Resonance and Consent*, how much agreement can a speaker claim from a room that rises to mourn? For *Of Effectiveness*, who gets to say what became of the gains from reform?
+
 ## Revision notes
 
 Revision notes are optional. No note or ADR is required for routine outline edits. Add a dated note only when it helps future reading.
@@ -74,3 +82,4 @@ Revision notes are optional. No note or ADR is required for routine outline edit
 - **2026-12-22:** The author approved adding Hirschman, Sontag, Scott, Girard, Milton, Amodei, Dworkin, Nabokov, Eco, and Mishima to the research bench. They remain unassigned and their claims remain unvetted. This routine outline edit changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
 - **2026-12-22:** The author directed a parable-led nonfiction structure. Replaced the flat author bench with seven parable and nonfiction pairings, integrated the existing and approved voices, separated the documentary record from interpretation, and deferred illustrations and generated apparatus. This supersedes the earlier note's unassigned placement while preserving its approval history. Canetti and Levi remain unadded. This routine outline edit changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
 - **2026-12-22:** The author specified a small-town newspaper reporting standard and required the scientific literature to be refreshed through the actual publication date. This routine outline edit adds evidence rules only; it changes no manuscript, anchor, manifest, quotation policy, review requirement, ADR, or objection history.
+- **2026-12-22:** The author requested recording the Kissinger discussion. Added an unassigned research idea and a source ledger covering stated aims, documented results, contrary evidence, and continuing respectable power. This routine research edit adds no manuscript part, ADR, anchor, quotation-policy, review-requirement, publication, or objection-history change. The manifest change adds only the corresponding source IDs.
