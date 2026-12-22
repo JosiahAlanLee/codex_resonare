@@ -81,6 +81,8 @@ The approved author placements now appear in the working entries above. Add othe
   - **Boundary:** Do not equate the acts, rank culpability, infer inner similarity, or explain one man through the other. Targets, scale, ideologies, historical contexts, survival and legal processes, and reception are explicitly disanalogous.
   - **Possible connections:** `de-dissonantia` for audience refusal, `de-consensu` for institutional reception, and `de-responsione` for affected parties. This entry remains unassigned.
 
+- **Steve Jobs and the working week** (`idea`). [Ten seconds at a time](SOURCES.md#ten-seconds-at-a-time) follows the Macintosh team's accounts of startup time and the sweatshirt. For *Of Passion*, who gets credit for delight in the work? For *Of Resonance and Consent*, when does a freely given evening become the measure of a good colleague?
+
 ## Revision notes
 
 Revision notes are optional. No note or ADR is required for routine outline edits. Add a dated note only when it helps future reading.

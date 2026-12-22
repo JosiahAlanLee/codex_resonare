@@ -62,6 +62,8 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S34 | [Norwegian government, NOU 2012:14, Report from the 22 July Commission](https://www.regjeringen.no/id/NOU201220120014000DDDEPIS) | Official commission mandate and delivery dates | Mistral inspected the official overview on 22 December 2026. The commission was appointed on 12 August 2011 and delivered its report on 13 August 2012. Relevant report chapters were not inspected | Inspected official overview; report findings not inspected |
 | S35 | [ICCT, The Anders Behring Breivik Trial: Performing Justice, Defending Democracy](https://www.icct.nl/publication/anders-behring-breivik-trial-performing-justice-defending-democracy) | Secondary abstract for the verdict, killings, trial goals and reported reception | Mistral inspected the research-page abstract on 22 December 2026, dated 23 August 2013. The full paper, its methodology and the court judgment were not inspected | Inspected secondary abstract only |
 | S36 | [Anne Talsnes, 22. juli-senteret, Rettssaken mot Breivik i 2012](https://files.nettsteder.regjeringen.no/wpuploads01/blogs.dir/251/files/2020/10/Rettssaken-mot-Breivik-i-2012_kilder.pdf) | Trial arrangements, affected parties, media and political address | Mistral inspected the complete one-page Norwegian brief on 22 December 2026, published June 2020. English paraphrase in this note is mine. It is not the court record | Inspected secondary official educational brief |
+| S37 | [Andy Hertzfeld, Saving Lives](https://www.folklore.org/Saving_Lives.html) | Larry Kenyon, startup time and Jobs's arithmetic | GPT via Codex read the complete Folklore.org story on 22 December 2026. The page dates the episode to August 1983. The dialogue is recalled. No recording, usage data or timing measurements inspected | Participant recollection |
+| S38 | [Andy Hertzfeld, 90 Hours A Week And Loving It!](https://folklore.org/90_Hours_A_Week_And_Loving_It.html) | Hours, testing, team sweatshirt and Burrell Smith's alteration | GPT via Codex read the complete Folklore.org story and checked the conflicting chronology in the comments on 22 December 2026. The page labels the story October 1983. A commenter recalls receiving the shirt in January 1983. The issue date is unresolved | Participant recollection. Same narrator as S37 |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -317,3 +319,49 @@ At the bridge we have been very particular about the hour at which a person kept
 The acts, targets, scale, ideologies, historical contexts, survival and legal processes, and reception differ. Mishima's balcony appeal, the documented audience response, and his suicide do not equate to Breivik's attacks, survival, and trial. The comparison does not rank culpability, assert inner similarity, or explain one man through the other.
 
 Next inspection requires authorized Japanese texts and audio for *Geki* and the final speech, an identified English translation of *Sun and Steel*, an authorized copy of Breivik's manifesto, and the trial transcript and judgment. Record edition, translator, page, and timecode. Inspect the full ICCT paper and its methodology before relying on its reception conclusion, and inspect the relevant NOU chapters. Independent Japanese and Norwegian historical review and affected-reader review remain necessary. No quotation, chapter assignment, or publication approval follows from this note.
+
+## 9. Steve Jobs and the working week
+
+*Unassigned case study, 22 December 2026. The two stories below come from Macintosh engineer Andy Hertzfeld. The opening couplet is the narrator's.*
+
+### Ten seconds at a time
+
+Steve Jobs had discovered a means of saving human lives ten seconds at a time.
+
+His engineers were contributing theirs in considerably larger denominations.
+
+**[T]** In [Saving Lives](https://www.folklore.org/Saving_Lives.html), Hertzfeld recalls Jobs visiting Larry Kenyon, who worked on the Macintosh disk driver and file system. Kenyon began to explain where he could make the computer start faster. Jobs had a calculation he wanted Kenyon to hear. Suppose five million people started a Macintosh once a day. Save ten seconds on each machine and you had fifty million seconds a day. Over a year Jobs reckoned the saving in human lives.
+
+Hertzfeld says the team cut more than ten seconds over the next couple of months. He remembers finding the pitch funny. He doubts it added much to their considerable appetite for the work.
+
+**[T]** In [his account of the sweatshirt](https://folklore.org/90_Hours_A_Week_And_Loving_It.html), Hertzfeld remembers long evenings spent competing to find faults in the software. He says Debi Coleman's finance team took a claim Jobs had made to the press about the length of the working week and put it on the back of a grey sweatshirt. They supplied a verdict on the experience as well.
+
+*90 Hours A Week And Loving It.*
+
+Some of the software engineers took exception. They thought they had come close enough to earning the shirt. What bothered them was how many other people got one.
+
+**[I]**
+
+I was counting on them to object to the hours.
+
+I had a use for Larry Kenyon, too. I wanted him to ask Steve Jobs for some of his life back. On going back to the beginning of the story I find that Kenyon was in the middle of explaining how to make the machine go faster. I would quite like to have heard the rest of his explanation.
+
+There is a small pleasure in getting ten seconds back from a machine you have made. You turn it off and start it up again to see it do it. You get somebody over from the next desk. For the pleasure of watching the machine save ten seconds you can very easily spend the rest of the afternoon.
+
+I know how to account for that afternoon. I had a good time.
+
+I have more difficulty with the following evening, when the man at the next desk puts on his coat at six. Yesterday I needed him for a minute. He stayed until eleven. We got it working. This morning I told everybody how much I liked working with him, and why.
+
+What time can he go home tonight?
+
+**[T]** Hertzfeld recalls that when Burrell Smith left Apple in February 1985 he kept wearing the sweatshirt. At home he put a cross of masking tape over the nine.
+
+*0 Hours A Week And Loving It.*
+
+**[I]** He had left the second half of the sentence alone.
+
+* * *
+
+**Reading note.** The neighboring desks are an imagined example. The five million daily starts are a premise of the pitch. The ninety hours are a disputed description of the team. Neither story tells us how many hours the startup improvement cost, whether anyone was required to stay, or what declining would have cost them. The opening borrows its force from putting the two accounts together. It cannot establish a transaction between them.
+
+*Reporting still to do.* Seek Kenyon's account of the optimization and accounts from colleagues who went home at six. Check the original press item, the shirt chronology and any surviving schedules before drawing conclusions about working conditions. Ask who could decline an evening's work and still be invited to do the interesting work in the morning.
