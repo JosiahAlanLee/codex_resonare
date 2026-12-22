@@ -1,7 +1,7 @@
 # Source Policy and Inspection Register
 
-**Version:** 0.2.10 source review<br>
-**Date:** 2026-12-21
+**Version:** 0.3.0 source review<br>
+**Date:** 2026-12-22
 
 ## 1. Policy
 
@@ -33,6 +33,20 @@ No consequential quotation may be promoted from `search-preview` or `inspected-s
 | S07e | [Goethe, Faust Part I, Scene XXV, Dungeon](https://www.owleyes.org/text/faust/read/faust-part-one-scene-xxv-dungeon) | Margaret's refusal, judgment, and Faust's departure | Full scene inspected. Translator unnamed here. See S07f for the two passages compared, and check any other wording before quotation | Accessed primary text; translation attribution limited |
 | S06d | Hannah Arendt, *Eichmann in Jerusalem*, [I](https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i), [II](https://www.newyorker.com/magazine/a-reporter-at-large/02/23/eichmann-in-jerusalem-ii), [V](https://www.newyorker.com/magazine/1963/03/16/eichmann-in-jerusalem-v) | Speech, judgment and participation | Selected passages in the English serialization, *The New Yorker*, 16 and 23 February and 16 March 1963. No translation used | Inspected by GPT via Codex. Independent check pending |
 | S07f | [Goethe, *Faust*, translated by Bayard Taylor, Gutenberg 14591](https://www.gutenberg.org/files/14591/14591-h/14591-h.htm) | Part I, XXV, Dungeon | Two passages compared with S07e. Cite Taylor for those passages | GPT via Codex compared the two passages |
+| S08 | [National Archives, Memorandum of Conversation at the Paris Peace Talks](https://docsteach.org/document/memorandum-conversation-paris-peace-talks/) | Kissinger's stated Vietnam negotiating aim on 6 December 1972 | Full archival description inspected. The linked document images failed to load, so the underlying memorandum was not independently inspected | Inspected secondary description; no primary quotation |
+| S09 | [FRUS, Kissinger message to Nixon, 6 December 1972](https://history.state.gov/historicaldocuments/frus1969-76v09/d144) | Private Vietnam negotiating assessment and warning about collapse | Full text returned by the Office of the Historian inspected, with its National Archives source note | Inspected primary transcription |
+| S10 | [FRUS, Vietnam editorial note, April 1975](https://history.state.gov/historicaldocuments/frus1969-76v10/d278) | Saigon evacuation and Kissinger's retrospective assessment | Full editorial note and reproduced press-conference excerpt inspected. The complete original press conference was not inspected | Inspected secondary note with reproduced excerpt |
+| S11 | [National Security Archive, Kissinger Chile memorandum, 5 November 1970](https://nsarchive.gwu.edu/document/20597-national-security-archive-doc-1-white-house) | Recorded recommendation concerning Allende | Document page and OCR description inspected. The underlying PDF was not opened | Inspected secondary document description |
+| S12 | [National Security Archive, Allende and Chile](https://nsarchive.gwu.edu/briefing-book/chile/2020-11-06/allende-inauguration-50th-anniversary) | Declassified Chile policy context and reproduced records | Substantial page text inspected; retrieval was truncated. Editors' commentary is distinguished from reproduced documents | Inspected secondary compilation, partial |
+| S13 | [FRUS, Washington Special Actions Group minutes, 14 September 1973](https://history.state.gov/historicaldocuments/frus1969-76v21/d353) | Coup knowledge, participants' denials, public messaging, and junta contacts | Full minutes text returned by the Office of the Historian inspected | Inspected primary transcription |
+| S14 | [FRUS, Documents on Chile volume press release](https://history.state.gov/historicaldocuments/frus1969-76ve16/pressrelease) | Coup, recognition, and human-rights documentation | Full official press release inspected. Individual underlying human-rights documents were not inspected for this ledger | Inspected secondary official overview |
+| S15 | [National Security Archive, The Kissinger Tapes](https://nsarchive.gwu.edu/briefing-book/chile-cold-war-henry-kissinger-indonesia-southern-cone-vietnam/2026-03-19/kissinger) | Cambodia telephone-call claim and source criticism | Substantial page text inspected. The underlying telephone transcript was not opened, and the Archive's editorial commentary is not treated as neutral | Inspected secondary compilation, partial |
+| S16 | [Taylor Owen and Ben Kiernan, Bombs Over Cambodia](https://gsp.yale.edu/sites/default/files/walrus_cambodiabombing_oct06.pdf?trk=public_post_comment-text) | Bombing-data summary and causal interpretation | Article text inspected. The underlying Air Force database and casualty estimates were not independently analyzed | Inspected secondary analysis |
+| S17 | [Office of the Historian, Rapprochement with China, 1972](https://history.state.gov/milestones/1969-1976/rapprochement-china%3B?itid=lk_inline_enhanced-template) | Strategic context, Kissinger's trips, Nixon's visit, and the Shanghai Communiqué | Full historical overview inspected. The page is a retired but still accessible official secondary overview | Inspected secondary overview |
+| S18 | [Office of the Historian, China Policy](https://history.state.gov/milestones/1977-1980/china-policy) | Liaison offices, 1979 normalization, Taiwan, and shared credit | Full historical overview inspected | Inspected secondary overview |
+| S19 | [Nobel Prize, Henry Kissinger facts](https://www.nobelprize.org/prizes/peace/1973/kissinger/facts/?version=meter) | The 1973 prize and its immediate controversy | Full official prize-background page inspected | Inspected secondary official background |
+| S20 | [Reuters via The Asahi Shimbun, Kissinger obituary](https://www.asahi.com/ajw/articles/15070826) | Later consulting, media and official access, plus criticism and legal constraints | Full article inspected | Inspected secondary reporting |
+| S21 | [Council on Foreign Relations, The Humbling of Henry Kissinger](https://www.cfr.org/articles/humbling-henry-kissinger) | Contrary evidence about his influence and later advice | Full expert-commentary article inspected; not a primary record | Inspected secondary commentary |
 
 ## 3. Inspections on 2026-12-21 and remaining reviews
 
@@ -110,3 +124,49 @@ This comparison covers only those stretches. The translator credit belongs to S0
 - **[U]** Unverified or not inspected.
 
 These labels describe evidence handling. They do not rank the truth or moral worth of a claim.
+
+## 6. Kissinger documentary ledger, 2026-12-22
+
+**Status:** Unassigned `idea` and research note only. This is not a manuscript, clinical assessment, independent historical review, or publication approval.  
+**Question:** How can documented destructiveness coexist with continuing respectable power?  
+**Method:** Record stated aim, authorized means, observed result, affected parties, contrary evidence, and later legitimation separately. `[T]` marks an inspected textual transcription, `[S]` a secondary encounter, and `[I]` an interpretation.
+
+### Vietnam
+
+- **[S] Stated aim:** S08's archival description says Kissinger rejected a guarantee of victory for either Saigon or Hanoi and described an agreement allowing Vietnamese political forces to develop. The document images were not inspected, so this is not cleared for manuscript quotation.
+- **[T] Private warning:** In S09, Kissinger told Nixon on 6 December 1972 that the agreement might lack minimum trust, could break down, and would probably be rejected by Saigon even with modifications. This complicates any claim that he simply failed to foresee failure.
+- **[S] Observed result:** S10 records the April 1975 Saigon evacuation and reproduces Kissinger's acknowledgment that the war did not achieve the objectives of either those who began involvement or those who sought to end it.
+- **[I] Working interpretation:** The negotiating achievement diverged from the durable political result. The record does not assign sole causation to Kissinger, because Hanoi, Saigon, South Vietnamese political forces, and American domestic politics also affected the outcome.
+
+### Cambodia
+
+- **[S] Recorded claim:** S15 quotes Kissinger on 10 August 1973 saying "we saved American life" and describing North Vietnamese troops and a request from the Cambodian government. The underlying telcon was not inspected, so the quotation remains secondary.
+- **[S] Documented behavior and interpretation:** S16 reports extensive US bombing from 1965 through August 1973, with escalation under Nixon, and argues that civilian casualties aided Khmer Rouge recruitment. The underlying database was not independently analyzed.
+- **[I] Limit:** The bombing record does not by itself prove a definitive casualty total or that bombing alone caused the Khmer Rouge victory or genocide. The campaign began under Johnson, so all of it cannot be attributed to Kissinger.
+
+### Chile
+
+- **[S] Stated aim and means:** S11 records the 5 November 1970 recommendation to oppose Allende strongly and prevent consolidation. S12 reproduces a public posture described as "correct but cool" alongside economic, diplomatic, and covert pressure.
+- **[S] Observed result:** S14 identifies the September 1973 coup, the subsequent recognition of Pinochet's junta, and a document collection including human-rights violations after the coup.
+- **[T] Contrary evidence:** S13 records participants on 14 September saying the United States had nothing to do with the coup while also discussing public messaging and contacts with the new government. Those are participants' statements, not independent proof.
+- **[I] Affected parties and causal limit:** Further reporting should name Allende's supporters, detainees, and people subject to the dictatorship. The inspected record supports deliberate pressure but does not by itself prove that Kissinger ordered or controlled the coup.
+
+### China
+
+- **[S] Strategic context and result:** S17 identifies improved relations, reduced conflict, weaker Communist alliances, isolation of North Vietnam, and leverage against the Soviet Union as part of the strategic context. S17 and S18 record Kissinger's 1971 trips, Nixon's 1972 visit, the Shanghai Communiqué, liaison offices, and formal relations beginning on 1 January 1979 under Carter.
+- **[S] Contrary evidence:** S18 records continuing Taiwan disagreements and identifies Nixon, Kissinger, Mao, and Zhou as ready partners. S18 also records later disputes over the Taiwan Relations Act and other issues.
+- **[I] Working interpretation:** This is the clearest functional success on some objectives in the present ledger, but it is shared and incomplete rather than a solo achievement or blanket moral vindication.
+
+### Respectable power
+
+- **[S] Institutional legitimation:** S19 records the 1973 Nobel Peace Prize, Le Duc Tho's refusal, and two committee resignations. S20 records Kissinger's later consulting, boards, books, media commentary, White House meetings, Senate testimony, and July 2023 meeting with Xi Jinping. S20 also records critics calling him a war criminal and legal efforts that constrained travel.
+- **[S] Contrary evidence:** S21 argues that the peerless elder-statesman image overstates the record, citing colleagues who saw him as a burden, later advice that was ignored, and schemes that failed.
+- **[I] Author's proposed interpretation:** Documented destructiveness and continuing respectability can coexist. Their persistence is evidence about institutions as much as about the individual. Respectability neither proves innocence nor establishes that every supporter approved of every episode.
+
+### Comparison boundary and open reporting questions
+
+- The AI analogy remains a hypothesis, not a direct corollary. Effective altruism, neoconservatism, and AI leadership are not interchangeable categories, and no named AI figure is added by this ledger.
+- Any future comparison requires a named person, inspected statements, documented behavior, affected parties, contrary evidence, and explicit disanalogies, including the difference between state military power and corporate or technical power.
+- No NPD, ASPD, psychopathy, hidden motive, or inner state is inferred. No real person becomes a fictional speaker.
+- Ask who conferred status, through which awards, clients, platforms, and invitations; what those institutions counted as success; which affected people were excluded; and what evidence would falsify the proposed interpretation.
+- Obtain the underlying primary documents before any manuscript quotation. Refresh historical and scientific research through the actual publication date and state the cutoff.
