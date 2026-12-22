@@ -1,8 +1,8 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.2.6 author decision addenda  
+**Version:** 0.2.7 author decision addenda  
 **Date:** 2026-12-21  
-**Status:** Bridge selected; O-001 through O-006 accepted; O-007 through O-009 pending
+**Status:** Bridge selected; O-001 through O-007 accepted; O-008 and O-009 pending
 
 ## Question
 
@@ -26,7 +26,9 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 5. **The author accepted O-004: open conflict must be preserved.** Local disagreements in the drafts are not proof that the five-book sequence avoids predetermined conclusions. Characters must be able to win local arguments, change the sequence, and leave at least one dramatic or philosophical objection without a neat authorial answer. Real people appear only through cited testimony, and no character exists solely to deliver the author's conclusion.
 
-6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Only dated disposition records may continue meanwhile. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
+6. **The author accepted O-006: new architecture stops at this gate.** The two prologues, comparison, and available priority inspections are complete. Only dated disposition records and status alignment may continue meanwhile. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I, not more apparatus. Response scores, plates, canons, ciphers, and binding code remain paused and may not substitute for characterization, source inspection, or affected-reader review.
+
+7. **The author accepted O-007: recruit and record independent readers.** No independent or affected reader has reviewed the drafts, and no recruitment has occurred. Recruitment must include plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Their independence, experience, conflicts, and responses must be recorded in the existing register when review occurs. Model agreement is not corroboration.
 
 ## Methodology and inspection limits
 
@@ -46,7 +48,7 @@ The limits matter:
 - Selected Marlowe and Goethe Faust scenes have been inspected. They are not complete readings of either work. The Part I Dungeon translation requires collation before quotation, and Thiel's reported account is not a substitute for the texts.
 - The earlier books were read for literary and philosophical design. Their mathematical, historical, and operational claims were not independently reverified for this proposal.
 - The new drafts' acoustic and engineering details have not received qualified technical review.
-- No independent or affected-reader review has yet occurred. Model-generated objections are error probes, not corroboration.
+- No independent or affected-reader review has yet occurred, and no recruitment has occurred under O-007. Recruitment and review must record independence, relevant experience, conflicts, and responses in the existing register. Model-generated objections and model agreement are error probes, not corroboration.
 
 ## 1. The place of the third codex
 
@@ -226,8 +228,8 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 
 ## Recommended Next Steps
 
-1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-006 are accepted. Record reasoned dispositions for O-007 through O-009 in the append-only register before Book I. New architecture remains stopped while these records are completed.
-2. **Obtain independent plain reading.** Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Include readers able to critique the treatment of affected people.
+1. **Complete the remaining author dispositions.** The bridge is selected and O-001 through O-007 are accepted. Record reasoned dispositions for O-008 and O-009 in the append-only register before Book I. New architecture remains stopped while these records are completed.
+2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
 3. **Obtain technical review.** Check the bridge's load test, closures, and bypass with qualified readers. Review the bell's masking claim only if that alternative is revived. Revise or remove unsupported specifics.
 4. **Complete the source checks.** Transcribe the official Thiel passage with timestamps and context. Inspect the later Arendt primary passages and collate the Faust Part I translation before quotation.
 5. **Write only after the gate.** Revise the selected bridge prologue and draft Book I as literature. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading.

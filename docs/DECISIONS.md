@@ -121,3 +121,11 @@
 **Decision:** Accept O-006 and stop new architecture at the current author gate. Existing records may receive dated disposition addenda, but no new architectural or generated artifacts may be started. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.  
 **Consequences:** Further work on the remaining objections is limited to recording dispositions and aligning current status, not expanding the apparatus. Book I, response scores, plates, canons, ciphers, and binding code remain paused. O-007 through O-009 remain open.  
 **Revisit when:** The author explicitly changes the scope, or the completed dramatic spine and required reviews identify a specific architectural need that the author approves.
+
+## ADR-016: Recruit and record independent and affected readers
+
+**Status:** Accepted by the author on 2026-12-21  
+**Context:** O-007 warns that no independent or affected reader has reviewed the proposal or either draft. Agreement within the author-and-model loop cannot establish literary success, ethical treatment, or technical plausibility.  
+**Decision:** Accept O-007. Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. When recruitment and review occur, append dated evidence to the existing objections register recording each reader's independence, relevant experience, conflicts, and responses. O-006 permits no new review apparatus meanwhile.  
+**Consequences:** No recruitment or review has yet occurred under this disposition. Model agreement is not corroboration. O-008 and O-009 remain open, and Book I and generated apparatus remain paused.  
+**Revisit when:** Dated recruitment and review evidence has been appended, or the author explicitly changes the review policy after relevant conflicts are disclosed.

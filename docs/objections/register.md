@@ -281,3 +281,12 @@ Pending.
 **Reason:** Concept and architecture work must not become apparatus that substitutes for writing the book. The two alternative prologues, the comparison, and the available priority source inspections have been completed, so further architectural expansion now risks repeating the obstruction rather than resolving it.  
 **Resulting action:** Timebox new architecture at the current author gate. Existing records may receive dated disposition addenda, but no new architectural artifacts, response scores, plates, canons, ciphers, or binding code may be started. After the remaining dispositions and required reviews, the next substantive work is the revised bridge prologue and then Book I. Any broader scope change requires an explicit author decision.  
 **Remaining gate:** O-007 through O-009 remain open. This disposition does not waive independent review, required source and technical inspection, the Book I gate, or the generated-apparatus gate.
+
+### O-007 disposition
+
+**Disposition status:** accepted  
+**Author disposition:** Accepted: recruit and record readers.  
+**Date:** 2026-12-21  
+**Reason:** No independent or affected reader has reviewed the proposal or either draft. Agreement within the author-and-model loop is not corroboration and cannot establish literary success, ethical treatment, or technical plausibility.  
+**Resulting action:** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. When recruitment and review occur, append dated evidence to this existing register recording each reader's independence, relevant experience, conflicts, and responses. No recruitment or review has yet occurred under this disposition, and O-006 permits no new review apparatus meanwhile. Model agreement remains non-corroboration.  
+**Remaining gate:** O-008 and O-009 remain open. This disposition does not itself complete independent review or waive required source and technical inspection, the Book I gate, or the generated-apparatus gate.

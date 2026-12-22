@@ -2,7 +2,7 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Anchor selected, objection dispositions in progress, version 0.2.6  
+**Status:** Anchor selected, objection dispositions in progress, version 0.2.7  
 **Phase:** Disposition records only at the architecture gate before required reviews, bridge revision, Book I, and generated apparatus
 
 *Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
@@ -17,7 +17,7 @@ The working suspicion is that competence can make harm admirable and passion can
 
 The author selected [**The Bridge That Held**](books/00_prologus/alternatives/bridge.md) on 2026-12-21. An evacuation bridge becomes the only permitted route, then closes for a safety test while downstream pumps still need attention. The complete short draft is the selected anchor, not a revised canonical prologue.
 
-[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision, O-002 with passion treated as one axis, O-003 with a non-canonical author self-objection, O-004 with open conflict preserved, O-005 with official transcription required before direct Thiel quotation, and O-006 with new architecture stopped at this gate.** O-007 through O-009 remain open and require reasoned dispositions before Book I. Only dated disposition records may continue meanwhile. No Thiel transcription has yet been performed. The later Arendt primary inspection and independent affected-reader review remain required.
+[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision, O-002 with passion treated as one axis, O-003 with a non-canonical author self-objection, O-004 with open conflict preserved, O-005 with official transcription required before direct Thiel quotation, O-006 with new architecture stopped at this gate, and O-007 with independent and affected readers to be recruited and recorded.** O-008 and O-009 remain open and require reasoned dispositions before Book I. Only dated disposition records and status alignment may continue meanwhile. No Thiel transcription has yet been performed. No reader has been recruited or has reviewed the drafts under O-007. Recruitment and review must record independence, relevant experience, conflicts, and responses in the existing register. The later Arendt primary inspection and independent affected-reader review remain required.
 
 ## Governing distinctions
 
@@ -30,6 +30,7 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - A local disagreement is not yet proof of open conflict.
 - Secondary transcription is not verified quotation.
 - Architecture records do not substitute for literature.
+- Model agreement is not independent corroboration.
 
 ## Proposal documents
 
