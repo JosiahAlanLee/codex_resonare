@@ -1,8 +1,10 @@
 # Codex Resonare: Concept and Philosophical Frame
 
-**Version:** 0.3.0 author decision addenda<br>
+**Version:** 0.4.0 author review addendum<br>
 **Date:** 2026-12-22  
-**Status:** Provisional drafting authorized by ADR-019; publication reviews pending
+**Status:** Editable outline; bridge anchor and provisional drafts pending review
+
+**Current authority note, 2026-12-22:** The [ADR review addendum](DECISIONS.md) and [working outline](OUTLINE.md) govern the current workflow. Earlier selections and acceptances below are historical context, not blanket current vetting. The bridge anchor is provisional; source, independent-reader, and technical reviews are publication-only; Latin review is required before binding only. Provisional generated-apparatus and binding experiments are allowed as a narrow exception to ADR-019, without publication or review closure.
 
 ## Question
 
@@ -14,7 +16,7 @@ The proposed answer is a standalone work in formal dialogue with both books:
 
 *Resonare* is used as a verb in the working concept: to sound again, to echo, to respond. The title therefore names an activity rather than a thing called resonance. A bell sounds. An institution answers. A crowd imitates. An objector makes noise. An author revises. None of these responses is automatically consent, and none is automatically innocent. This working interpretation does not replace the competent Latin review required by O-008.
 
-## Executive summary
+## Executive summary and historical decision context
 
 1. **The third book needs a new question, not another acoustic treatise.** *Speculorum* already contains a tuner, a choirmaster, and *Cista Resonantiae*. *Intervallorum* already asks when voice and exit can alter a relation. *Resonare* moves from the physics of resonance and the mechanics of correction to the ethics of amplification, attraction, imitation, and recruited participation.
 
@@ -65,9 +67,9 @@ The limits matter:
 
 The distinction is not that the earlier books ignore other people. *Intervallorum* is deeply concerned with them. The distinction is the new center of gravity. *Intervallorum* asks whether a warning can become effective correction. *Resonare* asks what happens when an act is already effective and the dangerous question is how its effectiveness recruits other people's admiration, habit, fear, benefit, imitation, and silence.
 
-## 2. Narrative anchor selection
+## 2. Narrative anchor history and provisional status
 
-Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. The original alternative remains preserved. A [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md) now exist under ADR-019 and remain pending review.
+Two complete short prologues exist: [The Bell That Worked](../books/00_prologus/alternatives/bell.md) and [The Bridge That Held](../books/00_prologus/alternatives/bridge.md). The [anchor comparison](ANCHOR-COMPARISON.md) recommended the bridge because it is more distinct from the earlier codices and gives Mara greater independent agency. The author selected the bridge on 2026-12-21 and accepted O-001 with bridge revision. The 2026-12-22 review makes the bridge a **working anchor provisional pending review**; anchor changes require explicit approval. The original alternative remains preserved. A [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md) now exist under ADR-019 and remain pending review.
 
 ### Candidate A, not selected: The Bell That Worked
 
@@ -87,7 +89,7 @@ The phase 0 specimen was only a tonal sketch. The complete alternative draft now
 - The bell's later uses must grow from identifiable design and institutional choices rather than from an unexplained corruption of a neutral object.
 - The ending must not reward Elian with a convenient conversion, punish Mara for speaking, or imply that destroying the bell repairs the past.
 
-### Candidate B, selected: The Bridge That Held
+### Candidate B, working anchor provisional pending review: The Bridge That Held
 
 Elian's evacuation bridge genuinely saves eleven people and later becomes the only permitted route after Mara supports closing the dangerous ford and old footbridge. A crack leads the council to close the bridge for a load test, cutting Mara off from the downstream pumps. The original drawing shows a maintenance walkway and bypass removed to fund the second load path. Mara acts on that drawing without knowing whether the old mechanism survives. The complete draft, the comparison, and the subsequent author selection are recorded in the [anchor comparison](ANCHOR-COMPARISON.md). The provisional revision does not close the technical or independent-review questions.
 
@@ -143,11 +145,11 @@ Ursula K. Le Guin's *The Ones Who Walk Away from Omelas* offers another necessar
 
 ### Documentary voices
 
-Thiel, Aristotle, Plato, Weil, Le Guin, Arendt, Marlowe, and Goethe appear only through identified texts, translations, and access notes. No real person is given invented dialogue. A fictional character may respond to a documented passage, but the response belongs to the character.
+Thiel, Aristotle, Plato, Weil, Le Guin, Arendt, Marlowe, and Goethe appear only through identified texts, translations, and access notes. No real person is given invented dialogue. A fictional character may respond to a documented passage, but the response belongs to the character. ADR-004's testimony safeguard is vetted. ADR-014's transcription-first rule is a working preference only, and quotation-policy changes require explicit author approval.
 
 ### Fictional company
 
-The author selected Candidate B, so Elian is a bridge engineer for the next revision. Candidate A roles remain documented for the unselected bell alternative. The shared dramatic functions below do not constitute a second anchor selection.
+Candidate B is the working anchor provisional pending review, so Elian is a bridge engineer in the current provisional revision. Candidate A roles remain documented for the unselected bell alternative. The shared dramatic functions below do not constitute a second anchor selection.
 
 | Character | Want | Blind spot | Capacity to surprise the author |
 |---|---|---|---|
@@ -162,7 +164,7 @@ Under O-004, a local dispute is not enough. The revision and any replacement seq
 
 ## 5. Original bell-centered sequence, not approved
 
-The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence. Because the author selected the bridge, the parts must be re-planned around route dependence, maintenance, accommodation, and response rather than simply renaming the same acoustic movements. No replacement sequence has been approved yet; the provisional Book I does not change that.
+The table below preserves the original bell-centered proposal for comparison. It is not an approved sequence or a required replacement plan. The bridge is a working anchor provisional pending review. Add, remove, rename, reorder, split, combine, or defer tentative entries in the [working outline](OUTLINE.md). Routine outline edits require no ADR, manifest edit, or objection disposition. `codex.json` indexes the two current manuscript parts only.
 
 | Part | Dramatic movement | Philosophical pressure | Later apparatus, if earned |
 |---|---|---|---|
@@ -174,9 +176,11 @@ The table below preserves the original bell-centered proposal for comparison. It
 | **Book V: Of Response and Responsibility** | Each party must answer for design, use, benefit, and repair | Responsibility without a single conductor | An open register with reasoned dispositions |
 | **Responsory** | A response occurs, but no final chord acquits the participants | The reader's answer and its limits | Public responses, never a hidden authoritative plaintext |
 
-The sequence remains provisional under O-004. Characters must be able to win local arguments and change the proposed order, and at least one substantive objection must remain without a neat authorial answer. Book III may need to move earlier if the drama cannot sustain the present order. No new plate, cipher, or canon should be commissioned to solve a structural problem in the prose.
+Open conflict remains a working literary requirement under ADR-013. Characters must be able to win local arguments and change the proposed order, and at least one substantive objection must remain without a neat authorial answer. Any entry may move, split, combine, or be removed in the working outline. Provisional apparatus experiments are allowed only under the narrow ADR-019 exception and must not substitute for structural work in the prose.
 
 ## 6. Formal principles
+
+These are historical formal principles, not blanket vetted constraints. The [2026-12-22 addendum](DECISIONS.md) records their current force. In particular, the hidden-ending rule is a working formal preference, while the append-only objection register is a vetted history safeguard. The outline remains editable and routine outline edits need no objection disposition.
 
 1. **One canonical source for each derived artifact.** A score, plate, or canon must identify the manuscript or data from which it derives, preventing the printed countervoice and generator from drifting apart.
 2. **A response score is not a moral calculator.** It records agents, intended effects, observed effects, responses, costs, and unknowns. It does not output guilt or innocence.
@@ -231,12 +235,15 @@ Credibility here means usefulness for this specific proposal, not blanket verifi
 7. Can the closing responsory include real reader responses without turning vulnerable readers into material?
 8. Who outside the author-and-model loop should review the philosophical, historical, labor, religious, technical, and Latin questions?
 
-**Current drafting note, 2026-12-22:** [ADR-019](DECISIONS.md) supersedes the sequencing restrictions in ADR-015 through ADR-018 for the provisional bridge revision and Book I. The [revised prologue](../books/00_prologus/manuscript/prologus.md) and [Book I](../books/01_de-efficacia/manuscript/reading-edition.md) are provisional. Generated apparatus and binding remain paused, and all publication requirements remain open.
+**Current drafting note, 2026-12-22:** [ADR-019](DECISIONS.md) retains its limited authorization for the [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md). The [2026-12-22 addendum](DECISIONS.md) records the current force of all earlier ADRs and allows provisional generated-apparatus and binding experiments as a narrow exception. The [working outline](OUTLINE.md) is editable without an ADR. Experiments do not establish publication readiness, close reviews, validate claims, or become canon. Source, independent-reader, and technical reviews are publication-only; Latin review is required before binding only; publication requires explicit author approval.
 
 ## Recommended Next Steps
 
-1. **Author dispositions are complete.** The bridge is selected and O-001 through O-009 are accepted. No author dispositions remain open. ADR-019 now governs provisional drafting; generated apparatus and binding remain paused. Record dated review evidence and author dispositions for review recommendations in the append-only register as reviews occur.
-2. **Obtain independent plain reading.** Recruit independent plain readers, readers with relevant operational experience, and readers able to critique the treatment of affected people. Ask readers to describe what each character wants and where each argument succeeds before evaluating the concept. Record independence, experience, conflicts, and responses in the existing register. No recruitment or review has occurred yet.
-3. **Obtain technical review.** Obtain qualified independent acoustic review of the bell's signal masking and engineering or emergency-coordination review of the bridge's crack, load test, closure rules, and removed bypass. Record which details are defensible, require revision, or should be removed, with reviewer independence, expertise, conflicts, and recommendations. No technical review or reviewer recruitment has occurred. Technical review does not settle philosophical or authorial questions.
-4. **Complete the source checks.** Verify the timed interview by ear, seek independent confirmation of S06d and check any Dungeon quotation beyond S07f. Obtain competent Latin review before binding and keep English working titles meanwhile. No Latin review or reviewer recruitment has occurred yet.
-5. **Continue provisional writing under ADR-019.** Revise the bridge prologue and Book I in response to dated reviews. Do not commission plates, canons, ciphers, or binding code until the central conflict survives plain reading and the publication requirements are addressed.
+1. **Edit the working outline directly.** Add, remove, rename, reorder, split, combine, or defer entries in [OUTLINE.md](OUTLINE.md). Routine edits need no ADR, manifest edit, or objection disposition.
+2. **Review working positions when ready.** Anchor, quotation-policy, review-requirement, and publication changes require explicit author approval and a dated addendum.
+3. **Obtain review evidence when seeking publication.** Source verification, independent readership, and technical validation are publication gates only. Competent Latin review is required before binding only. Record independence, expertise, conflicts, and responses in the append-only register.
+4. **Continue only authorized provisional work.** ADR-019's prologue and Book I authorization remains. Generated-apparatus and binding experiments must stay labeled provisional and must not be treated as publication approval, completed review, validated claims, or canon.
+
+## Document status
+
+This concept document preserves the earlier proposal and its decision history. Current workflow is governed by the [working outline](OUTLINE.md), [manifest](../codex.json), and [2026-12-22 ADR review addendum](DECISIONS.md). Earlier acceptances are historical context, not blanket current vetting. No independent reader, source, technical, or Latin review is complete, and publication still requires explicit author approval.

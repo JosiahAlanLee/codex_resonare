@@ -1,10 +1,10 @@
 # Anchor Comparison: Bell and Bridge
 
-**Version:** 0.3.0 comparison with author decision addenda<br>
+**Version:** 0.4.0 comparison with author review addendum<br>
 **Date:** 2026-12-22  
-**Status:** Provisional revision and Book I authorized by ADR-019; publication reviews pending
+**Status:** Working bridge anchor provisional pending review; editable outline; publication approval pending
 
-**Current drafting status, 2026-12-22:** The original alternatives and historical addenda remain unchanged. [ADR-019](DECISIONS.md) authorizes the [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md). Generated apparatus and binding remain paused. Source verification, independent readership, technical validation, and Latin review remain publication requirements.
+**Current drafting status, 2026-12-22:** The original alternatives and historical addenda remain unchanged. The bridge is a **working anchor provisional pending review**. [ADR-019](DECISIONS.md) retains its limited authorization for the [provisional revised prologue](../books/00_prologus/manuscript/prologus.md) and [provisional Book I](../books/01_de-efficacia/manuscript/reading-edition.md). The [working outline](OUTLINE.md) is editable without an ADR. The [2026-12-22 addendum](DECISIONS.md) allows provisional generated-apparatus and binding experiments as a narrow exception, without publication or review closure. Source verification, independent readership, and technical validation are publication gates only; competent Latin review is required before binding only.
 
 ## Drafts under comparison
 

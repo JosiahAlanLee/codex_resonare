@@ -2,10 +2,10 @@
 
 *An attempt to grapple with the existence of competent passionate evil.*
 
-**Status:** Provisional bridge revision and Book I under revision, publication reviews pending, version 0.3.1<br>
-**Phase:** Provisional dramatic spine authorized by ADR-019; source, reader, technical, and Latin reviews remain publication requirements
+**Status:** Editable outline; provisional bridge revision and Book I pending review, version 0.4.0<br>
+**Phase:** Routine outline edits need no ADR; anchor, quotation-policy, review-requirement, and publication changes require explicit approval
 
-*Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative.
+*Codex Resonare* is a standalone literary and philosophical work in formal dialogue with *Codex Intervallorum* and *Codex Speculorum*. It shares their interest in manufactured authority, verification, correction, and responsibility, but it does not continue their characters or narrative. That standalone relationship is a **working premise**, not a vetted constraint.
 
 ## Central question
 
@@ -13,11 +13,13 @@
 
 The working suspicion is that competence can make harm admirable and passion can make it contagious. The book must test that suspicion rather than decorate a predetermined conclusion.
 
-## Selected narrative anchor
+## Working narrative anchor
 
-The author selected [**The Bridge That Held**](books/00_prologus/alternatives/bridge.md) on 2026-12-21. An evacuation bridge becomes the only permitted route, then closes for a safety test while downstream pumps still need attention. The original short draft remains preserved as the selected alternative. A [provisional revised prologue](books/00_prologus/manuscript/prologus.md) now exists under ADR-019 and remains pending review.
+The bridge was selected on 2026-12-21, but the author's 2026-12-22 review makes it a **working anchor provisional pending review**. The [provisional revision](books/00_prologus/manuscript/prologus.md), [original bridge alternative](books/00_prologus/alternatives/bridge.md), and [bell alternative](books/00_prologus/alternatives/bell.md) remain available. The original alternatives and [comparison history](docs/ANCHOR-COMPARISON.md) are preserved. Anchor changes require explicit author approval.
 
-[The Bell That Worked](books/00_prologus/alternatives/bell.md) remains an unselected alternative. The [anchor comparison](docs/ANCHOR-COMPARISON.md) recommended the bridge, and the author subsequently accepted that recommendation. **O-001 is accepted with bridge revision, O-002 with passion treated as one axis, O-003 with a non-canonical author self-objection, O-004 with open conflict preserved, O-005 with official transcription required before direct Thiel quotation, O-006 with new architecture stopped at this gate, O-007 with independent and affected readers to be recruited and recorded, O-008 with competent Latin review required before binding and English working titles meanwhile, and O-009 with qualified independent technical review required.** All nine author dispositions are complete. Required independent reader, Latin, technical, and source reviews remain incomplete. Current drafting sequence is governed by [ADR-019](docs/DECISIONS.md); generated apparatus and binding remain paused. The [source register](docs/SOURCES.md) now locates the Thiel exchange by machine transcription. Direct quotation still awaits a listening check. No reader has been recruited or has reviewed the drafts under O-007. Recruitment and review must record independence, relevant experience, conflicts, and responses in the existing register. No Latin review or reviewer recruitment has occurred under O-008, and no titles are changed by that record. No technical review or reviewer recruitment has occurred under O-009, and no technical details are changed or validated by that record. The register also records later Arendt passages from the 1963 serial and a partial comparison of the Dungeon scene with Bayard Taylor’s translation.
+The [2026-12-22 ADR review addendum](docs/DECISIONS.md) records the current force of earlier decisions. Earlier acceptances remain as history, not blanket current approval. Source verification, independent readership, and technical validation are publication gates only; competent Latin review is required before binding only. No external review is complete. The [source register](docs/SOURCES.md) preserves the distinction between inspected sources and search-result metadata.
+
+Direct quotation remains governed by ADR-004's vetted testimony safeguard. ADR-014's transcription-first rule is a working preference, and quotation-policy changes require explicit author approval. No listener quotation appears as a verified transcript, no Pyre artifact is claimed as inspected evidence, and no independent review is claimed.
 
 ## Governing distinctions
 
@@ -33,6 +35,8 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - Model agreement is not independent corroboration.
 - A working title is not yet a reviewed Latin title.
 - Technical plausibility is not philosophical justification.
+- An outline entry is not a vetted decision.
+- Append-only objection history does not make the outline append-only.
 
 ## Two scenes from the winter before the crack
 
@@ -43,10 +47,15 @@ The author selected [**The Bridge That Held**](books/00_prologus/alternatives/br
 - [The Bridge That Held, revised prologue](books/00_prologus/manuscript/prologus.md), provisional and pending review.
 - [Book I: Of Effectiveness](books/01_de-efficacia/manuscript/reading-edition.md), provisional and pending review.
 
-ADR-019 authorizes drafting, not publication. A further model editorial revision on 2026-12-22 is recorded in the [objections register](docs/objections/register.md#provisional-manuscript-revision-evidence); it is not independent review. Source verification, independent readership, technical validation, and competent Latin review remain required before publication. No incomplete review is marked complete.
+ADR-019's limited drafting authorization remains. A model editorial revision on 2026-12-22 is recorded in the [objections register](docs/objections/register.md#provisional-manuscript-revision-evidence); it is not independent review. The [2026-12-22 addendum](docs/DECISIONS.md) records the current force of every earlier ADR.
+
+Routine edits to the [working outline](docs/OUTLINE.md), including adding, removing, renaming, reordering, splitting, combining, or deferring tentative entries, require no ADR, manifest edit, or objection disposition. The manifest indexes the two current manuscript parts only. Anchor, quotation-policy, review-requirement, and publication changes require explicit author approval and a dated addendum.
+
+Provisional generated-apparatus and binding experiments are allowed as a narrow exception to ADR-019. They must be labeled provisional and do not authorize publication, close a review, validate a claim, or become canonical.
 
 ## Proposal documents
 
+- [Editable working outline](docs/OUTLINE.md)
 - [Concept and philosophical frame](docs/CONCEPT.md)
 - [Anchor comparison](docs/ANCHOR-COMPARISON.md)
 - [Repository and artifact architecture](docs/ARCHITECTURE.md)
@@ -57,4 +66,6 @@ ADR-019 authorizes drafting, not publication. A further model editorial revision
 
 ## Current boundary
 
-This phase contains two alternative prologue drafts, two review prompts, a provisional revised bridge prologue, and a provisional Book I. The new manuscripts are not publication-ready. The repository does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, qualified acoustic, engineering, or emergency-coordination review, or competent Latin review. Earlier objection text remains visible, with new dispositions appended rather than silently rewriting the record.
+This phase contains two alternative prologue drafts, two preserved Vell review prompts, a provisional revised bridge prologue, and a provisional Book I. The new manuscripts are not publication-ready. The repository does not claim verified quotations from unheard audio, generated artwork, rendered canons, a bound edition, independent ethical review, qualified acoustic, engineering, or emergency-coordination review, or competent Latin review.
+
+Source verification, independent readership, and technical validation are publication gates only. Competent Latin review is required before binding only. Publication requires explicit author approval. Objection history remains append-only under ADR-006; the outline remains editable. Earlier objection text and author dispositions remain visible, with new evidence appended rather than silently rewriting the record.

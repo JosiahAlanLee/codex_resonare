@@ -4,7 +4,7 @@ State the literary, philosophical, or architectural change and its intended effe
 
 ## Decisions
 
-List any decision records added or changed.
+List any decision records added or changed. Routine outline edits require no ADR. Anchor, quotation-policy, review-requirement, and publication changes require explicit author approval and a dated addendum.
 
 ## Source inspection
 

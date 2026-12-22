@@ -326,3 +326,18 @@ Pending.
 - O-009. The manuscripts now also propose refusal of Mara's requested crossing, paid relief, pump-watch coverage, a pedestrian-gate trial, stamped authorization, and a measured six-minute delay. These are fictional details for qualified review, not technical findings.
 - O-005, O-007, and O-008. No listening check, independent reader recruitment or review, and competent Latin review occurred during this revision. The quotation policy remains unchanged.
 - Preservation. The original bridge alternative, its author self-objection, and the two separate Vell review prompts remain unchanged. No new author disposition is inferred. Generated apparatus and binding remain paused.
+
+## Author vetting review evidence
+
+**2026-12-22.** The author individually reviewed ADR-001 through ADR-019. Current dispositions are recorded in the [decision addendum](../DECISIONS.md), and routine outline changes are recorded in the [editable working outline](../OUTLINE.md). This appendix does not rewrite any earlier entry or accepted disposition.
+
+- O-001. The bridge is a working anchor provisional pending review. Anchor changes require explicit author approval.
+- O-002, O-003, and O-004. Passion as one axis, explicit self-objection, and open conflict are working literary positions rather than blanket vetted constraints. The original bridge self-objection remains preserved.
+- O-005. ADR-004's testimony safeguard is vetted. ADR-014's transcription-first rule is a working preference only; quotation-policy changes require explicit author approval. No listening check or new quotation verification occurred.
+- O-006. The architecture timebox is a working scope preference. Routine outline edits need no ADR or objection disposition. The two Vell review prompts remain preserved and are not candidate prologues or chapters.
+- O-007 and O-009. Independent readership and qualified technical review are publication gates only. No recruitment, review, or technical validation occurred during this vetting.
+- O-008. Competent Latin review is required before binding only. Working titles and outline entries may change before binding. No Latin review occurred.
+- ADR-006 and ADR-007. Append-only objection history and the distinction between source inspection and computational verification are vetted safeguards. Model readings remain non-corroboration.
+- ADR-019. Its limited prologue and Book I authorization remains. Provisional generated-apparatus and binding experiments are allowed as a narrow exception. They do not authorize publication, close reviews, validate claims, or become canon.
+
+Source verification, independent readership, and technical validation remain publication gates only. Competent Latin review remains required before binding only. Publication requires explicit author approval. No independent reader, source, technical, or Latin review occurred during this vetting review.
