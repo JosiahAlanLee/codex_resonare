@@ -63,6 +63,7 @@ Provisional generated-apparatus and binding experiments are allowed as a narrow 
 - [Decision records](docs/DECISIONS.md)
 - [Objections to this proposal](docs/objections/register.md)
 - [Machine-readable manifest](codex.json)
+- [Provisional documentary evidence dossiers](docs/dossiers/README.md)
 
 ## Current boundary
 

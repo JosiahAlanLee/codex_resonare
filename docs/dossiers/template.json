@@ -1,0 +1,32 @@
+{
+  "format": "codex-resonare-evidence-dossier-0.1",
+  "status": "provisional",
+  "id": "",
+  "subject": "",
+  "claim": "",
+  "record": {
+    "speaker": "",
+    "date": "",
+    "location": "",
+    "context": "",
+    "action": "",
+    "consequences": []
+  },
+  "source": {
+    "url": "",
+    "encounter": "not-inspected",
+    "inspected_at": "",
+    "notes": ""
+  },
+  "claim_check": {
+    "status": "unverified",
+    "notes": ""
+  },
+  "contrary_evidence": [],
+  "quotation": {
+    "text": "",
+    "timestamp": "",
+    "transcript_inspected": false
+  },
+  "unknowns": []
+}
