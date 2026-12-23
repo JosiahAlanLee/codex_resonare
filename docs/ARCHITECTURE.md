@@ -49,6 +49,9 @@ docs/
   ARCHITECTURE.md
   SOURCES.md
   DECISIONS.md
+  dossiers/
+    README.md
+    template.json
   objections/
     register.md
 books/
@@ -67,6 +70,9 @@ books/
     references.json
 tests/
   test_manifest.py
+  test_evidence_dossier.py
+tools/
+  evidence_dossier.py
 ```
 
 Future paths are created only when needed. Their names do not reserve a book number, impose an order, or approve an outline entry. The two Vell files remain preserved review prompts and are not manifest parts.
@@ -126,7 +132,7 @@ Required distinctions:
 
 ## 7. Evidence and verification labels
 
-Every consequential source claim carries two separate records:
+Every consequential source claim carries two separate records. The provisional [documentary evidence dossier](dossiers/README.md) experiment provides a validated JSON template and Markdown renderer for these labels. It does not verify a claim, close a review, or become canon.
 
 ### Source encounter
 
